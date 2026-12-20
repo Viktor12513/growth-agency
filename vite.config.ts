@@ -1,6 +1,10 @@
-import { resolve } from 'node:path';
-import { readdirSync } from 'node:fs';
+import { relative, resolve } from 'node:path';
+import { readdirSync, readFileSync } from 'node:fs';
 import { defineConfig } from 'vite';
+import { blogListing } from './scripts/blog-list.mjs';
+import { pageSchema } from './scripts/page-schema.mjs';
+import { guideIndex } from './scripts/guide-index.mjs';
+import { contactFor } from './scripts/contact.mjs';
 
 const excludedInputDirs = new Set([
   '.git',
@@ -46,6 +50,77 @@ function collectHtmlInputs(dir = __dirname, route = ''): Record<string, string> 
 
 export default defineConfig({
   base: '/',
+  plugins: [{
+    name: 'plasma-layout',
+    resolveId(id) {
+      if (id === 'virtual:plasma-guides') return '\0' + id;
+    },
+    load(id) {
+      if (id === '\0virtual:plasma-guides') {
+        return 'export default ' + JSON.stringify(guideIndex());
+      }
+    },
+    configureServer(server) {
+      // Local equivalents of the two Vercel functions used by the forms.
+      server.middlewares.use(async (req, res, next) => {
+        if (req.url !== '/api/analyze' && req.url !== '/api/contact') return next();
+        try {
+          const handler = await server.ssrLoadModule(req.url + '.js');
+          const chunks: Buffer[] = [];
+          let length = 0;
+          for await (const chunk of req) {
+            length += chunk.length;
+            if (length > 12 * 1024 * 1024) return res.writeHead(413).end();
+            chunks.push(chunk);
+          }
+          const body = JSON.parse(Buffer.concat(chunks).toString() || '{}');
+          await handler.default(Object.assign(req, { body }), {
+            setHeader: res.setHeader.bind(res),
+            status(code: number) {
+              return { json: (data: unknown) => res.writeHead(code, { 'Content-Type': 'application/json' }).end(JSON.stringify(data)) };
+            },
+          });
+        } catch (error) {
+          if (error instanceof SyntaxError) return res.writeHead(400).end();
+          next(error);
+        }
+      });
+    },
+    transformIndexHtml: {
+      order: 'pre',
+      handler(html, context) {
+        const partial = (name: string) => readFileSync(resolve(__dirname, 'src/layout', name + '.html'), 'utf8');
+        const studio = html.includes('<body class="studio">');
+        if (!studio && !html.includes('<header role="banner">')) return html;
+        if (html.includes('<!-- guides -->')) html = html.replace('<!-- guides -->', blogListing);
+        // Emit the same crawlable navigation in Vite development and every built page.
+        const route = relative(__dirname, context.filename).replaceAll('\\', '/').replace(/\/?index\.html$/, '');
+        const contact = contactFor(route);
+        html = contact.insert(html,partial('inquiry')).replace('<!-- direct-hero -->',contact.links('hero'));
+        const header = partial('header').replace('<!-- direct -->',contact.links('head')) + partial('cookies');
+        const footer = partial('footer');
+        const common = `<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/src/studio.css">
+<link rel="stylesheet" href="/src/contact.css">
+<script type="module" src="/src/studio.js"></script>`;
+        // Defer optional analytics until the visitor has opted in.
+        html = html.replace(/<script async src="https:\/\/www\.googletagmanager\.com\/gtag\/js\?id=G-ML4E8DFP54"><\/script>\s*<script>[^<]*gtag\('config'[^<]*<\/script>/g, '')
+          .replace(/<script src="\/assets\/analytics\.js" defer><\/script>/g, '')
+          .replace('</head>', () => pageSchema(html) + common + '\n</head>');
+        if (studio) {
+          return html.replace('<body class="studio">', '<body class="studio"><a class="pm-skip" href="#main-content">Hoppa till innehållet</a>' + header)
+            .replace('<!-- industries -->', () => partial('industries'))
+            .replace('<!-- calculator -->', () => partial('calculator'))
+            .replace('<!-- team -->', () => partial('team'))
+            .replace('<!-- sculpture -->', () => partial('sculpture'))
+            .replace('<!-- reporting -->', () => context.server ? partial('reporting') : '')
+            .replace('</body>', footer + '\n</body>');
+        }
+        return html.replace(/<header role="banner">[\s\S]*?<\/header>/, header)
+          .replace(/<footer role="contentinfo"[^>]*>[\s\S]*?<\/footer>/, footer);
+      },
+    },
+  }],
   build: {
     rollupOptions: {
       input: collectHtmlInputs(),

@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import Container from "../ui/Container";
-import Button from "../ui/Button";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);

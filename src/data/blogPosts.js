@@ -1,8 +1,10 @@
+import { blogPostsAutumn2026 } from './blogPostsAutumn2026.js';
 import { blogPosts2026 } from './blogPosts2026.js';
 import { blogPostsSeoCluster2026 } from './blogPostsSeoCluster2026.js';
 import { blogPostsQuestionGuides2026 } from './blogPostsQuestionGuides2026.js';
 
 export const blogPosts = [
+  ...blogPostsAutumn2026,
   ...blogPostsQuestionGuides2026,
   ...blogPostsSeoCluster2026,
   ...blogPosts2026,
@@ -19,8 +21,9 @@ export const blogPosts = [
     "featured": false,
     "staticArticle": true,
     "contentSections": [],
-    "authorName": "Albin på Plasma MEDIA AB",
-    "authorRole": "Digital strateg på Plasma MEDIA AB"
+    "imageAlt": "Årsringar i en grov trädstam omgiven av mossa.",
+    "authorName": "Albin Hagman",
+    "authorRole": "Strategi och kundrelationer"
   },
   {
     "slug": "vad-ar-meta-description",
@@ -160,8 +163,9 @@ export const blogPosts = [
         ]
       }
     ],
-    "authorName": "Albin på Plasma MEDIA AB",
-    "authorRole": "Digital strateg på Plasma MEDIA AB"
+    "imageAlt": "Gröna arkivlådor med beslag i mässing.",
+    "authorName": "Albin Hagman",
+    "authorRole": "Strategi och kundrelationer"
   },
   {
     "slug": "google-ads-eller-seo",
@@ -325,8 +329,9 @@ export const blogPosts = [
         ]
       }
     ],
-    "authorName": "Albin på Plasma MEDIA AB",
-    "authorRole": "Digital strateg på Plasma MEDIA AB"
+    "imageAlt": "En segelbåt och en motorbåt utanför en hamn.",
+    "authorName": "Albin Hagman",
+    "authorRole": "Strategi och kundrelationer"
   },
   {
     "slug": "vad-kostar-en-hemsida",
@@ -466,8 +471,9 @@ export const blogPosts = [
         ]
       }
     ],
-    "authorName": "Plasma MEDIA AB Webbteam",
-    "authorRole": "Webbstrateger och designers för konverterande hemsidor"
+    "imageAlt": "Färgprover i grönt och sand på en formgivares arbetsbord.",
+    "authorName": "Viktor Hagman",
+    "authorRole": "Produktion och digital utveckling"
   },
   {
     "slug": "lokal-seo",
@@ -491,13 +497,13 @@ export const blogPosts = [
         ],
         "bullets": [
           "<a href=\"#vad-ar-lokal-seo\">Vad är lokal SEO?</a>",
-          "<a href=\"#varfor-lokal-seo\">Varför är lokal SEO så viktigt 2026?</a>",
-          "<a href=\"#google-business-profile\">Google Business Profile – grunden du inte får missa</a>",
-          "<a href=\"#lokala-sokord\">Hur hittar du rätt lokala sökord?</a>",
-          "<a href=\"#nap-konsistens\">NAP-konsistens och lokala citeringar</a>",
-          "<a href=\"#on-page\">On-page SEO med lokal relevans</a>",
-          "<a href=\"#recensioner\">Recensioner – din starkaste lokala signal</a>",
-          "<a href=\"#lokala-backlinks\">Lokala backlinks och omnämnanden</a>"
+          "<a href=\"#varfor-ar-lokal-seo-sa-viktigt-2026\">Varför är lokal SEO så viktigt 2026?</a>",
+          "<a href=\"#google-business-profile-grunden-du-inte-far-missa\">Google Business Profile – grunden du inte får missa</a>",
+          "<a href=\"#hur-hittar-du-ratt-lokala-sokord\">Hur hittar du rätt lokala sökord?</a>",
+          "<a href=\"#nap-konsistens-och-lokala-citeringar\">NAP-konsistens och lokala citeringar</a>",
+          "<a href=\"#on-page-seo-med-lokal-relevans\">On-page SEO med lokal relevans</a>",
+          "<a href=\"#recensioner-din-starkaste-lokala-signal\">Recensioner – din starkaste lokala signal</a>",
+          "<a href=\"#lokala-backlinks-och-omnamnanden\">Lokala backlinks och omnämnanden</a>"
         ]
       },
       {
@@ -652,8 +658,9 @@ export const blogPosts = [
         ]
       }
     ],
-    "authorName": "Albin på Plasma MEDIA AB",
-    "authorRole": "Digital strateg på Plasma MEDIA AB"
+    "imageAlt": "Kvarter med röda tegeltak nära vattnet i kvällsljus.",
+    "authorName": "Albin Hagman",
+    "authorRole": "Strategi och kundrelationer"
   },
   {
     "slug": "hur-ofta-posta-instagram",
@@ -793,8 +800,9 @@ export const blogPosts = [
         ]
       }
     ],
-    "authorName": "Plasma MEDIA AB Social-team",
-    "authorRole": "Specialister på innehåll och innehållsplanering"
+    "imageAlt": "En mobilkamera riktad mot nybakade kanelbullar vid ett kaféfönster.",
+    "authorName": "Viktor Hagman",
+    "authorRole": "Produktion och digital utveckling"
   },
   {
     "slug": "laddningstid-hemsida",
@@ -934,8 +942,9 @@ export const blogPosts = [
         ]
       }
     ],
-    "authorName": "Plasma MEDIA AB Webbteam",
-    "authorRole": "Webbstrateger och designers för konverterande hemsidor"
+    "imageAlt": "En cyklist passerar genom en solbelyst gångtunnel.",
+    "authorName": "Albin Hagman",
+    "authorRole": "Strategi och kundrelationer"
   },
   {
     "slug": "google-ads-budstrategier",
@@ -1106,8 +1115,9 @@ export const blogPosts = [
         ]
       }
     ],
-    "authorName": "Plasma MEDIA AB Ads-team",
-    "authorRole": "Specialister på Google Ads, mätning och konvertering"
+    "imageAlt": "En hand justerar ett reglage på ett analogt mixerbord.",
+    "authorName": "Viktor Hagman",
+    "authorRole": "Produktion och digital utveckling"
   },
   {
     "slug": "nyckelordsanalys-nyborjare",
@@ -1130,14 +1140,14 @@ export const blogPosts = [
           "är typisk tid innan SEO-arbete ger mätbara resultat"
         ],
         "bullets": [
-          "<a href=\"#vad-ar-nyckelordsanalys\">Vad är en nyckelordsanalys?</a>",
-          "<a href=\"#varfor-viktigt\">Varför är det så viktigt att börja här?</a>",
-          "<a href=\"#sokintention\">Sökintention – det viktigaste begreppet du lär dig idag</a>",
-          "<a href=\"#short-vs-longtail\">Short-tail vs. long-tail keywords</a>",
-          "<a href=\"#sokvolym-och-konkurrens\">Sökvolym och konkurrens – balansen du måste hitta</a>",
-          "<a href=\"#steg-for-steg\">Gör din första nyckelordsanalys – steg för steg</a>",
-          "<a href=\"#verktyg\">De bästa verktygen för nyckelordsanalys</a>",
-          "<a href=\"#organisera\">Hur organiserar du dina nyckelord?</a>"
+          "<a href=\"#vad-ar-en-nyckelordsanalys\">Vad är en nyckelordsanalys?</a>",
+          "<a href=\"#varfor-ar-det-sa-viktigt-att-borja-har\">Varför är det så viktigt att börja här?</a>",
+          "<a href=\"#sokintention-det-viktigaste-begreppet-du-lar-dig-idag\">Sökintention – det viktigaste begreppet du lär dig idag</a>",
+          "<a href=\"#short-tail-vs-long-tail-keywords\">Short-tail vs. long-tail keywords</a>",
+          "<a href=\"#sokvolym-och-konkurrens-balansen-du-maste-hitta\">Sökvolym och konkurrens – balansen du måste hitta</a>",
+          "<a href=\"#gor-din-forsta-nyckelordsanalys-steg-for-steg\">Gör din första nyckelordsanalys – steg för steg</a>",
+          "<a href=\"#de-basta-verktygen-for-nyckelordsanalys\">De bästa verktygen för nyckelordsanalys</a>",
+          "<a href=\"#hur-organiserar-du-dina-nyckelord\">Hur organiserar du dina nyckelord?</a>"
         ]
       },
       {
@@ -1295,8 +1305,9 @@ export const blogPosts = [
         ]
       }
     ],
-    "authorName": "Albin på Plasma MEDIA AB",
-    "authorRole": "Digital strateg på Plasma MEDIA AB"
+    "imageAlt": "En lupp vilar på en grön bok i biblioteket.",
+    "authorName": "Albin Hagman",
+    "authorRole": "Strategi och kundrelationer"
   },
   {
     "slug": "linkedin-foretag-b2b",
@@ -1472,7 +1483,7 @@ export const blogPosts = [
           "<strong>Fler guider om digital marknadsföring för svenska företag</strong>",
           "Ja – LinkedIn är den överlägset starkaste kanalen för B2B. Plattformen har 1 miljard användare globalt och är designad för professionella relationer. Studier visar att LinkedIn genererar upp till 3 gånger fler B2B-leads än Facebook och Twitter kombinerat, och 80 % av alla B2B-leads från innehåll kommer från LinkedIn.",
           "Fokusera på innehåll som ger värde: branschinsikter, konkreta tips, bakom-kulisserna-innehåll, kundcase och data. Undvik rent säljande innehåll – LinkedIn-algoritmen och dina följare belönar äkta kunskap och personlighet. En bra tumregel: 70 % värde för läsaren, 30 % om er verksamhet.",
-          "LinkedIn Ads är dyrare än Facebook – typiskt 50–200 kr per klick (CPC) beroende på målgrupp och budgivning. Minimumbudgeten är ungefär 110 kr per dag. Trots det höga priset är ofta ROAS bättre för B2B eftersom målgruppen är mer kvalificerad. Vi rekommenderar en månadsbudget på minst 5 000–8 000 kr för att få meningsfull data.",
+          "LinkedIn Ads är dyrare än Facebook – typiskt 50–200 kr per klick (CPC) beroende på målgrupp och budgivning. Minimumbudgeten är ungefär 110 kr per dag. Trots det höga priset är ofta ROAS bättre för B2B eftersom målgruppen är mer kvalificerad. Vi rekommenderar en annonsbudget på 5 000–8 000 kr i månaden för att få tillräckligt med data för att utvärdera kampanjen.",
           "De snabbaste sätten: be alla anställda följa och interagera med sidan, publicera värdefullt innehåll regelbundet (2–3 gånger per vecka), tagga relevanta personer och företag i inläggen, delta i kommentarsfält hos branschrelevanta inlägg, och kör LinkedIn Follower-annonser om du vill accelerera tillväxten med betalt."
         ]
       },
@@ -1483,8 +1494,9 @@ export const blogPosts = [
         ]
       }
     ],
-    "authorName": "Plasma MEDIA AB Social-team",
-    "authorRole": "Specialister på innehåll och innehållsplanering"
+    "imageAlt": "Två personer i skyddshjälmar på väg genom en verkstadshall.",
+    "authorName": "Viktor Hagman",
+    "authorRole": "Produktion och digital utveckling"
   },
   {
     "slug": "konverteringsoptimering-hemsida",
@@ -1624,8 +1636,9 @@ export const blogPosts = [
         ]
       }
     ],
-    "authorName": "Plasma MEDIA AB Webbteam",
-    "authorRole": "Webbstrateger och designers för konverterande hemsidor"
+    "imageAlt": "En hand öppnar glasdörren till en butik.",
+    "authorName": "Viktor Hagman",
+    "authorRole": "Produktion och digital utveckling"
   },
   {
     "slug": "remarketing-google-ads",
@@ -1765,8 +1778,9 @@ export const blogPosts = [
         ]
       }
     ],
-    "authorName": "Plasma MEDIA AB Ads-team",
-    "authorRole": "Specialister på Google Ads, mätning och konvertering"
+    "imageAlt": "Ett tåg följer en kurva genom skogen i det låga solljuset.",
+    "authorName": "Viktor Hagman",
+    "authorRole": "Produktion och digital utveckling"
   },
   {
     "slug": "innehallskalender-sociala-medier",
@@ -1906,8 +1920,9 @@ export const blogPosts = [
         ]
       }
     ],
-    "authorName": "Plasma MEDIA AB Social-team",
-    "authorRole": "Specialister på innehåll och innehållsplanering"
+    "imageAlt": "Fotografier från olika miljöer placeras i en publiceringsplan.",
+    "authorName": "Viktor Hagman",
+    "authorRole": "Produktion och digital utveckling"
   },
   {
     "slug": "vad-kostar-digital-marknadsforing",
@@ -2044,8 +2059,9 @@ export const blogPosts = [
         ]
       }
     ],
-    "authorName": "Albin på Plasma MEDIA AB",
-    "authorRole": "Digital strateg på Plasma MEDIA AB"
+    "imageAlt": "En balansvåg i mässing med små träklossar.",
+    "authorName": "Albin Hagman",
+    "authorRole": "Strategi och kundrelationer"
   },
   {
     "slug": "ai-seo-ai-overviews",
@@ -2216,8 +2232,9 @@ export const blogPosts = [
         ]
       }
     ],
-    "authorName": "Albin på Plasma MEDIA AB",
-    "authorRole": "Digital strateg på Plasma MEDIA AB"
+    "imageAlt": "Överlappande skivor av grönt glas som bryter ljuset.",
+    "authorName": "Albin Hagman",
+    "authorRole": "Strategi och kundrelationer"
   },
   {
     "slug": "vaelja-ratt-webbyra",
@@ -2357,8 +2374,9 @@ export const blogPosts = [
         ]
       }
     ],
-    "authorName": "Albin på Plasma MEDIA AB",
-    "authorRole": "Digital strateg på Plasma MEDIA AB"
+    "imageAlt": "Två förslag på webbdesign jämförs på ett mötesbord.",
+    "authorName": "Albin Hagman",
+    "authorRole": "Strategi och kundrelationer"
   },
   {
     "slug": "google-ads-budget",
@@ -2498,8 +2516,9 @@ export const blogPosts = [
         ]
       }
     ],
-    "authorName": "Plasma MEDIA AB Ads-team",
-    "authorRole": "Specialister på Google Ads, mätning och konvertering"
+    "imageAlt": "En pil mitt i en måltavla med gröna ringar.",
+    "authorName": "Albin Hagman",
+    "authorRole": "Strategi och kundrelationer"
   },
   {
     "slug": "vad-ar-content-marketing",
@@ -2639,8 +2658,9 @@ export const blogPosts = [
         ]
       }
     ],
-    "authorName": "Albin på Plasma MEDIA AB",
-    "authorRole": "Digital strateg på Plasma MEDIA AB"
+    "imageAlt": "En kamera på stativ inför en intervju i en keramikverkstad.",
+    "authorName": "Albin Hagman",
+    "authorRole": "Strategi och kundrelationer"
   },
   {
     "slug": "meta-ads-vs-google-ads",
@@ -2826,8 +2846,9 @@ export const blogPosts = [
         ]
       }
     ],
-    "authorName": "Plasma MEDIA AB Ads-team",
-    "authorRole": "Specialister på Google Ads, mätning och konvertering"
+    "imageAlt": "En grön cykel i ett skyltfönster med utsikt mot en stadsgata.",
+    "authorName": "Viktor Hagman",
+    "authorRole": "Produktion och digital utveckling"
   }
 ];
 

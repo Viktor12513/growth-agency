@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kundportal | Plasma Media</title>
+  <meta name="description" content="Öppna din månadsrapport från Plasma Media.">
+  <link rel="canonical" href="https://www.plasmamedia.se/kundportal/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#061612">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="Kundportal | Plasma Media">
+  <meta property="og:description" content="Öppna din månadsrapport från Plasma Media.">
+  <meta property="og:url" content="https://www.plasmamedia.se/kundportal/">
+  <meta property="og:image" content="https://www.plasmamedia.se/images/plasma-glass.webp">
+  <meta name="robots" content="noindex,nofollow">
+</head>
+<body class="studio">
+<main id="main-content">
+<section class="block">
+    <div class="pm-wrap split">
+      <div>
+        <p class="label">Kundportal</p>
+        <h1>Er <em>månadsrapport.</em></h1>
+        <p>Välj rapportfilen från Plasma Media och ange koden ni har fått separat. Filen öppnas lokalt på enheten.</p>
+        <a class="inline" href="mailto:albin@plasmamedia.se">Behöver ni hjälp?</a>
+      </div>
+      <form class="tool" id="open-report">
+        <label>Rapportfil (.plasma)<input type="file" name="report" accept=".plasma" required></label>
+        <label>Rapportkod<input name="key" type="password" maxlength="64" autocomplete="off" required></label>
+        <button class="action">Öppna rapport</button>
+        <div role="status"></div>
+      </form>
+      <div id="client-report" class="report-data" hidden>
+        <div aria-live="polite"></div>
+        <button class="inline">Stäng rapport</button>
+      </div>
+    </div>
+  </section>
+  <!-- reporting -->
+  <script type="module" src="/src/report.js"></script>
+</main>
+</body>
+</html>

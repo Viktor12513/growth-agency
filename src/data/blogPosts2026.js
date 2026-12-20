@@ -11,7 +11,7 @@ const baseBlogPosts2026 = [
     excerpt: "En praktisk guide till Google Ads-kostnader 2026: annonsbudget, klickpris, byr&aring;arvode och hur du r&auml;knar p&aring; kostnad per lead.",
     coverStyle: "ads",
     icon: "chart",
-    featured: true,
+    featured: false,
     contentSections: [
       {
         heading: "Kort svar: vad kostar Google Ads 2026?",
@@ -56,8 +56,9 @@ const baseBlogPosts2026 = [
         ]
       }
     ],
-    authorName: "Plasma MEDIA AB Ads-team",
-    authorRole: "Specialister på Google Ads, mätning och konvertering"
+    imageAlt: "En upplyst reklamskylt intill en förbipasserande spårvagn.",
+    authorName: "Albin Hagman",
+    authorRole: "Strategi och kundrelationer"
   },
   {
     slug: "vad-kostar-seo-2026",
@@ -106,8 +107,9 @@ const baseBlogPosts2026 = [
         ]
       }
     ],
-    authorName: "Plasma MEDIA AB SEO-team",
-    authorRole: "Specialister på SEO, innehåll och lokal synlighet"
+    imageAlt: "En skalenlig modell av byggnader i olika höjd bredvid mätverktyg.",
+    authorName: "Albin Hagman",
+    authorRole: "Strategi och kundrelationer"
   },
   {
     slug: "hur-syns-man-i-chatgpt",
@@ -156,8 +158,9 @@ const baseBlogPosts2026 = [
         ]
       }
     ],
-    authorName: "Plasma MEDIA AB SEO-team",
-    authorRole: "Specialister på SEO, innehåll och AI-synlighet"
+    imageAlt: "En tallkvist i skärpa genom en stor rund lins.",
+    authorName: "Viktor Hagman",
+    authorRole: "Produktion och digital utveckling"
   },
   {
     slug: "bygg-wordpress-hemsida-2026",
@@ -213,8 +216,9 @@ const baseBlogPosts2026 = [
         ]
       }
     ],
-    authorName: "Plasma MEDIA AB webbteam",
-    authorRole: "Specialister på webbdesign, konvertering och teknisk kvalitet"
+    imageAlt: "En webbutvecklare arbetar med en layout med naturbilder.",
+    authorName: "Viktor Hagman",
+    authorRole: "Produktion och digital utveckling"
   }
 ];
 

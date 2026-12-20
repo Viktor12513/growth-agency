@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gratis analyser för SEO, AI och Google Maps | Plasma Media</title>
+  <meta name="description" content="Jämför er hemsida med en konkurrent, granska AI-svar och följ synligheten på Google Maps. Testa också 22 kontroller av webbplatsens SEO och kontaktvägar.">
+  <link rel="canonical" href="https://www.plasmamedia.se/verktyg/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#061612">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="Gratis analyser för SEO, AI och Google Maps | Plasma Media">
+  <meta property="og:description" content="Jämför er hemsida med en konkurrent, granska AI-svar och följ synligheten på Google Maps. Testa också 22 kontroller av webbplatsens SEO och kontaktvägar.">
+  <meta property="og:url" content="https://www.plasmamedia.se/verktyg/">
+  <meta property="og:image" content="https://www.plasmamedia.se/images/atelje.webp">
+</head>
+<body class="studio">
+<main id="main-content">
+<section class="block mast">
+    <div class="pm-wrap gallery" data-shape="klein">
+      <div>
+        <p class="label">Verktyg</p>
+        <h1>Hur hittar <em>kunden er?</em></h1>
+        <p>Jämför er sida med en konkurrent, undersök AI-svar eller se hur ni syns på kartan. Verktygen är kostnadsfria och kräver ingen registrering.</p>
+        <div class="actions"><div class="topics"><a class="inline" href="#analys">Hemsidetest</a>
+          <a class="inline" href="#synlighet">Konkurrenter, AI &amp; Maps</a>
+          <a class="inline" href="#behovsanalys">Behovsanalys</a>
+          <a class="inline" href="#kalkyl">Kalkyl</a>
+          <a class="inline" href="/ai-automation/#ai-labbet">AI-labbet</a>
+          <a class="inline" href="#assistent">Fråga Plasma</a></div></div>
+      </div>
+      <div class="sculpture" role="img" aria-label="Kleinflaska i grönt glas. Halsen passerar genom sidan och fortsätter in i botten.">
+        <img src="/images/kleinflaska.webp" width="1000" height="1000" alt="">
+        <canvas hidden></canvas>
+      </div>
+      <button class="motion" type="button" aria-label="Pausa animationen" hidden><span></span></button>
+      <script type="module" src="/src/klein.js"></script>
+    </div>
+  </section>
+  <section class="block paper" id="analys">
+    <div class="pm-wrap split">
+      <div>
+        <p class="label">Kostnadsfri analys</p>
+        <h2>SEO och <em>hemsideanalys.</em></h2>
+        <p>Vi gör 22 kontroller av en valfri sida. Lägg till en sökfras för att se var den förekommer. Testa gärna en specifik tjänstesida.</p>
+        <details class="audit-scope">
+          <summary>Vad ingår i testet?</summary>
+          <p>Vi granskar sidans HTML och serverns svar. Vi kontrollerar bland annat indexeringsspärrar, rubriker, bilder, formulär och länkar till avsnitt på samma sida.</p>
+          <p>Testet kör inga skript och besöker inga andra länkar. Sökplaceringar, faktisk indexering, laddningstid i mobilen och utseende behöver mätas separat.</p>
+        </details>
+      </div>
+      <form id="audit" class="tool">
+        <label for="url">Webbadress</label>
+        <input id="url" type="text" inputmode="url" autocapitalize="off" spellcheck="false" placeholder="ertforetag.se/takbyte/" maxlength="500" aria-describedby="url-hint" required>
+        <span class="form-help" id="url-hint">Ange en offentlig HTTPS-sida utan personuppgifter eller spårningsparametrar.</span>
+        <label for="phrase">Sökfras <span>(valfritt)</span></label>
+        <input id="phrase" type="text" placeholder="Till exempel takläggare Malmö" maxlength="100">
+        <button class="action" type="submit">Analysera sidan</button>
+        <div id="audit-status" role="status"></div>
+      </form>
+    </div>
+    <section class="pm-wrap audit-report" id="report" tabindex="-1" aria-labelledby="audit-title" hidden></section>
+  </section>
+  <section class="block" id="synlighet">
+    <div class="pm-wrap split">
+      <div>
+        <p class="label">Tre kostnadsfria analyser</p>
+        <h2>Vad ser kunden <em>innan ni hörs?</em></h2>
+        <p>Välj den situation som ligger närmast en vanlig affär hos er. Varje analys har ett fiktivt exempel så att ni kan se rapporten direkt.</p>
+      </div>
+      <div class="lines">
+        <a href="/verktyg/konkurrentanalys/"><strong>Konkurrentanalys</strong><span>Jämför innehåll och kontaktvägar på två publika webbsidor.</span></a>
+        <a href="/verktyg/ai-synlighet/"><strong>AI-synlighetsanalys</strong><span>Klistra in AI-svar och se om företagsnamnet eller domänen finns med.</span></a>
+        <a href="/verktyg/google-maps/"><strong>Google Maps-analys</strong><span>Gör en lokal sökning och jämför er profil med en annan verksamhet.</span></a>
+      </div>
+    </div>
+  </section>
+  <section class="block paper" id="behovsanalys">
+    <div class="pm-wrap split">
+      <div>
+        <h2>Vad behöver <em>ert företag?</em></h2>
+        <p>Svara på tre frågor så föreslår vi ett första steg. Ni kan ta med svaren till ett möte.</p>
+      </div>
+      <form id="needs" class="tool">
+        <label>Vad vill ni förbättra?
+          <select name="goal" required>
+            <option value="">Välj mål</option>
+            <option value="find">Fler ska hitta oss på Google</option>
+            <option value="web">Fler besökare ska kontakta oss</option>
+            <option value="content">Visa upp vårt arbete oftare</option>
+            <option value="flow">Hantera förfrågningar snabbare</option>
+            <option value="brand">Göra vårt erbjudande tydligare</option>
+            <option value="email">Få tidigare kunder att komma tillbaka</option>
+            <option value="all">Samordna hela marknadsföringen</option>
+          </select>
+        </label>
+        <label>Vilka vill ni nå?
+          <select name="market" required>
+            <option value="">Välj marknad</option>
+            <option value="local">Kunder på en ort</option>
+            <option value="regional">Flera orter i samma region</option>
+            <option value="national">Kunder i hela Sverige</option>
+          </select>
+        </label>
+        <label>När vill ni nå kunderna?
+          <select name="timing" required>
+            <option value="">Välj tidsperspektiv</option>
+            <option value="now">Så snart som möjligt</option>
+            <option value="season">Inför nästa säsong</option>
+            <option value="long">Löpande över året</option>
+          </select>
+        </label>
+        <button class="action">Visa rekommendation</button>
+        <div id="advice" role="status"></div>
+      </form>
+    </div>
+  </section>
+  <!-- calculator -->
+  <section class="block" id="assistent">
+    <div class="pm-wrap split guide-grid">
+      <div class="guide-intro">
+        <p class="label">Digital rådgivning</p>
+        <h2>Fråga <em>Plasma.</em></h2>
+        <p>Berätta vad ni säljer, var ni jobbar och vad ni vill uppnå. Be om en plan, testa en annonsidé eller ställ en följdfråga om er kalkyl.</p>
+        <div id="guide-examples" class="guide-options" aria-label="Prova en fråga">
+          <button type="button">Jag driver en takfirma i Lund och har en marknadsföringsbudget på 15 000 kr i månaden. Hur bör jag fördela budgeten för att få fler kunder?</button>
+          <button type="button">Hur får vår flyttfirma i Malmö bättre leads?</button>
+          <button type="button">Vad kan en AI-agent göra för en elfirma?</button>
+          <button type="button">Tolka min kalkyl</button>
+        </div>
+        <details id="guide-history" hidden><summary>Tidigare svar</summary></details>
+      </div>
+      <div class="guide-main">
+        <div class="guide-tools" hidden>
+          <span id="guide-context"></span>
+          <button type="button" class="inline" id="guide-clear">Börja om</button>
+        </div>
+        <div id="reply" role="status" tabindex="-1"></div>
+        <div id="guide-next" class="guide-options"></div>
+        <form id="guide" autocomplete="off">
+          <label for="question">Vad undrar du?</label>
+          <textarea id="question" rows="3" placeholder="Vi är elektriker i Örebro. Vilka sökord ska vi satsa på?" maxlength="600" required></textarea>
+          <div class="guide-send">
+            <button type="submit" class="action">Fråga Plasma <span aria-hidden="true">↗</span></button>
+            <small>Svaren bygger på våra guider och branschexempel. Samtalet stannar i webbläsaren tills du börjar om eller laddar om sidan.</small>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+  <section class="paper editorial reverse">
+    <img class="studio-photo" src="/images/atelje.webp" srcset="/images/atelje-720.webp 720w, /images/atelje.webp 1536w" sizes="(max-width: 740px) 100vw, 50vw" width="1536" height="1024" alt="Solen faller över en trämodell och ritningar på ett ateljébord" loading="lazy" decoding="async">
+    <div>
+      <p class="label">Nästa steg</p>
+      <h2>Vad säger <em>siffrorna?</em></h2>
+      <p>En rapport visar vad som går att förbättra. I ett första samtal kopplar vi resultaten till kostnaden för att vinna ett uppdrag och den kapacitet ni faktiskt har.</p>
+      <a class="inline" href="/kontakt/">Gå igenom analysen med oss</a>
+    </div>
+  </section>
+  <!-- inquiry -->
+  <script type="module" src="/src/tools.js"></script>
+  <script type="module" src="/src/audit.js"></script>
+</main>
+</body>
+</html>

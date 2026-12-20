@@ -1,975 +1,128 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sv">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SEO-byrå – sökmotoroptimering för företag | Plasma MEDIA AB</title>
-<meta name="description" content="Plasma MEDIA AB hjälper svenska företag att synas på Google med sökmotoroptimering. Teknisk SEO, innehåll, lokala sökningar och intern länkning.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://www.plasmamedia.se/seo/">
-<meta property="og:title" content="SEO – Sökmotoroptimering för svenska företag | Plasma MEDIA AB">
-<meta property="og:description" content="Syns när dina kunder söker på Google. Vi hanterar teknisk SEO, innehåll och länkbyggnad – du ser resultaten.">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="sv_SE">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "SEO – Sökmotoroptimering",
-  "provider": { "@type": "Organization", "name": "Plasma MEDIA AB", "url": "https://www.plasmamedia.se" },
-  "description": "Professionell sökmotoroptimering för svenska små- och medelstora företag. Teknisk SEO, on-page optimering och länkbyggnad.",
-  "areaServed": { "@type": "Country", "name": "Sverige" },
-  "url": "https://www.plasmamedia.se/seo"
-}
-</script>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Startsida", "item": "https://www.plasmamedia.se/" },
-    { "@type": "ListItem", "position": 2, "name": "SEO", "item": "https://www.plasmamedia.se/seo" }
-  ]
-}
-</script>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-
-<link rel="stylesheet" href="/assets/seo.css">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-ML4E8DFP54"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-ML4E8DFP54');
-</script>
-  <link rel="stylesheet" href="/assets/footer-areas.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Hur lång tid tar det innan SEO ger resultat?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "De flesta kunder ser tydliga förbättringar i rankingen inom 3–6 månader. Tekniska förbättringar och lokala sökord kan ge resultat snabbare. SEO bygger auktoritet över tid – ju längre vi arbetar tillsammans, desto starkare och mer stabila blir resultaten."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Hur lång är leveranstiden?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Leverans av vår produkt sker normalt inom 1–3 veckor från godkänd offert och mottaget material. SEO-arbetet kan starta omgående, men synliga resultat byggs upp över tid."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Kan ni garantera förstaplats på Google?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Nej – och var skeptisk mot byråer som lovar det. Ingen kan garantera exakta placeringar eftersom Google styr algoritmerna. Vad vi kan garantera är ett strukturerat, datadrivet arbete som konsekvent förbättrar din synlighet, mer trafik och fler leads."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Behöver jag redan ha en hemsida?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ja, du behöver en hemsida för att arbeta med SEO. Om du inte har en ännu kan vi bygga en som är SEO-optimerad från grunden – det ger de bästa förutsättningarna och snabbast möjliga resultat. SEO-paketen finns som 6, 12 eller 24 månaders avtal med rabatten inräknad."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Vad skiljer er SEO från andra byråer?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Vi jobbar uteslutande med svenska små- och medelstora företag och förstår din vardag. Du har alltid en och samma kontaktperson, månadsrapporter på vanlig svenska (inte teknisk jargong) och vi visar exakt vad varje åtgärd ger. Vi arbetar med tydliga avtalsperioder och villkor, så du vet vad som gäller från start."
-      }
-    }
-  ]
-}
-</script>
-<style id="plasmamedia-brand-overrides">
-.nav-logo .logo-domain,
-.footer-logo .logo-domain {
-  color: var(--forest, #1a3a1f) !important;
-  font: inherit;
-  font-weight: inherit;
-}
-footer .footer-logo .logo-domain {
-  color: #fff !important;
-}
-.brand-owner {
-  white-space: nowrap;
-}
-@media (max-width: 560px) {
-  .brand-owner { white-space: normal; }
-}
-</style>
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="alternate icon" type="image/png" href="/favicon.png">
-<link rel="stylesheet" href="/assets/site-shell.css?v=20260823a">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SEO och sökmotoroptimering för företag | Plasma Media</title>
+  <meta name="description" content="Lokal SEO från 3 995 kr/mån och bredare sökmotoroptimering från 5 995 kr/mån. Vi arbetar med sökintention, teknik, innehåll och AI-synlighet.">
+  <link rel="canonical" href="https://www.plasmamedia.se/seo/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#061612">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="SEO och sökmotoroptimering för företag | Plasma Media">
+  <meta property="og:description" content="Lokal SEO från 3 995 kr/mån och bredare sökmotoroptimering från 5 995 kr/mån. Vi arbetar med sökintention, teknik, innehåll och AI-synlighet.">
+  <meta property="og:url" content="https://www.plasmamedia.se/seo/">
+  <meta property="og:image" content="https://www.plasmamedia.se/images/trappa.webp">
 </head>
-<body>
-
-<svg class="icon-sprite" aria-hidden="true" focusable="false">
-  <symbol id="icon-check" viewBox="0 0 12 12">
-    <polyline points="2,6 5,9 10,3"></polyline>
-  </symbol>
-  <symbol id="icon-minus" viewBox="0 0 12 12">
-    <line x1="2" y1="6" x2="10" y2="6"></line>
-  </symbol>
-</svg>
-
-
-<a href="#main-content" class="skip-link">Hoppa till innehållet</a>
-
-<header role="banner">
-<nav aria-label="Huvudnavigation">
-  <a href="/" class="nav-logo" aria-label="Plasma MEDIA AB – startsida">Plasma<span> MEDIA</span><span class="logo-domain"> AB</span></a>
-  <ul class="nav-links">
-    <li><a href="/hemsida/">Hemsidor</a></li>
-    <li class="nav-dropdown">
-      <a href="/seo/" class="nav-dropdown-trigger" aria-haspopup="true">SEO</a>
-      <div class="nav-dropdown-menu" aria-label="SEO undermeny">
-        <a href="/seo/">
-          <strong>SEO – sökmotoroptimering</strong>
-          <span>Så hjälper vi företag att synas organiskt på Google.</span>
-        </a>
-        <a href="/seo-pris/">
-          <strong>SEO-priser</strong>
-          <span>Vad SEO kostar och hur du väljer rätt nivå.</span>
-        </a>
-        <a href="/lokal-seo/">
-          <strong>Lokal SEO</strong>
-          <span>Syns i Google Maps och i sökningar nära kunden.</span>
-        </a>
-        <a href="/seo-byra-smaforetag/">
-          <strong>SEO byrå för småföretag</strong>
-          <span>Praktisk SEO-hjälp för mindre företag.</span>
-        </a>
-        <a href="/internationell-seo/">
-          <strong>Internationell SEO</strong>
-          <span>Strategi för språk, länder och hreflang.</span>
-        </a>
-        <a href="/blogg/hur-lang-tid-tar-seo/">
-          <strong>Hur lång tid tar SEO?</strong>
-          <span>Guide med realistisk tidslinje och vanliga misstag.</span>
-        </a>
-      </div>
-    </li>
-    <li><a href="/google-ads/">Google Ads</a></li>
-    <li><a href="/priser/">Priser</a></li>
-<li><a href="/blogg/">Blogg</a></li>
-    <li><a href="/faq/">FAQ</a></li>
-    <li><a href="/om-oss/">Om oss</a></li>
-  </ul>
-  <div class="nav-right">
-    <a href="/kontakt/#contact-form" class="nav-cta">Kontakta oss</a>
-    <button class="nav-hamburger" id="hamburger" aria-label="Öppna meny" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
-</header>
-
-<nav aria-label="Brödsmulor" class="breadcrumb">
-  <ol>
-    <li><a href="/">Startsida</a></li>
-    <li aria-current="page">SEO – Sökmotoroptimering</li>
-  </ol>
-</nav>
-
+<body class="studio">
 <main id="main-content">
-
-<!-- ═══════════ HERO ═══════════ -->
-<section class="hero" aria-labelledby="hero-h1">
-  <div class="hero-inner">
-    <div class="hero-text">
-      <div class="hero-pill">
-        <svg width="10" height="10" viewBox="0 0 12 12" fill="currentColor"><circle cx="6" cy="6" r="6"/></svg>
-        Sökmotoroptimering
+<section class="block mast">
+    <div class="pm-wrap split">
+      <div>
+        <p class="label">SEO &amp; AI-synlighet</p>
+        <h1>SEO för <em>tjänsteföretag.</em></h1>
+        <p>Vi utgår från de ord era kunder använder. Tillsammans väljer vi vilka tjänster, orter och frågor ni ska synas för.</p>
+        <div class="actions"><a class="action" href="/kontakt/?service=seo">Boka ett möte</a>
+          <a class="inline" href="/verktyg/#analys">Testa er hemsida</a></div>
       </div>
-      <h1 id="hero-h1">Vi hjälper dig<br> toppa Google –<br> och <em>hålla dig kvar</em></h1>
-      <p class="hero-sub">När din kund söker på Google ska de hitta dig – inte din konkurrent. Vi fixar det, utan krångel.</p>
-      <div class="hero-btns">
-        <a href="/kontakt/#contact-form" class="btn-primary">
-          Gratis SEO-analys
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-        <a href="/priser/" class="btn-secondary">Se priser</a>
-      </div>
-    </div>
-    <div class="google-mockup" role="img" aria-label="Illustration av Google-sökresultat som visar plasmamedia.se i toppen">
-      <div class="g-bar">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-        <span>rörmokare stockholm</span>
-      </div>
-      <div class="g-result top-result">
-        <div class="g-label">✦ Din hemsida – med Plasma MEDIA AB SEO</div>
-        <div class="g-title">Rörmokare Stockholm – Snabb hjälp dygnet runt</div>
-        <div class="g-url">plasmamedia-kund.se › tjanster › ror</div>
-        <div class="g-desc">Certifierad rörmokare i Stockholm. Vi är på plats inom 60 min. Boka online eller ring oss direkt – fast pris, inga överraskningar.</div>
-      </div>
-      <div class="g-result">
-        <div class="g-title g-title-gray">Rörmokaren AB – Stockholm</div>
-        <div class="g-url g-url-gray">rormokarenab.se</div>
-        <div class="g-desc g-desc-gray">Välkommen till Rörmokaren AB. Vi utför VVS-arbeten i Stockholmsregionen...</div>
-      </div>
-      <div class="g-result">
-        <div class="g-title g-title-gray">Stockholm Rör & VVS</div>
-        <div class="g-url g-url-gray">stockholmror.se</div>
-        <div class="g-desc g-desc-gray">Auktoriserad VVS-firma. Kontakta oss för offert på rörarbeten...</div>
-      </div>
-      <div class="mockup-caption">Så här ser det ut när vi gjort jobbet</div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ TRUST STRIP ═══════════ -->
-<div class="trust-strip" aria-label="Snabbfakta om SEO hos Plasma MEDIA AB">
-  <div class="trust-inner">
-    <div class="trust-item">
-      <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
-      Teknisk SEO ingår
-    </div>
-    <div class="trust-item">
-      <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
-      Innehållsplan varje månad
-    </div>
-    <div class="trust-item">
-      <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
-      Tydlig rapportering
-    </div>
-    <div class="trust-item">
-      <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
-      Lokal SEO för svenska städer
-    </div>
-    <div class="trust-item">
-      <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
-      Strategi för fler leads
-    </div>
-  </div>
-</div>
-
-<!-- ═══════════ VAD ÄR SEO ═══════════ -->
-<section class="what-seo" aria-labelledby="what-seo-h2">
-  <div class="what-grid">
-    <div class="what-text">
-      <span class="section-tag">Vad är SEO?</span>
-      <h2 id="what-seo-h2">Synlighet som inte kostar en krona per klick</h2>
-      <p>SEO – sökmotoroptimering – handlar om att göra din hemsida så relevant och trovärdig att Google väljer att visa den högt upp i sökresultaten när dina kunder söker efter det du erbjuder.</p>
-      <p>Till skillnad från Google Ads betalar du <strong>inte per klick</strong>. När du väl rankar högt flödar trafiken – dag och natt, även när du sover.</p>
-      <p>Det tar tid att bygga, men när det väl sitter är det det <strong>mest kostnadseffektiva sättet</strong> att skaffa nya kunder digitalt.</p>
-      <div class="seo-stat-row">
-        <div class="seo-stat">
-          <div class="seo-stat-num">68%</div>
-          <div class="seo-stat-label">av alla köpresor börjar med en Google-sökning</div>
+      <div class="demo">
+        <p class="label">Exempel på sökningar</p>
+        <div class="switch" role="group" aria-label="Exempel på sökningar">
+          <button aria-pressed="true" data-tab="0">Lokalt</button>
+          <button aria-pressed="false" data-tab="1">Företag</button>
+          <button aria-pressed="false" data-tab="2">Rådgivning</button>
         </div>
-        <div class="seo-stat">
-          <div class="seo-stat-num">75%</div>
-          <div class="seo-stat-label">klickar aldrig förbi sida 1 på Google</div>
-        </div>
-        <div class="seo-stat">
-          <div class="seo-stat-num">27%</div>
-          <div class="seo-stat-label">av alla klick går till det översta organiska resultatet</div>
+        <div aria-live="polite">
+          <div data-panel><h3>”elektriker Helsingborg”</h3><p>Visa område, behörigheter, kontaktvägar och tillgänglighet. Håll företagsprofilen och hemsidan uppdaterade tillsammans.</p></div>
+          <div data-panel hidden><h3>”takunderhåll avtal brf”</h3><p>Beskriv vad avtalet täcker, hur ni dokumenterar besiktningen och vad styrelsen behöver för en offert.</p></div>
+          <div data-panel hidden><h3>”vad kostar ett samboavtal?”</h3><p>Förklara vad som påverkar priset, vem som hjälper till och vilka underlag kunden kan förbereda.</p></div>
         </div>
       </div>
     </div>
+  </section>
+  <section class="block paper">
+    <div class="pm-wrap split">
+      <div>
+        <h2>Lokal eller <em>bredare SEO?</em></h2>
+        <p>Lokal SEO börjar på 3 995 kr per månad. För större marknader börjar vi på 5 995 kr per månad, exklusive moms.</p>
+        <a class="inline" href="/seo-pris/">Vad påverkar priset?</a>
+      </div>
+      <div class="lines">
+        <a href="/lokal-seo/"><strong>Lokal SEO</strong><span>Google Maps, företagsprofil och lokal synlighet.</span></a>
+        <a href="/seo-byra-smaforetag/"><strong>SEO för småföretag</strong><span>Prioritera sidorna som kan ge ert nästa uppdrag.</span></a>
+        <a href="/skalbar-lokal-seo/"><strong>Flera orter</strong><span>Ge varje ortssida ett eget syfte.</span></a>
+        <a href="/internationell-seo/"><strong>Internationell SEO</strong><span>Struktur och innehåll för flera språk och marknader.</span></a>
+      </div>
+    </div>
+  </section>
+  <section class="block" id="seo-clusters">
+    <div class="pm-wrap split">
+      <div>
+        <h2>Så utvecklar vi <em>er synlighet.</em></h2>
+        <p>Vi börjar med teknik och sökfrågor, förbättrar innehållet och följer vilka sökningar som leder till samtal och offerter.</p>
+        <a class="inline" href="/blogg/hur-lang-tid-tar-seo/">Hur lång tid tar SEO?</a>
+      </div>
+      <div class="topics"><a class="inline" href="/teknisk-seo/">Teknisk SEO</a>
+        <a class="inline" href="/on-page-seo/">On-page SEO</a>
+        <a class="inline" href="/off-page-seo/">Off-page SEO</a>
+        <a class="inline" href="/innehallsanalys-seo/">Innehållsanalys</a>
+        <a class="inline" href="/seo-anpassade-texter/">SEO-texter</a>
+        <a class="inline" href="/lankstrategi/">Länkstrategi</a>
+        <a class="inline" href="/ai-seo/">AI-synlighet</a>
+        <a class="inline" href="/shopify-seo/">Shopify SEO</a>
+        <a class="inline" href="/youtube-seo/">YouTube SEO</a>
+        <a class="inline" href="/app-store-optimering/">App Store-optimering</a>
+        <a class="inline" href="/sitemigrering-seo/">Sitemigrering</a>
+        <a class="inline" href="/casino-seo/">SEO för spelbolag</a></div>
+    </div>
+  </section>
+  <section class="block paper" id="guide">
+    <div class="pm-wrap split">
+      <div>
+        <p class="label">SEO från grunden</p>
+        <h2>Från sökning <em>till affär.</em></h2>
+        <p>En sida om takbyte behöver hjälpa både villaägaren som jämför priser och styrelsen som ska förbereda ett beslut. Så här tar vi reda på vad som saknas.</p>
+        <a class="inline" href="/verktyg/#analys">Gör en kostnadsfri hemsideanalys</a>
+      </div>
+      <div class="sectors">
+        <details id="guide-ranking">
+          <summary>Hur fungerar rankning på Google?</summary>
+          <p>Vi undersöker vilka sidor som visas för en viss sökning. Finns det mest lokala företag, guider eller prisexempel? Det ger en ledtråd till vilket slags svar kunden förväntar sig och vilken sida vi ska förbättra.</p>
+        </details>
+        <details id="guide-keywords">
+          <summary>Vilka sökord ska vi börja med?</summary>
+          <p>”Livslängd på plåttak” passar i en guide. ”Offert plåttak Lund” hör hemma på en tjänstesida. Vi väger antalet sökningar mot var ni arbetar och vad ett vunnet uppdrag är värt.</p>
+        </details>
+        <details id="guide-content">
+          <summary>Vad behöver stå på tjänstesidan?</summary>
+          <p>Beskriv vad som ingår, vilka val som påverkar priset och hur lång tid arbetet tar. Visa gärna ett färdigt uppdrag och gör det enkelt att skicka bilder eller boka en besiktning.</p>
+        </details>
+        <details id="guide-technical">
+          <summary>Vad kontrollerar ni tekniskt?</summary>
+          <p>Vi kontrollerar att sökmotorer kan läsa och indexera viktiga sidor. Vi tittar på bland annat laddningstid i mobilen, interna länkar, omdirigeringar och vilken version av varje sida som anges som huvudadress.</p>
+        </details>
+        <details id="guide-local">
+          <summary>Hur stärker man lokal synlighet?</summary>
+          <p>Håll företagets kontaktuppgifter och öppettider aktuella. Visa vilka områden ni täcker och ge exempel på uppdrag i närheten. Se hur vi arbetar som <a class="inline" href="/webbyra-helsingborg/">webbyrå i Helsingborg</a>.</p>
+        </details>
+        <details id="guide-measure">
+          <summary>Hur vet vi att arbetet ger resultat?</summary>
+          <p>Vi följer visningar och klick i Google Search Console. Sedan stämmer vi av vilka samtal och offertförfrågningar som blev bokade uppdrag. För säsongstjänster jämför vi även med samma period föregående år när det finns data.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section class="block-dark editorial">
+    <img class="studio-photo" src="/images/trappa.webp" srcset="/images/trappa-720.webp 720w, /images/trappa.webp 1536w" sizes="(max-width: 740px) 100vw, 50vw" width="1536" height="1024" alt="En spiraltrappa med bronsräcke och solbelysta stensteg" loading="lazy" decoding="async">
     <div>
-      <div class="analogy-box">
-        <p>Tänk på Google som en stad med miljoner butiker. SEO är konsten att flytta din butik från en bakgata till stadens bästa läge – så att folk hittar dig utan att du behöver ropa ut dig.</p>
-        <div class="analogy-source">— Vår filosofi på Plasma MEDIA AB</div>
-      </div>
+      <p class="label">Från sökning till offert</p>
+      <h2>Vilken sida ska <em>kunden hitta?</em></h2>
+      <p>Den som söker efter takläckage vill få hjälp nu. Inför ett takbyte behövs i stället referenser, prisbild och en tid för besiktning. Vi utformar landningssidorna efter skillnaden.</p>
+      <a class="inline" href="/verktyg/#analys">Testa er viktigaste sida</a>
     </div>
-  </div>
-</section>
-
-<!-- ═══════════ PASSAR SEO DIG ═══════════ -->
-<section class="seo-fit" aria-labelledby="seo-fit-h2">
-  <div class="container">
-    <div class="seo-fit-header">
-      <span class="section-tag">Passar SEO dig?</span>
-      <h2 class="section-title" id="seo-fit-h2">SEO är rätt när du vill bli hittad utan att köpa varje klick</h2>
-      <p class="section-lead">Vi bygger SEO för företag som vill skapa en stabil källa till trafik, förfrågningar och försäljning via Google.</p>
-    </div>
-    <div class="seo-fit-grid">
-      <article class="seo-fit-card">
-        <div class="seo-fit-icon">
-          <svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg>
-        </div>
-        <h3>Lokala tjänsteföretag</h3>
-        <p>Hantverkare, kliniker, konsulter och serviceföretag som vill synas när kunder söker i sin stad, till exempel “webbyrå Helsingborg” eller “SEO byrå Malmö”.</p>
-      </article>
-      <article class="seo-fit-card">
-        <div class="seo-fit-icon">
-          <svg viewBox="0 0 24 24"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 16l3-4 3 2 5-7"/></svg>
-        </div>
-        <h3>Företag med högt kundvärde</h3>
-        <p>När varje ny kund är värd mycket blir organisk synlighet extra lönsam. Vi prioriterar sökord som kan bli affär, inte bara trafik.</p>
-      </article>
-      <article class="seo-fit-card">
-        <div class="seo-fit-icon">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
-        </div>
-        <h3>Du tänker långsiktigt</h3>
-        <p>Google Ads kan ge synlighet direkt. SEO bygger värde över tid och minskar beroendet av annonsbudget när din organiska position blir starkare.</p>
-      </article>
-      <article class="seo-fit-card">
-        <div class="seo-fit-icon">
-          <svg viewBox="0 0 24 24"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12c.7.6 1 1.4 1 2h6c0-.6.3-1.4 1-2A7 7 0 0 0 12 2z"/></svg>
-        </div>
-        <h3>Du vill bli tydligare</h3>
-        <p>SEO tvingar fram bättre struktur: tydligare tjänstesidor, bättre svar på kundernas frågor och en hemsida som gör det enklare att välja dig.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ TRE PELARE ═══════════ -->
-<section class="pillars" aria-labelledby="pillars-h2">
-  <div class="pillars-header">
-    <span class="section-tag">Vad vi gör</span>
-    <h2 class="section-title" id="pillars-h2">Tre pelare som bygger din synlighet</h2>
-    <p class="section-lead">Framgångsrik SEO kräver att alla delar fungerar tillsammans. Vi hanterar alla tre.</p>
-  </div>
-  <div class="pillars-grid">
-
-    <article class="pillar-card">
-      <div class="pillar-num">1</div>
-      <div class="pillar-icon">
-        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-      </div>
-      <h3>Teknisk SEO</h3>
-      <p>Grunden som allt annat vilar på. Om din hemsida är långsam, rörig eller mobilovänlig väljer Google bort den – oavsett hur bra ditt innehåll är.</p>
-      <ul class="pillar-list">
-        <li><span class="dot"></span>Sidladdningstid och Core Web Vitals</li>
-        <li><span class="dot"></span>Mobilvänlighet och responsiv design</li>
-        <li><span class="dot"></span>Sitemap och indexering</li>
-        <li><span class="dot"></span>Tekniska fel och brutna länkar</li>
-        <li><span class="dot"></span>Schema.org-strukturdata</li>
-      </ul>
-    </article>
-
-    <article class="pillar-card">
-      <div class="pillar-num">2</div>
-      <div class="pillar-icon">
-        <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-      </div>
-      <h3>On-page SEO</h3>
-      <p>Att optimera det som finns på din hemsida – texter, rubriker och struktur – så att Google förstår exakt vad du erbjuder och till vem.</p>
-      <ul class="pillar-list">
-        <li><span class="dot"></span>Nyckelordsanalys och innehållsstrategi</li>
-        <li><span class="dot"></span>Optimerade rubriker (H1–H3)</li>
-        <li><span class="dot"></span>Meta-titlar och beskrivningar</li>
-        <li><span class="dot"></span>SEO-optimerade artiklar och texter</li>
-        <li><span class="dot"></span>Intern länkstruktur</li>
-      </ul>
-    </article>
-
-    <article class="pillar-card">
-      <div class="pillar-num">3</div>
-      <div class="pillar-icon">
-        <svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-      </div>
-      <h3>Off-page SEO & länkbyggnad</h3>
-      <p>Hur andra sidor på internet pratar om dig. Länkar från trovärdiga sajter fungerar som röster av förtroende – Google väger dem tungt.</p>
-      <ul class="pillar-list">
-        <li><span class="dot"></span>Strategisk länkbyggnad</li>
-        <li><span class="dot"></span>Google Business Profile-optimering</li>
-        <li><span class="dot"></span>Lokal SEO och lokala citat</li>
-        <li><span class="dot"></span>Varumärkesnämnanden och PR</li>
-        <li><span class="dot"></span>Konkurrentanalys</li>
-      </ul>
-    </article>
-
-  </div>
-</section>
-
-<!-- ═══════════ SEO CLUSTERS ═══════════ -->
-<section class="seo-clusters" aria-labelledby="seo-clusters-h2">
-  <div class="seo-clusters-inner">
-    <div class="seo-clusters-head">
-      <span class="section-tag">SEO-områden</span>
-      <h2 class="section-title" id="seo-clusters-h2">Fördjupa dig i rätt del av SEO</h2>
-      <p class="section-lead">SEO blir enklare när det delas upp i tydliga områden. Här samlar vi guider och sidor för teknisk SEO, innehåll, lokal synlighet, länkar och strategi.</p>
-    </div>
-    <div class="seo-cluster-grid">
-      <article class="seo-cluster-card">
-        <div class="seo-cluster-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="M8 8h8M8 12h5"/></svg></div>
-        <h3>Innehåll & on-page</h3>
-        <a href="/on-page-seo/">On-page SEO</a>
-        <a href="/innehallsanalys-seo/">Innehållsanalys SEO <span>Ny</span></a>
-        <a href="/seo-anpassade-texter/">SEO-anpassade texter <span>Ny</span></a>
-        <a href="/blogg/nyckelordsanalys-nyborjare/">Sökordsanalys</a>
-      </article>
-      <article class="seo-cluster-card seo-cluster-card--featured">
-        <div class="seo-cluster-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16M7 4v6M17 4v6"/><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M9 15h6M9 18h4"/></svg></div>
-        <h3>Teknik & migrering</h3>
-        <a href="/teknisk-seo/">Teknisk SEO <span>Populär</span></a>
-        <a href="/sitemigrering-seo/">Byt hemsida – sitemigrering <span>Ny</span></a>
-        <a href="/blogg/laddningstid-hemsida/">Laddningstid och prestanda</a>
-        <a href="/blogg/hur-lang-tid-tar-seo/">Hur lång tid tar SEO?</a>
-      </article>
-      <article class="seo-cluster-card">
-        <div class="seo-cluster-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l2.5-2.5a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.5-.5L4 13a5 5 0 0 0 7 7l1.5-1.5"/></svg></div>
-        <h3>Auktoritet & externa kanaler</h3>
-        <a href="/off-page-seo/">Off-page SEO</a>
-        <a href="/lankstrategi/">Länkstrategi <span>Ny</span></a>
-        <a href="/youtube-seo/">YouTube SEO <span>Ny</span></a>
-        <a href="/app-store-optimering/">App Store-optimering <span>Ny</span></a>
-      </article>
-      <article class="seo-cluster-card">
-        <div class="seo-cluster-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-4.4 7-11A7 7 0 1 0 5 10c0 6.6 7 11 7 11z"/><circle cx="12" cy="10" r="2"/></svg></div>
-        <h3>Lokal & internationell tillväxt</h3>
-        <a href="/lokal-seo/">Lokal SEO</a>
-        <a href="/skalbar-lokal-seo/">Skalbar lokal SEO <span>Ny</span></a>
-        <a href="/internationell-seo/">Internationell SEO</a>
-      </article>
-      <article class="seo-cluster-card">
-        <div class="seo-cluster-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M8 10h8M8 14h5"/><path d="M7 3v3M17 3v3"/></svg></div>
-        <h3>E-handel & specialistmarknader</h3>
-        <a href="/shopify-seo/">Shopify SEO <span>Ny</span></a>
-        <a href="/casino-seo/">Casino SEO <span>Ny</span></a>
-        <a href="/seo-byra-smaforetag/">SEO för småföretag</a>
-        <a href="/seo-pris/">SEO-priser och nivåer</a>
-      </article>
-      <article class="seo-cluster-card">
-        <div class="seo-cluster-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.2 5 5.3.5-4 3.5 1.2 5.2L12 14.5 7.3 17.2 8.5 12l-4-3.5 5.3-.5L12 3z"/><path d="M4 21h16"/></svg></div>
-        <h3>AI SEO & strategi</h3>
-        <a href="/ai-seo/">AI SEO 2026</a>
-        <a href="/blogg/hur-syns-man-i-chatgpt/">Hur syns man i ChatGPT?</a>
-        <a href="/blogg/vad-kostar-seo-2026/">Vad kostar SEO 2026?</a>
-        <a href="/seo/">SEO-strategi för företag</a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ SEO AUDIT ═══════════ -->
-<section class="audit-section" aria-labelledby="audit-h2">
-  <div class="audit-inner">
-    <div class="audit-copy">
-      <span class="section-tag">Första analysen</span>
-      <h2 class="section-title" id="audit-h2">Vi börjar med att hitta varför sidan inte rankar idag</h2>
-      <p class="section-lead">En bra SEO-strategi börjar inte med gissningar. Vi går igenom tekniken, innehållet, konkurrensen och hur kunder faktiskt söker innan vi bestämmer vad som ska göras först.</p>
-      <div class="audit-actions">
-        <a href="/kontakt/#contact-form" class="btn-primary">Boka gratis SEO-analys</a>
-        <a href="/blogg/hur-lang-tid-tar-seo/" class="text-link">Läs: Hur lång tid tar SEO?</a>
-      </div>
-    </div>
-    <div class="audit-panel" aria-label="Exempel på SEO-checklista">
-      <div class="audit-panel-top">
-        <span>SEO-checklista</span>
-        <strong>Prioritet</strong>
-      </div>
-      <div class="audit-row critical">
-        <div>
-          <strong>Canonical & indexering</strong>
-          <p>Google måste förstå vilken version av sidan som är den riktiga.</p>
-        </div>
-        <span>Hög</span>
-      </div>
-      <div class="audit-row">
-        <div>
-          <strong>Sidhastighet & mobil</strong>
-          <p>Snabba, mobilvänliga sidor ger bättre upplevelse och starkare signaler.</p>
-        </div>
-        <span>Hög</span>
-      </div>
-      <div class="audit-row">
-        <div>
-          <strong>Sökintention</strong>
-          <p>Varje viktig sida behöver svara på exakt det kunden söker efter.</p>
-        </div>
-        <span>Hög</span>
-      </div>
-      <div class="audit-row soft">
-        <div>
-          <strong>Interna länkar</strong>
-          <p>Google ska enkelt förstå vilka sidor som är viktigast.</p>
-        </div>
-        <span>Medel</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ TIDSLINJE ═══════════ -->
-<section class="timeline-section" aria-labelledby="timeline-h2">
-  <div class="inner">
-    <div>
-      <span class="section-tag">Vad du kan förvänta dig</span>
-      <h2 class="section-title" id="timeline-h2">SEO är ett maraton – men du ser framsteg tidigt</h2>
-      <p class="section-lead">Vi är transparenta med hur SEO fungerar. Här är en realistisk bild av resan.</p>
-      <div class="timeline">
-        <div class="tl-item active">
-          <div class="tl-dot active"></div>
-          <div class="tl-month">Månad 1–2</div>
-          <div class="tl-title">Analys, grund och quick wins</div>
-          <div class="tl-desc">Vi gör en teknisk audit, nyckelordsanalys och åtgärdar de fel som håller dig nere. Tidiga förbättringar sätts in direkt.</div>
-        </div>
-        <div class="tl-item active">
-          <div class="tl-dot active"></div>
-          <div class="tl-month">Månad 3–4</div>
-          <div class="tl-title">Första tydliga rankingförbättringar</div>
-          <div class="tl-desc">Du börjar klättra på dina viktigaste sökord. Organisk trafik ökar och du märker fler besökare från Google.</div>
-        </div>
-        <div class="tl-item">
-          <div class="tl-dot"></div>
-          <div class="tl-month">Månad 5–6</div>
-          <div class="tl-title">Stabil tillväxt och starkare auktoritet</div>
-          <div class="tl-desc">Länkbyggnad och nytt innehåll börjar ge effekt. Allt fler sökord rankar och trafiken växer konsekvent.</div>
-        </div>
-        <div class="tl-item">
-          <div class="tl-dot"></div>
-          <div class="tl-month">Månad 6+</div>
-          <div class="tl-title">Sammansatt tillväxt – snöbollseffekten</div>
-          <div class="tl-desc">Resultaten förstärker varandra. Ju längre vi arbetar ihop, desto starkare blir din position och svårare för konkurrenter att ta igen.</div>
-        </div>
-      </div>
-    </div>
-    <div class="result-showcase">
-      <h3>Vad våra kunder uppnår</h3>
-      <div class="result-case">
-        <div class="result-case-industry">VVS & Rörmokeri · Stockholm</div>
-        <div class="result-metrics">
-          <div>
-            <div class="result-metric-val">+142%</div>
-            <div class="result-metric-label">organisk trafik</div>
-          </div>
-          <div>
-            <div class="result-metric-val">6 mån</div>
-            <div class="result-metric-label">tid till resultat</div>
-          </div>
-        </div>
-        <div class="result-case-desc">Från osynlig till topposition på "rörmokare Stockholm" och 8 relaterade sökord. Dubbelt så många offertförfrågningar per månad.</div>
-      </div>
-      <div class="result-case">
-        <div class="result-case-industry">Redovisningsbyrå · Göteborg</div>
-        <div class="result-metrics">
-          <div>
-            <div class="result-metric-val">+78%</div>
-            <div class="result-metric-label">fler leads/mån</div>
-          </div>
-          <div>
-            <div class="result-metric-val">Plats 1</div>
-            <div class="result-metric-label">på primärt sökord</div>
-          </div>
-        </div>
-        <div class="result-case-desc">Rankade på förstasidan inom 4 månader. Idag genererar hemsidan konsekvent 12–15 kvalificerade leads per månad från enbart organisk sökning.</div>
-      </div>
-      <div class="result-case">
-        <div class="result-case-industry">E-handel · Sverige</div>
-        <div class="result-metrics">
-          <div>
-            <div class="result-metric-val">+210%</div>
-            <div class="result-metric-label">SEO-intäkter</div>
-          </div>
-          <div>
-            <div class="result-metric-val">12 mån</div>
-            <div class="result-metric-label">till fulla resultat</div>
-          </div>
-        </div>
-        <div class="result-case-desc">Från 200 till 850 organiska besökare/dag. SEO-kanalen genererar nu mer intäkter än betald annonsering.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ LEVERANS ═══════════ -->
-<section class="delivery-section" aria-labelledby="delivery-h2">
-  <div class="container">
-    <div class="delivery-header">
-      <span class="section-tag">Så arbetar vi löpande</span>
-      <h2 class="section-title" id="delivery-h2">Varje månad ska kännas konkret</h2>
-      <p class="section-lead">SEO blir lätt luddigt när man inte ser arbetet. Därför delar vi upp allt i tydliga leveranser, prioriteringar och rapporter.</p>
-    </div>
-    <div class="delivery-grid">
-      <article class="delivery-card">
-        <span class="delivery-step">01</span>
-        <h3>Plan</h3>
-        <p>Vi väljer månadens viktigaste sökord, sidor och tekniska åtgärder utifrån potential och affärsvärde.</p>
-      </article>
-      <article class="delivery-card">
-        <span class="delivery-step">02</span>
-        <h3>Produktion</h3>
-        <p>Vi förbättrar befintliga sidor, bygger nytt innehåll och stärker strukturen så Google förstår vad du ska ranka på.</p>
-      </article>
-      <article class="delivery-card">
-        <span class="delivery-step">03</span>
-        <h3>Optimering</h3>
-        <p>Vi följer ranking, klick, trafik och konverteringar. Det som fungerar förstärks, det som inte räcker justeras.</p>
-      </article>
-      <article class="delivery-card">
-        <span class="delivery-step">04</span>
-        <h3>Rapport</h3>
-        <p>Du får en enkel rapport på svenska med vad som gjorts, vad som hänt och vad vi gör nästa månad.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ KUNSKAPSGUIDE ═══════════ -->
-<section class="knowledge-guide" aria-labelledby="guide-h2">
-  <div class="guide-inner">
-    <div class="guide-intro">
-      <span class="section-tag">Kunskapsguide</span>
-      <h2 class="section-title" id="guide-h2">SEO från grunden: så blir din hemsida ett bättre svar på Google</h2>
-      <p class="section-lead">SEO handlar inte om att lura Google. Det handlar om att göra din hemsida så tydlig, snabb och användbar att Google tryggt kan rekommendera den när rätt kund söker.</p>
-    </div>
-
-    <div class="guide-layout">
-      <aside class="guide-index" aria-label="Innehåll i SEO-guiden">
-        <span>Guiden går igenom</span>
-        <a href="#guide-ranking">Google ranking</a>
-        <a href="#guide-keywords">Sökord & intention</a>
-        <a href="#guide-content">Innehåll som rankar</a>
-        <a href="#guide-technical">Teknisk SEO</a>
-        <a href="#guide-local">Lokal SEO</a>
-        <a href="#guide-measure">Mätning & nästa steg</a>
-      </aside>
-
-      <div class="guide-content">
-        <article class="guide-block" id="guide-ranking">
-          <div class="guide-number">01</div>
-          <div>
-            <h3>Hur funkar Google ranking?</h3>
-            <p>Google försöker förstå tre saker: vad användaren söker efter, vilka sidor som svarar bäst och vilka webbplatser som verkar mest trovärdiga. Därför räcker det sällan att bara skriva in ett sökord många gånger. Sidan behöver matcha sökintentionen, ladda snabbt, vara enkel att läsa och visa att företaget är seriöst.</p>
-            <p>För ett företag betyder det att varje viktig tjänst behöver en egen tydlig sida. Om du vill ranka på exempelvis <strong>SEO byrå</strong>, <strong>hemsida företag</strong> eller <strong>Google Ads byrå</strong> behöver Google se att sidan verkligen hjälper någon som söker just det.</p>
-          </div>
-        </article>
-
-        <article class="guide-block" id="guide-keywords">
-          <div class="guide-number">02</div>
-          <div>
-            <h3>Sökord handlar om intention, inte bara volym</h3>
-            <p>Ett vanligt misstag är att välja de största sökorden och ignorera varför personen söker. “Vad är SEO” passar en guide. “SEO tjänster pris” passar en prissida. “SEO hjälp företag” passar en tjänstesida. Om fel typ av sida försöker ranka på fel sökning blir resultatet svagt även om texten är lång.</p>
-            <div class="intent-cards">
-              <div>
-                <strong>Informationssökning</strong>
-                <p>Exempel: vad är SEO, seo guide, hur funkar Google ranking.</p>
-              </div>
-              <div>
-                <strong>Jämförelse</strong>
-                <p>Exempel: skillnad mellan SEO och Google Ads, vad kostar SEO.</p>
-              </div>
-              <div>
-                <strong>Köpbeslut</strong>
-                <p>Exempel: anlita SEO byrå, SEO hjälp företag, öka trafik till hemsida.</p>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="guide-block" id="guide-content">
-          <div class="guide-number">03</div>
-          <div>
-            <h3>Innehåll som rankar måste hjälpa läsaren vidare</h3>
-            <p>Bra SEO-innehåll svarar snabbt på frågan, men går också djupare för den som vill förstå. Därför bygger vi sidor med tydliga rubriker, korta svar, exempel, vanliga frågor och länkar vidare till relevanta tjänster eller priser. Det gör sidan enklare för både människor och Google.</p>
-            <p>En sida om <strong>sökmotoroptimering</strong> bör till exempel förklara vad SEO är, när det passar, vad teknisk SEO betyder, hur man arbetar med innehåll och hur man mäter om arbetet faktiskt ger fler kunder online.</p>
-          </div>
-        </article>
-
-        <article class="guide-block" id="guide-technical">
-          <div class="guide-number">04</div>
-          <div>
-            <h3>Teknisk SEO är grunden som gör resten möjligt</h3>
-            <p>Om Google inte kan läsa, förstå eller indexera sidan spelar det ingen roll hur bra texten är. Teknisk SEO handlar om laddningstid, mobilanpassning, canonical-taggar, sitemap, interna länkar, strukturerad data och att viktiga sidor inte blockeras av misstag.</p>
-            <ul class="guide-checklist">
-              <li>Alla viktiga sidor ska ha unik titel, meta description och H1.</li>
-              <li>Canonical och sitemap ska peka på samma domänvariant.</li>
-              <li>Sidan ska fungera snabbt och tydligt på mobil.</li>
-              <li>Interna länkar ska hjälpa Google förstå vilka sidor som är viktigast.</li>
-              <li>Brutna länkar, gamla filnamn och duplicerat innehåll ska bort.</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="guide-block" id="guide-local">
-          <div class="guide-number">05</div>
-          <div>
-            <h3>Lokal SEO gör dig synlig där kunderna faktiskt finns</h3>
-            <p>För många småföretag är lokal SEO den snabbaste vägen till relevanta leads. Det kan handla om att synas på sökningar som “webbyrå Helsingborg”, “hemsida företag Malmö” eller “SEO byrå Stockholm”. Här behöver Google se både tjänsten och platsen på ett naturligt sätt.</p>
-            <p>Därför bygger vi lokala landningssidor med unik text, lokala exempel, tydlig kontaktinformation och länkar till rätt tjänster. Målet är inte att stapla stadsnamn, utan att sidan ska kännas relevant för en kund i just den staden. Se hur vi arbetar med <a href="/webbyra-helsingborg/">SEO i Helsingborg</a>, <a href="/webbyra-orebro/">SEO i Örebro</a> och <a href="/webbyra-vasteras/">SEO i Västerås</a>.</p>
-          </div>
-        </article>
-
-        <article class="guide-block" id="guide-measure">
-          <div class="guide-number">06</div>
-          <div>
-            <h3>Så vet du om SEO fungerar</h3>
-            <p>SEO ska mätas i mer än placeringar. Ranking är viktigt, men det verkliga målet är fler relevanta besökare, fler kontaktförfrågningar och bättre affärer. Därför följer vi utvecklingen i Google Search Console, Analytics och konverteringsdata.</p>
-            <div class="measure-grid">
-              <div><strong>Ranking</strong><span>Klättrar rätt sökord?</span></div>
-              <div><strong>Klick</strong><span>Får sidan mer trafik från Google?</span></div>
-              <div><strong>Leads</strong><span>Tar fler besökare kontakt?</span></div>
-              <div><strong>Intäkter</strong><span>Ger trafiken affärer över tid?</span></div>
-            </div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ SEO PLAYBOOK ═══════════ -->
-<section class="playbook-section" aria-labelledby="playbook-h2">
-  <div class="container">
-    <div class="playbook-header">
-      <span class="section-tag">Praktisk SEO-plan</span>
-      <h2 class="section-title" id="playbook-h2">Vad vi prioriterar de första 90 dagarna</h2>
-      <p class="section-lead">För att SEO ska kännas konkret behöver arbetet börja med rätt ordning. Här är en förenklad bild av hur vi brukar lägga upp starten.</p>
-    </div>
-    <div class="playbook-grid">
-      <article class="playbook-card">
-        <span>Vecka 1–2</span>
-        <h3>Audit och sökordsstrategi</h3>
-        <p>Vi kartlägger nuläge, tekniska hinder, konkurrenter och vilka sökord som har störst chans att bli affärer.</p>
-      </article>
-      <article class="playbook-card">
-        <span>Vecka 3–4</span>
-        <h3>Teknisk grund</h3>
-        <p>Vi fixar indexering, metadata, struktur, sidprestanda, interna länkar och de snabbaste förbättringarna.</p>
-      </article>
-      <article class="playbook-card">
-        <span>Månad 2</span>
-        <h3>Tjänstesidor och innehåll</h3>
-        <p>Vi förbättrar de sidor som ska dra kunder och bygger nytt innehåll runt frågor som kunder faktiskt söker på.</p>
-      </article>
-      <article class="playbook-card">
-        <span>Månad 3</span>
-        <h3>Lokal synlighet och auktoritet</h3>
-        <p>Vi stärker lokal SEO, Google Business Profile, interna länkar och de signaler som gör sidan mer trovärdig.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ VANLIGA SEO-MISSTAG ═══════════ -->
-<section class="mistakes-section" aria-labelledby="mistakes-h2">
-  <div class="mistakes-inner">
-    <div>
-      <span class="section-tag">Vanliga misstag</span>
-      <h2 class="section-title" id="mistakes-h2">Det här gör att många hemsidor aldrig når första sidan</h2>
-      <p class="section-lead">Ofta är det inte ett stort fel som stoppar SEO, utan flera små saker som tillsammans gör sidan svår att förstå, svår att lita på eller för svag jämfört med konkurrenterna.</p>
-    </div>
-    <div class="mistakes-list">
-      <div class="mistake-item">
-        <strong>Alla tjänster ligger på en sida</strong>
-        <p>Google behöver separata, tydliga sidor för viktiga tjänster. En generell “tjänster”-sida räcker sällan.</p>
-      </div>
-      <div class="mistake-item">
-        <strong>Sidan svarar inte på kundens fråga</strong>
-        <p>Om en sökning handlar om pris, process eller jämförelse behöver sidan ge ett tydligt svar på just det.</p>
-      </div>
-      <div class="mistake-item">
-        <strong>Mobilupplevelsen är för svag</strong>
-        <p>Om text, knappar eller layout känns trångt på mobil tappar sidan både användare och förtroende.</p>
-      </div>
-      <div class="mistake-item">
-        <strong>Man skriver för Google istället för människor</strong>
-        <p>Nyckelord ska finnas naturligt. När texten känns mekanisk sjunker både läsbarhet och trovärdighet.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="pricing-preview" id="priser" aria-labelledby="pricing-h2">
-  <div class="pricing-preview-header">
-    <span class="section-tag">Priser</span>
-    <h2 class="section-title" id="pricing-h2">Se aktuella SEO-priser på Priser-sidan</h2>
-    <p class="section-lead">Alla paket och aktuella villkor finns samlade på en plats.</p>
-    <a href="/priser/" class="btn-cta">Gå till priser</a>
-  </div>
-</section>
-
-<!-- ═══════════ FAQ ═══════════ -->
-<section class="faq-section" aria-labelledby="faq-h2">
-  <div class="faq-inner">
-    <span class="section-tag">Vanliga frågor</span>
-    <h2 class="section-title" id="faq-h2">Svar på det du undrar</h2>
-    <div class="faq-list">
-
-      <div class="faq-item">
-        <button class="faq-q" type="button" aria-expanded="false">
-          Hur lång tid tar det innan SEO ger resultat?
-          <div class="faq-icon" aria-hidden="true"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></div>
-        </button>
-        <div class="faq-a">De flesta kunder ser tydliga förbättringar i rankingen inom 3–6 månader. Tekniska förbättringar och lokala sökord kan ge resultat snabbare. SEO bygger auktoritet över tid – ju längre vi arbetar tillsammans, desto starkare och mer stabila blir resultaten.</div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q" type="button" aria-expanded="false">
-          Hur lång är leveranstiden?
-          <div class="faq-icon" aria-hidden="true"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></div>
-        </button>
-        <div class="faq-a">Leverans av vår produkt sker normalt inom 1–3 veckor från godkänd offert och mottaget material. SEO-arbetet kan starta omgående, men synliga resultat byggs upp över tid.</div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q" type="button" aria-expanded="false">
-          Kan ni garantera förstaplats på Google?
-          <div class="faq-icon" aria-hidden="true"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></div>
-        </button>
-        <div class="faq-a">Nej – och var skeptisk mot byråer som lovar det. Ingen kan garantera exakta placeringar eftersom Google styr algoritmerna. Vad vi kan garantera är ett strukturerat, datadrivet arbete som konsekvent förbättrar din synlighet, mer trafik och fler leads.</div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q" type="button" aria-expanded="false">
-          Behöver jag redan ha en hemsida?
-          <div class="faq-icon" aria-hidden="true"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></div>
-        </button>
-        <div class="faq-a">Ja, du behöver en hemsida för att arbeta med SEO. Om du inte har en ännu kan vi bygga en som är SEO-optimerad från grunden – det ger de bästa förutsättningarna och snabbast möjliga resultat. SEO-paketen finns som 6, 12 eller 24 månaders avtal med rabatten inräknad.</div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q" type="button" aria-expanded="false">
-          Vad skiljer er SEO från andra byråer?
-          <div class="faq-icon" aria-hidden="true"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></div>
-        </button>
-        <div class="faq-a">Vi jobbar uteslutande med svenska små- och medelstora företag och förstår din vardag. Du har alltid en och samma kontaktperson, månadsrapporter på vanlig svenska (inte teknisk jargong) och vi visar exakt vad varje åtgärd ger. Vi arbetar med tydliga avtalsperioder och villkor, så du vet vad som gäller från start.</div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q" type="button" aria-expanded="false">
-          Hur fungerar rapporteringen?
-          <div class="faq-icon" aria-hidden="true"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></div>
-        </button>
-        <div class="faq-a">Varje månad skickar vi en tydlig rapport som visar rankingutveckling för dina nyckelord, organisk trafik, konverteringar och vad vi gjort under månaden. Inget krångel – du ser exakt vad du får för pengarna. Tillväxt- och Dominant-kunder har även tillgång till ett live-dashboard.</div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-q" type="button" aria-expanded="false">
-          Finns det bindningstid?
-          <div class="faq-icon" aria-hidden="true"><svg viewBox="0 0 12 12"><line x1="6" y1="2" x2="6" y2="10"/><line x1="2" y1="6" x2="10" y2="6"/></svg></div>
-        </button>
-        <div class="faq-a">SEO-paketen finns med 6, 12 eller 24 månaders avtal. Vid 6 månader ingår 0 gratismånader, vid 12 månader får du 1 månad gratis och vid 24 månader får du 3 månader gratis.</div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- SEO INTENT -->
-<section class="seo-intent-section" aria-labelledby="seo-intent-seo">
-  <div class="seo-intent-inner">
-    <div class="seo-intent-head">
-      <span class="seo-intent-kicker">SEO byrå & SEO hjälp företag</span>
-      <h2 class="seo-intent-title" id="seo-intent-seo">Vad är SEO och hur funkar Google ranking?</h2>
-      <p class="seo-intent-lead">SEO, eller sökmotoroptimering, handlar om att göra din hemsida relevant, snabb och trovärdig nog för att Google ska vilja visa den högt. Som SEO byrå hjälper vi företag med teknisk SEO, innehåll, lokal synlighet och löpande optimering.</p>
-    </div>
-    <div class="seo-intent-grid">
-      <article class="seo-intent-card">
-        <h3>SEO guide för företag</h3>
-        <p>En bra SEO guide börjar med frågan varför syns inte min hemsida på Google? Ofta beror det på svag struktur, tunt innehåll, tekniska fel eller att konkurrenterna har byggt mer förtroende över tid.</p>
-      </article>
-      <article class="seo-intent-card">
-        <h3>Hur får man första sidan på Google?</h3>
-        <p>Första sidan kräver rätt sökord, starka tjänstesidor, relevanta bloggartiklar och en hemsida som laddar snabbt. Frågan hur förbättrar man SEO snabbt börjar ofta med samma svar: fixa tekniska hinder, stärk de viktigaste sidorna och bygg innehåll runt sökningar där du redan har potential.</p>
-      </article>
-      <article class="seo-intent-card">
-        <h3>SEO tjänster pris</h3>
-        <p>Pris för SEO-tjänster beror på konkurrens, antal sökord, orter och hur mycket innehåll som behövs. Läs vad som påverkar <a href="/seo-pris/">SEO-priser</a> eller boka en analys om du vill veta vad som är rimligt för ditt företag.</p>
-      </article>
-      <article class="seo-intent-card seo-intent-card-wide">
-        <h3>Skillnad mellan SEO och Google Ads</h3>
-        <p>SEO bygger organisk synlighet över tid, medan Google Ads ger synlighet direkt genom betald annonsering. För företag som vill öka försäljning via Google är kombinationen ofta starkast: annonser fångar efterfrågan nu, SEO sänker beroendet av klickkostnad på sikt.</p>
-      </article>
-      <article class="seo-intent-card">
-        <h3>Öka trafik till hemsida</h3>
-        <p>Vi prioriterar sökord som faktiskt kan bli affär, inte bara trafik. Målet är att fler relevanta besökare hittar dig och tar kontakt.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════ CTA ═══════════ -->
-<section class="cta-band" aria-labelledby="cta-h2">
-  <div class="cta-band-inner">
-    <h2 id="cta-h2">Redo att synas<br>på <em>Google</em>?</h2>
-    <p>Boka en gratis SEO-analys av din hemsida. Vi går igenom var du tappar kunder idag och berättar exakt vad som krävs för att förändra det – utan förpliktelser.</p>
-    <div class="cta-btns">
-      <a href="/kontakt/#contact-form" class="btn-cta">
-        Boka gratis SEO-analys
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </a>
-      <a href="/priser/" class="btn-cta-ghost">Se alla priser</a>
-    </div>
-  </div>
-</section>
-
-
+  </section>
+  <!-- inquiry -->
 </main>
-
-<footer role="contentinfo" itemscope itemtype="https://schema.org/Organization">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <div class="footer-logo" itemprop="name">Plasma<span> MEDIA</span><span class="logo-domain"> AB</span></div>
-        <p itemprop="description">Vi hj&auml;lper svenska f&ouml;retag att v&auml;xa online med professionella hemsidor, SEO och digital marknadsf&ouml;ring.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Tj&auml;nster</h4>
-        <ul>
-          <li><a href="/hemsida/">Hemsidor</a></li>
-          <li><a href="/seo/">SEO</a></li>
-          <li><a href="/google-ads/">Google Ads</a></li><li><a href="/priser/">Priser</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>F&ouml;retaget</h4>
-        <ul>
-          <li><a href="/om-oss/">Om oss</a></li>
-          <li><a href="/blogg/">Blogg</a></li>
-          <li><a href="/kundcases/">Kundcase</a></li>
-<li><a href="/kontakt/#contact-form">Kontakt</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Verksamhetsomr&aring;den</h4>
-        <ul>
-          <li><a href="/webbyra/">Alla orter</a></li>
-          <li><a href="/webbyra-helsingborg/">Helsingborg</a></li>
-          <li><a href="/webbyra-malmo/">Malm&ouml;</a></li>
-          <li><a href="/webbyra-vasteras/">V&auml;ster&aring;s</a></li>
-          <li><a href="/webbyra-stockholm/">Stockholm</a></li>
-          <li><a href="/webbyra-goteborg/">G&ouml;teborg</a></li>
-          <li><a href="/webbyra-umea/">Ume&aring;</a></li>
-          <li><a href="/webbyra-orebro/">&Ouml;rebro</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Kontakt</h4>
-        <address class="footer-address">
-          <ul>
-            <li><a href="mailto:albin@plasmamedia.se" itemprop="email">albin@plasmamedia.se</a></li>
-            <li><a href="tel:+46735365788" itemprop="telephone">073-536 57 88 (mobil)</a></li>
-            <li><a href="tel:+46104407151">010-440 71 51 (v&auml;xel)</a></li>
-            <li><span itemprop="streetAddress">O D Krooks gata 25</span></li>
-            <li><span itemprop="postalCode">254 44</span> <span itemprop="addressLocality">Helsingborg</span>, <span itemprop="addressCountry">Sverige</span></li>
-          </ul>
-        </address>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>&copy; 2026 Plasma MEDIA AB. Org.nr: 559565-4277</p>
-      <p><a href="/integritetspolicy/" class="footer-legal-link">Integritetspolicy</a> &middot; <a href="/integritetspolicy/#cookies" class="footer-legal-link">Cookies</a></p>
-    </div>
-  </div>
-</footer>
-
-<script src="/assets/seo.js" defer></script>
-<script src="/assets/site-shell.js?v=20260823a" defer></script>
 </body>
 </html>

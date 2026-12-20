@@ -83,8 +83,9 @@ export const blogPostsQuestionGuides2026 = [
         ]
       }
     ],
-    authorName: "Plasma MEDIA AB SEO-team",
-    authorRole: "Specialister på SEO, teknisk analys och lokal synlighet"
+    imageAlt: "Ett upplyst glasparti skymtar mellan höga tallstammar.",
+    authorName: "Albin Hagman",
+    authorRole: "Strategi och kundrelationer"
   },
   {
     slug: "vad-kostar-en-hemsida-foretag-2026",
@@ -172,8 +173,9 @@ export const blogPostsQuestionGuides2026 = [
         ]
       }
     ],
-    authorName: "Plasma MEDIA AB webbteam",
-    authorRole: "Specialister på hemsidor, konvertering och SEO-struktur"
+    imageAlt: "Skisser av en webbplats på ett arbetsbord intill en dator.",
+    authorName: "Viktor Hagman",
+    authorRole: "Produktion och digital utveckling"
   },
   {
     slug: "seo-eller-google-ads-vad-ska-man-valja",
@@ -260,8 +262,9 @@ export const blogPostsQuestionGuides2026 = [
         ]
       }
     ],
-    authorName: "Plasma MEDIA AB SEO-team",
-    authorRole: "Specialister på SEO, Google Ads och digital strategi"
+    imageAlt: "Ljusspår på en bro över cykelvägen vid vattnet.",
+    authorName: "Albin Hagman",
+    authorRole: "Strategi och kundrelationer"
   },
   {
     slug: "hur-far-man-fler-leads-fran-hemsidan",
@@ -355,8 +358,9 @@ export const blogPostsQuestionGuides2026 = [
         ]
       }
     ],
-    authorName: "Plasma MEDIA AB webbteam",
-    authorRole: "Specialister på konverterande hemsidor och leadgenerering"
+    imageAlt: "En snickare tar upp mobilen från en arbetsbänk med hyvelspån.",
+    authorName: "Viktor Hagman",
+    authorRole: "Produktion och digital utveckling"
   },
   {
     slug: "google-business-profile-guide-2026",
@@ -444,8 +448,9 @@ export const blogPostsQuestionGuides2026 = [
         ]
       }
     ],
-    authorName: "Plasma MEDIA AB SEO-team",
-    authorRole: "Specialister på lokal SEO och Google Business Profile"
+    imageAlt: "Blommor utanför en hörnbutik med grön fasad och skyltfönster.",
+    authorName: "Albin Hagman",
+    authorRole: "Strategi och kundrelationer"
   },
   {
     slug: "vad-ar-ai-seo-2026",
@@ -533,8 +538,9 @@ export const blogPostsQuestionGuides2026 = [
         ]
       }
     ],
-    authorName: "Plasma MEDIA AB SEO-team",
-    authorRole: "Specialister på SEO, AI-sök och innehållsstruktur"
+    imageAlt: "Ljus faller på tunna metalltrådar spända mellan block i ett galleri.",
+    authorName: "Viktor Hagman",
+    authorRole: "Produktion och digital utveckling"
   },
   {
     slug: "landningssida-eller-hemsida",
@@ -622,8 +628,9 @@ export const blogPostsQuestionGuides2026 = [
         ]
       }
     ],
-    authorName: "Plasma MEDIA AB webbteam",
-    authorRole: "Specialister på hemsidor, landningssidor och konvertering"
+    imageAlt: "Stengång mellan pelare som leder fram till en ekdörr.",
+    authorName: "Viktor Hagman",
+    authorRole: "Produktion och digital utveckling"
   },
   {
     slug: "hur-valjer-man-ratt-webbyra",
@@ -711,8 +718,9 @@ export const blogPostsQuestionGuides2026 = [
         ]
       }
     ],
-    authorName: "Plasma MEDIA AB webbteam",
-    authorRole: "Specialister på webbyråval, hemsidor och digital strategi"
+    imageAlt: "Två formgivare jämför skisser i en ateljé.",
+    authorName: "Albin Hagman",
+    authorRole: "Strategi och kundrelationer"
   },
   {
     slug: "konverteringssparning-google-ads",
@@ -800,7 +808,8 @@ export const blogPostsQuestionGuides2026 = [
         ]
       }
     ],
-    authorName: "Plasma MEDIA AB Ads-team",
-    authorRole: "Specialister på Google Ads, mätning och leadgenerering"
+    imageAlt: "En mekanisk handräknare intill ett anteckningsblock.",
+    authorName: "Viktor Hagman",
+    authorRole: "Produktion och digital utveckling"
   }
 ];

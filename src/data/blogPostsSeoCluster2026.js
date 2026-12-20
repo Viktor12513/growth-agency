@@ -82,8 +82,9 @@ export const blogPostsSeoCluster2026 = [
         ]
       }
     ],
-    authorName: "Plasma MEDIA AB SEO-team",
-    authorRole: "Specialister p&aring; teknisk SEO, inneh&aring;ll och lokal synlighet"
+    imageAlt: "Två rader serverrack med små kontrollampor i en serverhall.",
+    authorName: "Viktor Hagman",
+    authorRole: "Produktion och digital utveckling"
   },
   {
     slug: "on-page-seo-guide-2026",
@@ -174,8 +175,9 @@ export const blogPostsSeoCluster2026 = [
         ]
       }
     ],
-    authorName: "Plasma MEDIA AB SEO-team",
-    authorRole: "Specialister p&aring; on-page SEO, inneh&aring;ll och konvertering"
+    imageAlt: "En bild och grafiska skisser ordnas på en skärmatta.",
+    authorName: "Viktor Hagman",
+    authorRole: "Produktion och digital utveckling"
   },
   {
     slug: "off-page-seo-lankstrategi-2026",
@@ -261,7 +263,8 @@ export const blogPostsSeoCluster2026 = [
         ]
       }
     ],
-    authorName: "Plasma MEDIA AB SEO-team",
-    authorRole: "Specialister p&aring; SEO-strategi, auktoritet och lokal synlighet"
+    imageAlt: "Kraftig kätting mellan en träbåt och kajen.",
+    authorName: "Viktor Hagman",
+    authorRole: "Produktion och digital utveckling"
   }
 ];

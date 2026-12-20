@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-agenter och automatisering för företag | Plasma Media</title>
+  <meta name="description" content="Testa AI för kundmejl, offertuppföljning och innehåll i 16 branscher. Räkna på er tid och se hur vi kan koppla en AI-assistent till era befintliga verktyg.">
+  <link rel="canonical" href="https://www.plasmamedia.se/ai-automation/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#061612">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="AI för jobbet mellan jobben | Plasma Media">
+  <meta property="og:description" content="Prova ett kundärende i er bransch, få en AI-instruktion att använda själv och räkna på hur mycket tid ni kan frigöra.">
+  <meta property="og:url" content="https://www.plasmamedia.se/ai-automation/">
+  <meta property="og:image" content="https://www.plasmamedia.se/images/insikter/vad-ar-ai-seo-2026.webp">
+  <link rel="stylesheet" href="/src/ai-lab.css">
+</head>
+<body class="studio">
+<main id="main-content">
+  <section class="ai-stage">
+    <div class="pm-wrap ai-intro">
+      <div class="ai-title">
+        <p class="label">AI &amp; automation</p>
+        <h1>AI för jobbet<br><em>mellan jobben.</em></h1>
+        <p class="intro">Medan ni är ute hos kund kan en AI-assistent sortera nästa förfrågan, upptäcka vad som saknas och skriva ett svar. Ni läser igenom och bestämmer vad som skickas.</p>
+        <div class="actions">
+          <a class="action" href="#ai-labbet">Prova AI-labbet <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+          <a class="inline" href="#tidskalkyl">Räkna på er tid</a>
+        </div>
+      </div>
+      <div class="ai-signal" aria-hidden="true">
+        <img src="/images/plasma-glass.webp" alt="" width="1000" height="1000">
+        <canvas hidden></canvas>
+      </div>
+      <button class="motion" type="button" aria-label="Pausa animationen" hidden><span></span></button>
+    </div>
+    <div class="pm-wrap ai-index">
+      <a href="#ai-labbet"><span>01</span> AI-labbet</a>
+      <a href="#tidskalkyl"><span>02</span> Tidskalkyl</a>
+      <a href="#losningar"><span>03</span> Våra lösningar</a>
+      <a href="#fragor"><span>04</span> Frågor &amp; svar</a>
+    </div>
+  </section>
+
+  <section class="paper block ai-work" id="ai-labbet" aria-labelledby="lab-title">
+    <div class="pm-wrap">
+      <div class="ai-lab-head">
+        <div>
+          <p class="label">AI-labbet</p>
+          <h2 id="lab-title">Prova i <em>er bransch.</em></h2>
+          <p>Välj ett arbetsmoment och ändra en förutsättning. Se när assistenten kan förbereda ett utkast och när den behöver lämna över till er.</p>
+        </div>
+        <div class="lab-picker">
+          <label for="ai-trade">Bransch</label>
+          <select id="ai-trade" aria-controls="ai-workspace" disabled><option>Tak och plåt</option></select>
+        </div>
+      </div>
+      <noscript>Aktivera JavaScript för att byta bransch och ändra räkneexemplet. Du kan läsa om alla våra lösningar längre ned på sidan.</noscript>
+      <div class="ai-tasks" role="group" aria-label="Välj arbetsmoment">
+        <button type="button" data-task="svar" aria-pressed="true" aria-controls="ai-workspace">Kundmejl</button>
+        <button type="button" data-task="offert" aria-pressed="false" aria-controls="ai-workspace">Uppföljning</button>
+        <button type="button" data-task="inlagg" aria-pressed="false" aria-controls="ai-workspace">Innehåll</button>
+      </div>
+      <div id="ai-workspace" class="ai-workspace">
+        <div class="ai-inbox">
+          <img id="ai-photo" src="/images/insikter/marknadsforing-taklaggare-640.webp" width="640" height="427" alt="" loading="lazy">
+          <div class="ai-inbox-copy">
+            <span class="ai-caption" id="ai-origin">Inkommet mejl</span>
+            <blockquote id="ai-input">”Vi vill byta tegeltaket på villan i Lund i maj. Kan ni komma och titta?”</blockquote>
+            <div class="ai-branch">
+              <label><input id="ai-change" type="checkbox" role="switch" aria-controls="ai-output"><span id="ai-branch-label">Kunden anger takytan</span></label>
+              <span id="ai-event">Ändra för att se nästa steg.</span>
+            </div>
+          </div>
+        </div>
+        <div class="ai-output" id="ai-output" aria-live="polite" aria-atomic="true">
+          <span class="ai-caption" id="ai-status">Utkast till svar</span>
+          <p id="ai-result">Hej! Vi tittar gärna på tegeltaket i Lund. Vet ni ungefär hur stor takytan är? En uppskattning räcker för ett första samtal.</p>
+          <div class="ai-check"><strong id="ai-role">Er kontroll</strong><p id="ai-review">En takläggare kontrollerar kalendern innan ni erbjuder ett besök.</p></div>
+        </div>
+      </div>
+      <p class="ai-footnote">Simulering med fiktiva exempel och förskrivna svar. Inga kunduppgifter behövs. Inget skickas eller publiceras.</p>
+      <details class="ai-prompt">
+        <summary>Skapa en instruktion för ert AI-verktyg</summary>
+        <div>
+          <p>Välj hur assistenten ska skriva. Kopiera den färdiga instruktionen till ert eget AI-verktyg och prova med det fiktiva exemplet ovan.</p>
+          <div class="ai-settings">
+            <label for="ai-tone">Ton
+              <select id="ai-tone">
+                <option value="personlig">Personlig och varm</option>
+                <option value="rak">Kort och rak</option>
+                <option value="formell">Formell och saklig</option>
+              </select>
+            </label>
+            <label for="ai-format">Format
+              <select id="ai-format"></select>
+            </label>
+          </div>
+          <label for="ai-rule">Egen instruktion till assistenten (valfritt)</label>
+          <textarea id="ai-rule" rows="2" maxlength="300" autocomplete="off" spellcheck="false" aria-describedby="ai-rule-hint" placeholder="Till exempel ”Undvik fackord och skriv ut alla förkortningar.”"></textarea>
+          <p id="ai-rule-hint">Använd inga kunduppgifter. Den egna instruktionen stannar i fliken tills ni själva kopierar eller laddar ner den. Den följer inte med kalkylen.</p>
+          <pre id="ai-prompt-text"></pre>
+          <div class="actions">
+            <button type="button" class="action" id="ai-copy">Kopiera instruktionen</button>
+            <button type="button" class="inline" id="ai-download">Ladda ner testplan (.txt)</button>
+          </div>
+          <span role="status" id="ai-copied"></span>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="block ai-time" id="tidskalkyl" aria-labelledby="ai-time-heading">
+    <div class="pm-wrap">
+      <div class="split">
+        <div>
+          <p class="label">Tidskalkyl</p>
+          <h2 id="ai-time-heading">Hur mycket tid kan ni <em>frigöra?</em></h2>
+          <p>Hur mycket tid går åt till att skriva, leta efter underlag och följa upp? Jämför dagens rutin med tiden ni tror att ni behöver med en assistent, inklusive granskning och rättelser.</p>
+          <a class="inline" id="ai-choice" href="#ai-labbet">Tak och plåt · Kundmejl</a>
+        </div>
+        <div class="ai-ranges">
+          <label for="ai-count"><span id="ai-volume">Antal mejl per månad</span> <output id="ai-count-value" for="ai-count">60 st</output></label>
+          <input type="range" min="0" max="500" step="1" value="60" id="ai-count">
+          <label for="ai-before">Tid per uppgift i dag <output id="ai-before-value" for="ai-before">12 min</output></label>
+          <input type="range" min="1" max="120" value="12" id="ai-before">
+          <label for="ai-after">Tid med AI och granskning <output id="ai-after-value" for="ai-after">5 min</output></label>
+          <input type="range" min="1" max="120" value="5" id="ai-after">
+        </div>
+      </div>
+      <div class="ai-numbers">
+        <div role="status" aria-atomic="true">
+          <span class="ai-caption" id="ai-outcome">Möjlig tidsvinst per månad</span>
+          <span id="ai-saving">7 timmar</span>
+          <span id="ai-year">84 timmar på ett år vid samma volym</span>
+        </div>
+        <div class="ai-bars">
+          <div><span>I dag</span><strong id="ai-today">12 tim</strong></div><i><b id="ai-bar-before"></b></i>
+          <div><span>Med AI och granskning</span><strong id="ai-tomorrow">5 tim</strong></div><i><b id="ai-bar-after"></b></i>
+        </div>
+      </div>
+      <div class="ai-time-foot">
+        <p id="ai-guidance">Ett räkneexempel med era antaganden. Tid för att bygga och underhålla lösningen tillkommer.</p>
+        <div class="actions">
+          <a id="ai-contact" class="action" href="/kontakt/?service=automation#contact-form">Boka ett möte <span aria-hidden="true">↗</span></a>
+          <a class="inline" id="ai-email" href="mailto:albin@plasmamedia.se?subject=AI-labbet">Mejla kalkylen</a>
+          <button class="inline" type="button" id="ai-reset">Återställ</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block paper" id="losningar">
+    <div class="pm-wrap split">
+      <div>
+        <p class="label">Våra lösningar</p>
+        <h2>Var tappar ni <em>tid i dag?</em></h2>
+        <p>En vanlig regel räcker för att skapa en påminnelse. AI blir intressant när någon också behöver tolka vad kunden skrev. Vi hjälper er avgöra vilka delar som passar för respektive sätt att arbeta.</p>
+        <a href="/kontakt/?service=automation#contact-form" class="inline">Prata med oss om ett första test</a>
+      </div>
+      <div class="sectors ai-services">
+        <details open><summary>AI-assistent för kundmejl</summary><p>Ett mejl om en flytt nämner två orter och ett datum. Assistenten plockar ut uppgifterna, flaggar att våningsplan saknas och förbereder en följdfråga. Någon hos er kontrollerar tillgänglighet och pris innan kunden får svar.</p></details>
+        <details><summary>AI-agenter för sälj och offerter</summary><p>En agent kan arbeta i flera steg. Den kan hitta rätt ärende i kundsystemet, läsa senaste beskedet och föreslå en uppföljning. Ett nytt svar från kunden stoppar påminnelsen. Om två ärenden liknar varandra får en säljare välja rätt.</p></details>
+        <details><summary>Innehåll från utförda jobb</summary><p>Från en godkänd arbetsanteckning kan vi ta fram ett kundcase, en bildtext och ett utkast till ett inlägg. Varje sakuppgift ska gå att spåra till underlaget. Ni godkänner både text och bilder innan publicering.</p><a class="inline" href="/blogg/kundcase-hantverkare/">Så dokumenterar ni ett jobb</a></details>
+        <details><summary>Intern assistent för teamet</summary><p>Samla era godkända tjänstebeskrivningar, rutiner och svar på vanliga frågor. En kollega kan fråga vad som ingår i ett besök och få ett förslag med hänvisning till rätt dokument. Saknas en aktuell källa ska frågan gå vidare till ansvarig.</p></details>
+        <details><summary>Från annons till vunnet jobb</summary><p>Vi kan koppla ihop formulär, bokningar och säljstatus så ni ser vilka kampanjer som ger uppdrag. En veckosammanfattning kan lyfta avvikelser och länka till siffrorna bakom dem. Ni fattar beslut om budgeten.</p></details>
+        <details><summary>Synlighet i AI-sök</summary><p>När en kund ber en AI-tjänst jämföra leverantörer behöver era tjänster, priser och arbetsområden vara lätta att kontrollera. Vi går igenom vilka frågor er webbplats besvarar och var det saknas konkreta exempel.</p><a class="inline" href="/ai-seo/">Utforska AI-synlighet och SEO</a></details>
+      </div>
+    </div>
+  </section>
+  <section class="editorial">
+    <img class="studio-photo" src="/images/insikter/vad-ar-ai-seo-2026.webp" srcset="/images/insikter/vad-ar-ai-seo-2026-640.webp 640w, /images/insikter/vad-ar-ai-seo-2026.webp 1440w" sizes="(max-width:740px) 100vw, 50vw" width="1440" height="960" alt="Ljus faller på tunna metalltrådar som spänner över ett galleri." loading="lazy">
+    <div>
+      <p class="label">Första testet</p>
+      <h2>Testa med tio <em>typiska ärenden.</em></h2>
+      <p>Vi börjar med påhittade eller anonymiserade exempel. Ta gärna med ett svårt fall, som ett nej från en kund eller två motstridiga datum. Tillsammans bestämmer vi när assistenten måste stanna.</p>
+      <p>Vi mäter tiden inklusive rättelser, räknar missade uppgifter och jämför med ert vanliga arbetssätt. Sedan tar ni ställning till om vi ska koppla på era system.</p>
+      <a class="inline" href="/blogg/fran-forfragan-till-offert/">Följ ett ärende från förfrågan till offert</a>
+    </div>
+  </section>
+  <section id="fragor" class="block paper">
+    <div class="pm-wrap split">
+      <div><p class="label">Frågor &amp; svar</p><h2>Innan ni <em>sätter igång.</em></h2></div>
+      <div class="sectors">
+        <details><summary>Vad kostar en AI-lösning?</summary><p>AI-labbet och tidskalkylen är gratis. För ett kundprojekt lämnar vi offert efter en genomgång av volym, system och ansvar. Vi skiljer på kostnaden för att bygga lösningen och löpande kostnader för drift, support och eventuella AI-tjänster.</p></details>
+        <details><summary>Behöver vi byta kundsystem?</summary><p>Vi undersöker vilka kopplingar ert nuvarande system har och vilka behörigheter som krävs. I ett första test kan vi arbeta med ett avgränsat exempel utan åtkomst till er inkorg.</p></details>
+        <details><summary>Vem bestämmer vad som får skickas?</summary><p>Ni utser en ansvarig. Vi sätter gränser för vad assistenten får läsa, vad den får föreslå och vilka steg som kräver ett aktivt godkännande. Pris, bokning och löften till kund ligger hos er.</p></details>
+        <details><summary>Vad händer med kundernas uppgifter?</summary><p>Innan vi kopplar in ett verktyg går vi igenom vilka uppgifter som behövs, vilken leverantör som får dem, vem som får åtkomst och när de ska tas bort. Vi börjar med fiktiva ärenden även här.</p></details>
+      </div>
+    </div>
+  </section>
+  <!-- inquiry -->
+</main>
+<script type="module" src="/src/ai-lab.js"></script>
+</body>
+</html>

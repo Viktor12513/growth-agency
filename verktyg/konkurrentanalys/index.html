@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jämför er webbplats med en konkurrent | Plasma Media</title>
+  <meta name="description" content="Jämför två publika webbsidor sida vid sida. Granska rubriker, sökfraser, prisuppgifter och vägen till ett första samtal. Kostnadsfritt och utan konto.">
+  <link rel="canonical" href="https://www.plasmamedia.se/verktyg/konkurrentanalys/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#061512">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="Jämför er webbplats med en konkurrent | Plasma Media">
+  <meta property="og:description" content="Jämför två publika webbsidor sida vid sida. Granska rubriker, sökfraser, prisuppgifter och vägen till ett första samtal. Kostnadsfritt och utan konto.">
+  <meta property="og:url" content="https://www.plasmamedia.se/verktyg/konkurrentanalys/">
+  <meta property="og:image" content="https://www.plasmamedia.se/images/insikter/hur-valjer-man-ratt-webbyra.webp">
+  <link rel="stylesheet" href="/src/visibility.css">
+</head>
+<body class="studio">
+<main id="main-content">
+  <section class="block mast scenic visibility-cover">
+    <img class="studio-photo" src="/images/insikter/hur-valjer-man-ratt-webbyra.webp" srcset="/images/insikter/hur-valjer-man-ratt-webbyra-640.webp 640w, /images/insikter/hur-valjer-man-ratt-webbyra.webp 1440w" sizes="100vw" width="1440" height="960" alt="" fetchpriority="high" decoding="async">
+    <div class="pm-wrap">
+      <p class="label">Konkurrentanalys</p>
+      <h1>Vad möter <em>kunden?</em></h1>
+      <p>Lägg er tjänstesida bredvid en konkurrents. Vilka skillnader ser kunden när det är dags att välja vem som ska få samtalet?</p>
+      <div class="actions">
+        <a class="action" href="#test">Starta gratis <span aria-hidden="true">↓</span></a>
+        <button type="button" class="inline" id="sample" hidden>Visa exempelrapport</button>
+      </div>
+    </div>
+  </section>
+  <section class="block paper visibility" id="test">
+    <div class="pm-wrap split">
+      <div class="visibility-intro">
+        <p class="label">Så går det till</p>
+        <h2>Två sidor, <em>samma behov.</em></h2>
+        <p>Jämför liknande sidor, exempelvis två erbjudanden om takbyte på samma ort. Välj gärna en sökfras som en tänkbar kund skulle använda.</p>
+        <p class="visibility-note">Båda adresserna och eventuell sökfras skickas till vår server. Vi läser den publika sidans HTML utan att köra skript. Ange HTTPS-adresser utan spårningsparametrar eller personuppgifter.</p>
+        <details><summary>Vad säger resultatet?</summary>
+          <p>Vi jämför synliga formuleringar i sidans HTML, länktyper och några vanliga ord för pris och referenser. En utebliven träff kan bero på hur sidan är byggd. Analysen visar varken trafik, placeringar eller försäljningssiffror.</p>
+          <a class="inline" href="/verktyg/#analys">Fördjupa er med hemsidetestet</a>
+        </details>
+      </div>
+      <form data-analysis="konkurrentanalys" autocomplete="off" id="visibility-form" method="post">
+        <label for="own">Er webbsida</label>
+        <input id="own" name="own" placeholder="ertforetag.se/takbyte/" inputmode="url" required maxlength="512" spellcheck="false">
+        <label for="other">Konkurrentens webbsida</label>
+        <input id="other" name="other" placeholder="annatforetag.se/takbyte/" inputmode="url" required maxlength="512" spellcheck="false">
+        <label for="search">Gemensam sökfras <small>(valfritt)</small></label>
+        <input id="search" name="search" maxlength="100" placeholder="Takbyte i Lund">
+        <button class="action" type="submit" disabled>Jämför sidorna</button>
+        <div id="visibility-status" role="status"></div>
+        <noscript>Aktivera JavaScript för att göra analysen.</noscript>
+      </form>
+    </div>
+    <div class="pm-wrap" id="visibility-report" role="region" aria-label="Analysresultat" tabindex="-1" hidden></div>
+  </section>
+  <section class="block">
+    <div class="pm-wrap split">
+      <div><p class="label">Fler verktyg</p><h2>Fortsätt <em>analysen.</em></h2></div>
+      <div class="lines">
+        <a href="/verktyg/ai-synlighet/"><strong>AI-synlighetsanalys</strong></a>
+        <a href="/verktyg/google-maps/"><strong>Google Maps-analys</strong></a>
+        <a href="/verktyg/#analys"><strong>SEO- och hemsideanalys</strong></a>
+      </div>
+    </div>
+  </section>
+  <!-- inquiry -->
+</main>
+<script type="module" src="/src/visibility.js"></script>
+</body>
+</html>

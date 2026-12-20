@@ -2,10 +2,10 @@ import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { blogPosts } from '../src/data/blogPosts.js';
+import { coverImage, coverPath } from './article-images.mjs';
 
 const root = process.cwd();
 const site = 'https://www.plasmamedia.se';
-const today = '2026-07-12';
 
 const decode = (value = '') => String(value)
   .replace(/&nbsp;/g, ' ')
@@ -46,7 +46,7 @@ function toIsoDate(date) {
   return `${year}-${months[month] || '01'}-${String(day).padStart(2, '0')}`;
 }
 
-function head({ title, description, canonical, css = ['/assets/cluster.css'], type = 'website', schema = [] }) {
+function head({ title, description, canonical, css = ['/assets/cluster.css'], type = 'website', schema = [], post }) {
   return `<!DOCTYPE html>
 <html lang="sv">
 <head>
@@ -60,7 +60,9 @@ function head({ title, description, canonical, css = ['/assets/cluster.css'], ty
 <meta property="og:url" content="${canonical}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description).slice(0, 180)}">
-<meta property="og:image" content="${site}/images/logo.png">
+<meta property="og:image" content="${site}${post ? coverPath(post) : '/images/logo.png'}">
+${post ? `<meta name="twitter:image" content="${site}${coverPath(post)}">
+<meta name="author" content="${esc(post.authorName)}">` : ''}
 <meta property="og:locale" content="sv_SE">
 <meta property="og:site_name" content="Plasma MEDIA AB">
 <meta name="twitter:card" content="summary_large_image">
@@ -192,6 +194,9 @@ function faqSchema(faqs) {
 
 async function writePage(route, html) {
   const dir = path.join(root, route);
+  // Hand-authored studio pages take precedence over the original generator.
+  const file = path.join(dir, 'index.html');
+  if (existsSync(file) && (await readFile(file, 'utf8')).includes('<body class="studio">')) return;
   await mkdir(dir, { recursive: true });
   await writeFile(path.join(dir, 'index.html'), html, 'utf8');
 }
@@ -237,7 +242,8 @@ function renderBlogPost(post) {
       datePublished: toIsoDate(post.date),
       dateModified: toIsoDate(post.date),
       inLanguage: 'sv-SE',
-      author: { '@type': 'Organization', name: strip(post.authorName || 'Plasma MEDIA AB') },
+      author: { '@type': 'Person', name: post.authorName },
+      image: site + coverPath(post),
       publisher: { '@type': 'Organization', name: 'Plasma MEDIA AB', url: site },
       mainEntityOfPage: canonical,
     },
@@ -267,6 +273,7 @@ function renderBlogPost(post) {
     canonical,
     css: ['/assets/blog.css?v=20260714c', '/assets/blogg.css?v=20260714d'],
     type: 'article',
+    post,
     schema,
   })}
 ${header()}
@@ -278,9 +285,9 @@ ${header()}
         <a href="/blogg/" class="article-back article-back--guide">Tillbaka till bloggen</a>
         <div class="post-badges"><span class="badge badge-cat">${post.category}</span><span class="badge badge-time">${post.readingTime}</span></div>
         <h1 class="article-title">${post.title}</h1>
-        <div class="featured-answer"><span class="featured-answer-label">Kort svar</span><p>${(post.contentSections?.[0]?.body?.[0] || post.excerpt)}</p></div>
         <p class="article-lead">${post.excerpt}</p>
         <div class="article-meta"><span><strong>Publicerad:</strong> ${post.date}</span><span><strong>Av:</strong> ${post.authorName || 'Plasma MEDIA AB'}</span><span><strong>Kategori:</strong> ${post.category}</span></div>
+        ${coverImage(post)}
       </header>
       <div class="article-body">${sections}
         <section class="article-section article-section--service">
@@ -397,7 +404,7 @@ const commercialPages = [
     lead: 'Google Ads har inget fast pris. Kostnaden styrs av konkurrens, sökord, geografiskt område, landningssida, budstrategi och hur väl konverteringar mäts.',
     sections: [
       ['Vad betalar man för?', 'Du betalar dels annonsbudget till Google, dels eventuellt byråarvode för strategi, uppsättning, optimering och rapportering. Det viktiga är att mäta kostnad per kvalificerat lead, inte bara kostnad per klick.'],
-      ['Rimlig startbudget', 'Många lokala företag kan börja med 5 000–15 000 kr per månad i annonsbudget. Mer konkurrensutsatta branscher eller större områden kräver ofta mer data och högre budget.'],
+      ['Rimlig startbudget', 'För många lokala företag kan en annonsbudget på 5 000–15 000 kr i månaden vara en bra start. Mer konkurrensutsatta branscher eller större områden kräver ofta mer data och högre budget.'],
       ['Vad ingår i ett seriöst upplägg?', 'Sökordsanalys, kampanjstruktur, annonser, negativa sökord, konverteringsspårning, landningssiderekommendationer och löpande optimering bör ingå.'],
     ],
     links: [['/google-ads/', 'Google Ads'], ['/google-ads-byra/', 'Google Ads-byrå'], ['/priser/', 'Priser']],
@@ -426,12 +433,6 @@ const commercialPages = [
       ['Hur vet jag om Ads är lönsamt?', 'Genom att mäta kostnad per kvalificerat lead och jämföra det med värdet av en ny kund.'],
     ],
   },
-];
-
-const countyPages = [
-  ['webbyra-skane', 'Webbyrå i Skåne | Hemsida, SEO och lokal synlighet', 'Webbyrå i Skåne för företag som vill växa lokalt', 'Vi hjälper företag i Skåne med hemsidor, lokal SEO och struktur som gör det lättare att synas i Malmö, Helsingborg, Lund och resten av länet.'],
-  ['webbyra-stockholms-lan', 'Webbyrå i Stockholms län | SEO och hemsidor', 'Webbyrå i Stockholms län med fokus på tydliga förfrågningar', 'Vi bygger hemsidor och SEO-struktur för företag i Stockholms län som vill synas lokalt och konkurrera smartare på Google.'],
-  ['webbyra-vastra-gotaland', 'Webbyrå i Västra Götaland | Hemsida och lokal SEO', 'Webbyrå i Västra Götaland för lokal synlighet', 'Vi hjälper företag i Göteborg, Borås, Trollhättan och övriga Västra Götaland med hemsidor, SEO och konverterande innehåll.'],
 ];
 
 function renderClusterPage(page) {
@@ -463,28 +464,6 @@ ${header()}
 ${footer()}`;
 }
 
-function renderCountyPage([route, title, h1, lead]) {
-  return renderClusterPage({
-    route,
-    title,
-    h1,
-    kicker: 'Lokal webbyrå',
-    description: lead,
-    lead,
-    sections: [
-      ['Hemsida och SEO i samma struktur', 'En lokal sida behöver visa både vad företaget erbjuder och var kunderna finns. Därför bygger vi tjänstesidor, lokala signaler, internlänkar och kontaktvägar som hänger ihop.'],
-      ['För företag i flera kommuner', 'Om du vill synas i flera kommuner räcker det inte att kopiera samma text. Varje viktig ort eller länssida behöver ett eget syfte, lokala exempel och tydlig koppling till tjänsterna.'],
-      ['Från lokal synlighet till förfrågningar', 'Målet är inte bara ranking. Sidorna ska hjälpa kunden förstå erbjudandet, jämföra alternativ och ta kontakt via telefon eller formulär.'],
-    ],
-    links: [['/webbyra/', 'Alla orter'], ['/lokal-seo/', 'Lokal SEO'], ['/hemsida/', 'Hemsidor']],
-    faqs: [
-      ['Behöver jag en sida per kommun?', 'Inte alltid. Börja med de viktigaste områdena där du faktiskt vill ha kunder och kan skapa relevant innehåll.'],
-      ['Är länssidor bra för SEO?', 'Ja, om de har verkligt innehåll och hjälper användaren. Tunna kopior med bara bytt ortsnamn bör undvikas.'],
-      ['Kan ni bygga både hemsida och lokal SEO?', 'Ja, vi kopplar gärna hemsidestruktur, lokal SEO och internlänkar från start.'],
-    ],
-  });
-}
-
 async function renderRedirectBlog() {
   await writePage('blog', `<!DOCTYPE html><html lang="sv"><head><meta charset="UTF-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="${site}/blogg/"><meta http-equiv="refresh" content="0; url=/blogg/"><title>Bloggen har flyttat | Plasma MEDIA AB</title><script>location.replace('/blogg/');</script></head><body><p>Bloggen har flyttat till <a href="/blogg/">/blogg/</a>.</p></body></html>`);
 }
@@ -499,9 +478,6 @@ async function buildBlogPosts() {
 async function buildPages() {
   for (const page of [...seoPages, ...commercialPages]) {
     await writePage(page.route, renderClusterPage(page));
-  }
-  for (const page of countyPages) {
-    await writePage(page[0], renderCountyPage(page));
   }
   await renderRedirectBlog();
 }
@@ -546,7 +522,7 @@ async function buildSitemap() {
   for (const route of routes) {
     if (await isIndexable(route)) indexable.push(route);
   }
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${indexable.map((route) => `  <url>\n    <loc>${site}${route === '/' ? '/' : route}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${route.startsWith('/blogg/') ? 'monthly' : 'weekly'}</changefreq>\n    <priority>${priority(route)}</priority>\n  </url>`).join('\n')}\n</urlset>\n`;
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${indexable.map((route) => `  <url>\n    <loc>${site}${route === '/' ? '/' : route}</loc>\n    <changefreq>${route.startsWith('/blogg/') ? 'monthly' : 'weekly'}</changefreq>\n    <priority>${priority(route)}</priority>\n  </url>`).join('\n')}\n</urlset>\n`;
   await writeFile(path.join(root, 'public', 'sitemap.xml'), xml, 'utf8');
 }
 

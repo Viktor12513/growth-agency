@@ -1,0 +1,114 @@
+<section class="block paper return-section" id="kalkyl">
+  <div class="pm-wrap">
+    <p class="label">Avkastningskalkylator</p>
+    <h2>När lönar sig <em>marknadsföringen?</em></h2>
+    <p>Räkna på en månad. Dra i reglagen eller skriv in era egna siffror. Alla belopp är exklusive moms.</p>
+    <div class="return-grid">
+      <form id="return-form" autocomplete="off">
+        <p class="return-live" aria-hidden="true">Kvar per månad <strong></strong></p>
+        <div class="adjust">
+          <div class="control-head">
+            <label for="range-value">Snittvärde per uppdrag</label>
+            <div class="figure-input"><input aria-label="Snittvärde per uppdrag i kronor" type="number" inputmode="numeric" min="100" max="100000000" value="15000" name="value" required><span>kr</span></div>
+          </div>
+          <input type="range" id="range-value" aria-describedby="hint-value" min="100" max="200000" step="100" value="15000" data-field="value" data-unit="kr">
+          <p id="hint-value">Vad fakturerar ni i snitt för ett vunnet uppdrag? Dela intäkten från de senaste jobben med antalet jobb.</p>
+        </div>
+        <div class="adjust">
+          <div class="control-head">
+            <label for="range-margin">Täckningsgrad</label>
+            <div class="figure-input"><input aria-label="Täckningsgrad i procent" type="number" inputmode="numeric" min="0" max="100" value="40" name="margin" required><span>%</span></div>
+          </div>
+          <input type="range" id="range-margin" aria-describedby="hint-margin" min="0" max="100" step="1" value="40" data-field="margin" data-unit="%">
+          <p id="hint-margin">Andelen som är kvar när material, underentreprenörer och andra rörliga kostnader för jobbet är betalda. <strong id="margin-example"></strong></p>
+        </div>
+        <div class="adjust">
+          <div class="control-head">
+            <label for="range-leads">Leads per månad</label>
+            <div class="figure-input"><input aria-label="Leads per månad i antal" type="number" inputmode="numeric" min="0" max="100000" value="10" name="leads" required><span>st</span></div>
+          </div>
+          <input type="range" id="range-leads" aria-describedby="hint-leads" min="0" max="200" step="1" value="10" data-field="leads" data-unit="st">
+          <p id="hint-leads">Ett lead är en möjlig kund som hör av sig. Räkna bara nya förfrågningar från marknadsföringen.</p>
+        </div>
+        <div class="adjust">
+          <div class="control-head">
+            <label for="range-rate">Konvertering av leads</label>
+            <div class="figure-input"><input aria-label="Konvertering av leads i procent" type="number" inputmode="numeric" min="0" max="100" value="20" name="rate" required><span>%</span></div>
+          </div>
+          <input type="range" id="range-rate" aria-describedby="hint-rate" min="0" max="100" step="1" value="20" data-field="rate" data-unit="%">
+          <p id="hint-rate">Andelen förfrågningar som blir betalda uppdrag. Vinner ni 2 av 10 är det 20 %.</p>
+        </div>
+        <div class="adjust">
+          <div class="control-head">
+            <label for="range-budget">Byråarvode per månad</label>
+            <div class="figure-input"><input aria-label="Byråarvode per månad i kronor" aria-describedby="hint-budget" type="number" inputmode="numeric" min="3995" max="100000" value="3995" name="budget" required><span>kr</span></div>
+          </div>
+          <input type="range" id="range-budget" aria-describedby="hint-budget" min="3995" max="100000" step="5" value="3995" data-field="budget" data-unit="kr">
+          <div class="fee-guide">
+            <p id="hint-budget" role="status" aria-atomic="true">
+              <strong id="fee-title">Lokal SEO</strong>
+              <span id="fee-description">Vi börjar på 3 995 kr i månaden. Vi ser över er företagsprofil på Google och de tjänster kunder söker efter på er ort.</span>
+            </p>
+            <div class="fee-steps" role="group" aria-label="Jämför byråarvoden" hidden>
+              <button type="button" id="fee-lower" aria-label="Lägre arvode">←</button>
+              <button type="button" id="fee-higher" aria-label="Högre arvode">→</button>
+            </div>
+            <small id="fee-note" hidden>Exempel på upplägg. Vi bekräftar omfattningen i en offert.</small>
+          </div>
+        </div>
+        <div class="adjust">
+          <div class="control-head">
+            <label for="range-ads">Annonsbudget per månad</label>
+            <div class="figure-input"><input aria-label="Annonsbudget per månad i kronor" type="number" inputmode="numeric" min="0" max="100000000" value="0" name="ads" required><span>kr</span></div>
+          </div>
+          <input type="range" id="range-ads" aria-describedby="hint-ads" min="0" max="100000" step="100" value="0" data-field="ads" data-unit="kr">
+          <p id="hint-ads">Pengar ni betalar till exempelvis Google eller Meta utöver arvodet. Låt stå på 0 kr om ni bara räknar på SEO.</p>
+        </div>
+        <div class="adjust website-choice">
+          <label class="control-head" for="include-website">
+            Räkna med hemsida
+            <input id="include-website" type="checkbox" role="switch" aria-controls="website-controls" aria-describedby="website-note">
+          </label>
+          <p id="website-note">Från 1 250 kr i månaden för design, utveckling, drift och underhåll. Lägg bara till hemsidan om ni betalar för den separat.</p>
+          <div id="website-controls" hidden>
+            <div class="control-head">
+              <label for="range-website">Årspris för hemsidan</label>
+              <div class="figure-input"><input aria-label="Hemsidans årspris i kronor" aria-describedby="hint-website" type="number" inputmode="numeric" min="15000" max="25000" value="15000" name="websiteAnnual" disabled required><span>kr</span></div>
+            </div>
+            <input type="range" id="range-website" aria-describedby="hint-website" min="15000" max="25000" step="500" value="15000" data-field="websiteAnnual" data-unit="kr per år">
+            <p id="hint-website">Årspriset fördelas på tolv månader. <strong id="website-monthly"></strong></p>
+          </div>
+        </div>
+        <button type="reset" class="inline">Återställ exemplet</button>
+      </form>
+      <aside class="return-summary" aria-label="Månadsresultat">
+        <p class="label">Er månad i siffror</p>
+        <div aria-live="polite" aria-atomic="true">
+          <p id="net-label">Kvar efter marknadsföring</p>
+          <output id="net" form="return-form">8 005 kr</output>
+          <p id="roi"></p>
+        </div>
+        <dl>
+          <div><dt>Vunna uppdrag i snitt</dt><dd id="won"></dd></div>
+          <div><dt>Intäkter</dt><dd id="sales"></dd></div>
+          <div><dt>Rörliga kostnader</dt><dd id="variable"></dd></div>
+          <div><dt>Kvar före marknadsföring</dt><dd id="gross"></dd></div>
+          <div><dt>Arvode och annonser</dt><dd id="spend"></dd></div>
+          <div id="website-row" hidden><dt>Hemsida per månad</dt><dd id="website-cost"></dd></div>
+          <div id="total-row" hidden><dt>Total månadskostnad</dt><dd id="total-spend"></dd></div>
+        </dl>
+        <h3>För att gå jämnt upp</h3>
+        <p id="break-even"></p>
+        <details><summary>Så räknar vi</summary>
+          <p>Leads gånger konverteringen ger förväntat antal jobb. Det kan bli ett decimaltal eftersom vi räknar på ett snitt över tid.</p>
+          <p>Vi multiplicerar intäkterna med täckningsgraden och drar av marknadsföringen. Avkastningen är det som återstår delat med marknadsföringskostnaden. Fasta kostnader och skatt återstår.</p>
+          <p>Om ni räknar med en hemsida lägger vi till en tolftedel av årspriset i månadskostnaden för marknadsföring.</p>
+          <p>För att täcka kostnaden avrundar vi först uppåt till hela jobb och räknar sedan ut hur många förfrågningar det motsvarar i snitt.</p>
+        </details>
+        <a class="action" id="discuss-return" href="/kontakt/?source=analys&amp;service=paket">Prata om er kalkyl</a>
+      </aside>
+    </div>
+    <p class="return-note">Siffrorna är ett räkneexempel. Antalet leads och uppdrag är era antaganden. För annonsering lämnar vi en <a class="inline" href="/priser/">separat offert</a>.</p>
+  </div>
+  <script type="module" src="/src/returns.js"></script>
+</section>
