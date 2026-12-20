@@ -1,0 +1,59 @@
+.studio .visibility-cover { padding-block: clamp(4rem,6.6vw,7.5rem); }
+.studio .mast.scenic.visibility-cover h1 { font-size: clamp(3rem,5.6vw,6.4rem); max-width: 13ch; }
+.visibility-intro { align-self: start; }
+.visibility .split > *, .visibility-pair > *, .visibility-columns > * { min-width: 0; }
+.studio .visibility .visibility-note { font-size: .96rem; line-height: 1.65; }
+.visibility-intro details { margin-top: 1.8rem; border-block: 1px solid var(--rule); padding: 1.25rem 0; }
+.visibility-intro summary { font-weight: 500; }
+.visibility-intro details p { margin-top: 1rem; }
+#visibility-form { align-self: start; }
+#visibility-form label, #visibility-form legend { display: block; font-size: 1.02rem; font-weight: 500; }
+#visibility-form small { color: var(--muted); font-size: .9rem; font-weight: 400; }
+#visibility-form :is(input,textarea,select) { background-color: #fffefa; border-radius: 0; margin-top: .5rem; }
+#visibility-form select { background-position: calc(100% - 23px) 52%, calc(100% - 17px) 52%; }
+#visibility-form textarea { min-height: 6rem; }
+#visibility-form fieldset { margin: 1.9rem 0 0; padding: 1.5rem 0 0; border: 0; border-top: 1px solid var(--rule); min-width: 0; }
+#visibility-form legend { float: left; width: 100%; margin-bottom: 1rem; font-size: 1.25rem; letter-spacing: -.03em; padding: 0; }
+#visibility-form .visibility-pair { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1.2rem; clear: both; }
+#visibility-form * + label, #visibility-form .visibility-question, #open-maps { margin-top: 1.3rem; }
+#visibility-form .visibility-question { background: #e7ece4; padding: clamp(1.1rem, 2vw, 2rem); }
+#visibility-form .visibility-question p { color: var(--deep); margin-bottom: 1rem; overflow-wrap: anywhere; }
+#copy-status { display: inline-block; margin-left: .7rem; }
+#visibility-form .action { margin-top: 2rem; }
+#visibility-form .action:disabled { opacity: .7; cursor: wait; }
+#visibility-status:not(:empty) { margin-top: 1.5rem; color: #872e19; }
+#visibility-report { padding-top: 3rem; border-top: 1px solid var(--rule); margin-top: clamp(3rem,5vw,6rem); outline: 0; overflow-wrap: anywhere; }
+.visibility-columns { display: grid; grid-template-columns: minmax(0,1.7fr) minmax(0,1fr); gap: 7%; }
+.visibility-columns .visibility-body h2 { font-size: clamp(2.1rem,3.3vw,3.8rem); }
+.visibility-plan { align-self: start; background: var(--deep); padding: clamp(1.5rem,3vw,3.8rem); color: var(--porcelain); }
+.visibility-plan ol { list-style: decimal-leading-zero; padding-left: 1.8rem; margin: 1.75rem 0 0; }
+.visibility-plan li { padding-left: .4rem; margin-top: 1.3rem; }
+.visibility-plan li::marker { color: #ebd6b3; font-variant-numeric: tabular-nums; }
+.visibility-body table { table-layout: fixed; width: 100%; margin-top: 2rem; border-collapse: collapse; }
+.visibility-body th, .visibility-body td { padding: .95rem .6rem .95rem 0; font-size: clamp(.9rem,1.08vw,1.12rem); text-align: left; border-bottom: 1px solid var(--rule); line-height: 1.4; vertical-align: top; }
+.visibility-body th { font-weight: 600; }
+.visibility-body th:first-child { width: 28%; }
+.visibility-body td { color: var(--muted); }
+.studio #visibility-report .visibility-note { max-width: 83ch; margin-top: 1.75rem; }
+@media (min-width: 901px) and (min-height: 715px) {
+  .visibility-intro { position: sticky; top: calc(var(--bar) + 2rem); }
+}
+@media (max-width: 900px) {
+  .visibility .split, .visibility-columns { grid-template-columns: minmax(0,1fr); gap: 2.5rem; }
+  .visibility-body th, .visibility-body td { font-size: .92rem; }
+}
+@media (max-width: 540px) {
+  #visibility-form .visibility-pair { grid-template-columns: 1fr; }
+  .studio .visibility-cover .actions, #visibility-report .actions { gap: 1.3rem; }
+  .visibility-body th, .visibility-body td { font-size: .84rem; padding-right: .4rem; hyphens: auto; }
+}
+@media print {
+  html:has(#visibility-report:not([hidden])) body { color: #111; background: white; }
+  body:has(#visibility-report:not([hidden])) :is(.pm-head,.pm-foot,#pm-cookies,main > section:not(.visibility),.visibility .split,#visibility-report .actions) { display:none !important; }
+  .visibility.paper.block { padding: 0; background: white; }
+  .visibility .visibility-columns { display: block; }
+  #visibility-report { padding: 0; margin: 0; width: 100%; border: 0; }
+  .visibility-plan { background: transparent; padding: 1.5rem 0 0; color: #111; }
+  .visibility-plan li::marker { color: #111; }
+  .visibility-body tr, .visibility-plan li { break-inside: avoid; }
+}

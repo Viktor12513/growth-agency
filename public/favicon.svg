@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
-  <title id="title">Plasma MEDIA AB favicon</title>
-  <rect width="512" height="512" rx="112" fill="#f8f5ef"/>
-  <path d="M142 370V136h112c58 0 96 34 96 86s-38 87-96 87h-48v61h-64zm64-115h42c23 0 38-12 38-33 0-20-15-32-38-32h-42v65z" fill="#12391f"/>
-  <circle cx="348" cy="156" r="42" fill="#c9952e"/>
-  <path d="M132 404h248" stroke="#c9952e" stroke-width="24" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <rect width="96" height="96" rx="20" fill="#061512"/>
+  <g transform="rotate(38 48 48)" fill="none" stroke="#e4cba2" stroke-width="4">
+    <ellipse cx="34" cy="48" rx="19" ry="36"/>
+    <ellipse cx="48" cy="48" rx="19" ry="36"/>
+    <ellipse cx="62" cy="48" rx="19" ry="36"/>
+  </g>
 </svg>

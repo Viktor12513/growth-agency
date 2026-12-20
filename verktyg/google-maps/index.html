@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Google Maps-analys av er lokala synlighet | Plasma Media</title>
+  <meta name="description" content="Undersök en lokal sökning på Google Maps. Jämför er profil, era betyg och antal recensioner med en annan verksamhet och få en konkret arbetslista.">
+  <link rel="canonical" href="https://www.plasmamedia.se/verktyg/google-maps/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#061512">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="Google Maps-analys av er lokala synlighet | Plasma Media">
+  <meta property="og:description" content="Undersök en lokal sökning på Google Maps. Jämför er profil, era betyg och antal recensioner med en annan verksamhet och få en konkret arbetslista.">
+  <meta property="og:url" content="https://www.plasmamedia.se/verktyg/google-maps/">
+  <meta property="og:image" content="https://www.plasmamedia.se/images/insikter/lokal-seo.webp">
+  <link rel="stylesheet" href="/src/visibility.css">
+</head>
+<body class="studio">
+<main id="main-content">
+  <section class="block mast scenic visibility-cover">
+    <img class="studio-photo" src="/images/insikter/lokal-seo.webp" srcset="/images/insikter/lokal-seo-640.webp 640w, /images/insikter/lokal-seo.webp 1440w" sizes="100vw" width="1440" height="960" alt="" fetchpriority="high" decoding="async">
+    <div class="pm-wrap">
+      <p class="label">Google Maps-analys</p>
+      <h1>Hur syns ni <em>på kartan?</em></h1>
+      <p>Välj en tjänst och en ort. Öppna sökningen i Google Maps, fyll i det ni ser och få en prioriterad lista för er företagsprofil.</p>
+      <div class="actions">
+        <a class="action" href="#test">Starta gratis <span aria-hidden="true">↓</span></a>
+        <button type="button" class="inline" id="sample" hidden>Visa exempelrapport</button>
+      </div>
+    </div>
+  </section>
+  <section class="block paper visibility" id="test">
+    <div class="pm-wrap split">
+      <div class="visibility-intro">
+        <p class="label">Så går det till</p>
+        <h2>En sökning <em>nära kunden.</em></h2>
+        <p>Öppna kartan och läs resultatlistan utan sponsrade träffar. Välj en jämförbar verksamhet i samma område. Skriv bara in de värden ni kan se och låt övriga fält vara tomma.</p>
+        <p class="visibility-note">Endast sökfrasen och orten skickas till Google när ni öppnar kartan. Övriga uppgifter behandlas här i webbläsaren. Ingen automatisk hämtning av profiler sker.</p>
+        <details><summary>Vad säger resultatet?</summary>
+          <p>Google beskriver relevans, avstånd och popularitet som centrala för lokala sökresultat. Er observation gäller en enskild sökning vid ett tillfälle. Ett högre betyg eller fler recensioner förklarar inte ensamt placeringen.</p>
+          <a class="inline" href="https://support.google.com/business/answer/7091?hl=sv">Googles guide till lokala sökresultat</a>
+        </details>
+      </div>
+      <form data-analysis="google-maps" autocomplete="off" id="visibility-form" method="post">
+        <div class="visibility-pair">
+          <div><label for="service">Sökfras</label><input id="service" name="service" maxlength="90" placeholder="Elektriker" required></div>
+          <div><label for="area">Ort eller område</label><input id="area" name="area" maxlength="80" placeholder="Helsingborg" required></div>
+        </div>
+        <a id="open-maps" class="inline" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/">Öppna Google Maps ↗</a>
+        <label for="rank">Var ser ni ert företag i listan?</label>
+        <select id="rank" name="rank" required>
+          <option value="">Välj det ni ser</option>
+          <option value="top">Bland de första tre</option>
+          <option value="middle">På plats 4–10</option>
+          <option value="outside">Utanför de tio första</option>
+          <option value="missing">Vi hittar inte profilen</option>
+        </select>
+        <fieldset><legend>Jämför profiler <small>(valfritt)</small></legend>
+          <div class="visibility-pair">
+            <div><label for="stars">Ert betyg</label><input type="text" inputmode="decimal" id="stars" name="stars" maxlength="4" placeholder="1–5"></div>
+            <div><label for="rivalstars">Den andras betyg</label><input type="text" inputmode="decimal" id="rivalstars" name="rivalstars" maxlength="4" placeholder="1–5"></div>
+            <div><label for="reviews">Era recensioner</label><input type="number" id="reviews" name="reviews" min="0" max="9999999" placeholder="Antal"></div>
+            <div><label for="rivalreviews">Den andras recensioner</label><input type="number" id="rivalreviews" name="rivalreviews" min="0" max="9999999" placeholder="Antal"></div>
+          </div>
+        </fieldset>
+        <fieldset><legend>Kontrollera er egen profil</legend>
+          <label for="category">Stämmer huvudkategorin med tjänsten?</label><select id="category" name="category"><option value="">Vet inte</option><option value="yes">Ja</option><option value="no">Nej</option></select>
+          <label for="details">Är telefon, webbadress och öppettider aktuella?</label><select id="details" name="details"><option value="">Vet inte</option><option value="yes">Ja</option><option value="no">Nej</option></select>
+          <label for="coverage">Stämmer adressen eller serviceområdet?</label><select id="coverage" name="coverage"><option value="">Vet inte</option><option value="yes">Ja</option><option value="no">Nej</option></select>
+          <label for="replies">Har ni svarat på de senaste omdömena?</label><select id="replies" name="replies"><option value="">Vet inte</option><option value="yes">Ja</option><option value="no">Nej</option></select>
+        </fieldset>
+        <button class="action" type="submit" disabled>Analysera profilen</button>
+        <div id="visibility-status" role="status"></div>
+        <noscript>Aktivera JavaScript för att göra analysen.</noscript>
+      </form>
+    </div>
+    <div class="pm-wrap" id="visibility-report" role="region" aria-label="Analysresultat" tabindex="-1" hidden></div>
+  </section>
+  <section class="block">
+    <div class="pm-wrap split">
+      <div><p class="label">Fler verktyg</p><h2>Fortsätt <em>analysen.</em></h2></div>
+      <div class="lines">
+        <a href="/verktyg/konkurrentanalys/"><strong>Konkurrentanalys</strong></a>
+        <a href="/verktyg/ai-synlighet/"><strong>AI-synlighetsanalys</strong></a>
+        <a href="/verktyg/#analys"><strong>SEO- och hemsideanalys</strong></a>
+      </div>
+    </div>
+  </section>
+  <!-- inquiry -->
+</main>
+<script type="module" src="/src/visibility.js"></script>
+</body>
+</html>

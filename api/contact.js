@@ -38,6 +38,8 @@ function getAllowedOrigins(req) {
     'https://plasmamedia.se',
     'http://127.0.0.1:4173',
     'http://localhost:4173',
+    'http://127.0.0.1:5180',
+    'http://localhost:5180',
   ];
 
   return new Set([host, ...configured].filter(Boolean));
@@ -124,6 +126,7 @@ function buildEmailHtml(data) {
     ['Ort', data.city],
     ['Företag', data.company || '-'],
     ['Tjänst / ärende', data.service],
+    ['Önskad mötestid (svensk tid)', data.meeting || '-'],
     ['Quizrekommendation', data.quiz_recommendation || '-'],
     ['Quizsvar', data.quiz_result || '-'],
     ['Meddelande', data.message],
@@ -204,6 +207,7 @@ export default async function handler(req, res) {
     city: limit(rawData.city, 100),
     company: limit(rawData.company, 140),
     service: limit(rawData.service, 80),
+    meeting: limit(rawData.meeting, 50),
     quiz_result: limit(rawData.quiz_result, 1200),
     quiz_recommendation: limit(rawData.quiz_recommendation, 700),
     message: limit(rawData.message, 3000),

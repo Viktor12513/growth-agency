@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-synlighetsanalys för ChatGPT, Gemini och Perplexity | Plasma Media</title>
+  <meta name="description" content="Undersök om ert företagsnamn eller er domän finns i upp till tre AI-svar. Se träffar per tjänst och få förslag på nästa steg. All text granskas i webbläsaren.">
+  <link rel="canonical" href="https://www.plasmamedia.se/verktyg/ai-synlighet/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#061512">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="AI-synlighetsanalys för ChatGPT, Gemini och Perplexity | Plasma Media">
+  <meta property="og:description" content="Undersök om ert företagsnamn eller er domän finns i upp till tre AI-svar. Se träffar per tjänst och få förslag på nästa steg. All text granskas i webbläsaren.">
+  <meta property="og:url" content="https://www.plasmamedia.se/verktyg/ai-synlighet/">
+  <meta property="og:image" content="https://www.plasmamedia.se/images/insikter/ai-seo-ai-overviews.webp">
+  <link rel="stylesheet" href="/src/visibility.css">
+</head>
+<body class="studio">
+<main id="main-content">
+  <section class="block mast scenic visibility-cover">
+    <img class="studio-photo" src="/images/insikter/ai-seo-ai-overviews.webp" srcset="/images/insikter/ai-seo-ai-overviews-640.webp 640w, /images/insikter/ai-seo-ai-overviews.webp 1440w" sizes="100vw" width="1440" height="960" alt="" fetchpriority="high" decoding="async">
+    <div class="pm-wrap">
+      <p class="label">AI-synlighetsanalys</p>
+      <h1>Nämns ni i <em>AI-svaren?</em></h1>
+      <p>Ställ samma fråga i flera AI-tjänster. Klistra in svaren här för att se var ert namn nämns och var det finns en adress till er webbplats.</p>
+      <div class="actions">
+        <a class="action" href="#test">Starta gratis <span aria-hidden="true">↓</span></a>
+        <button type="button" class="inline" id="sample" hidden>Visa exempelrapport</button>
+      </div>
+    </div>
+  </section>
+  <section class="block paper visibility" id="test">
+    <div class="pm-wrap split">
+      <div class="visibility-intro">
+        <p class="label">Så går det till</p>
+        <h2>Börja med <em>kundens fråga.</em></h2>
+        <p>Skriv in en tjänst och ort så får ni ett förslag på en neutral fråga. Ställ den i en ny konversation i valfri AI-tjänst. Klistra in minst ett svar och ta med källornas webbadresser.</p>
+        <p class="visibility-note">Svaren granskas lokalt i webbläsaren. Vi skickar inga frågor till AI-tjänster och sparar inga svar. Använd offentlig information och utelämna personuppgifter.</p>
+        <details><summary>Vad säger resultatet?</summary>
+          <p>Vi söker efter ert namn som en sammanhängande fras och efter webbadresser på er domän. Ett omnämnande kan vara neutralt eller negativt. En adress i texten visar inte i sig att den användes som källa. Resultatet gäller bara de svar ni testar.</p>
+          <a class="inline" href="https://developers.google.com/search/docs/appearance/ai-features">Så beskriver Google sina AI-sökfunktioner</a>
+        </details>
+      </div>
+      <form data-analysis="ai-synlighet" autocomplete="off" id="visibility-form" method="post">
+        <div class="visibility-pair">
+          <div><label for="brand">Företagsnamn</label><input id="brand" name="brand" placeholder="Exempel Tak" maxlength="90" required></div>
+          <div><label for="domain">Er domän</label><input id="domain" name="domain" placeholder="exempeltak.se" maxlength="180" inputmode="url" required spellcheck="false"></div>
+        </div>
+        <label for="topic">Tjänst och ort <small>(för en testfråga)</small></label>
+        <input id="topic" name="topic" placeholder="Takläggare i Lund" maxlength="90">
+        <div class="visibility-question">
+          <p id="proposed"></p>
+          <button type="button" class="inline" id="copy-question">Kopiera frågan</button>
+          <span role="status" id="copy-status"></span>
+        </div>
+        <label for="ai-first">Svar från ChatGPT</label>
+        <textarea id="ai-first" name="chatgpt" rows="3" placeholder="Klistra in svar och eventuella källadresser" maxlength="30000" spellcheck="false"></textarea>
+        <label for="ai-second">Svar från Gemini</label>
+        <textarea id="ai-second" name="gemini" rows="3" placeholder="Klistra in ett svar för att jämföra" maxlength="30000" spellcheck="false"></textarea>
+        <label for="ai-third">Svar från Perplexity</label>
+        <textarea id="ai-third" name="perplexity" rows="3" placeholder="Klistra in ett svar för att jämföra" maxlength="30000" spellcheck="false"></textarea>
+        <button class="action" type="submit" disabled>Granska svaren</button>
+        <div id="visibility-status" role="status"></div>
+        <noscript>Aktivera JavaScript för att göra analysen.</noscript>
+      </form>
+    </div>
+    <div class="pm-wrap" id="visibility-report" role="region" aria-label="Analysresultat" tabindex="-1" hidden></div>
+  </section>
+  <section class="block">
+    <div class="pm-wrap split">
+      <div><p class="label">Fler verktyg</p><h2>Fortsätt <em>analysen.</em></h2></div>
+      <div class="lines">
+        <a href="/verktyg/konkurrentanalys/"><strong>Konkurrentanalys</strong></a>
+        <a href="/verktyg/google-maps/"><strong>Google Maps-analys</strong></a>
+        <a href="/verktyg/#analys"><strong>SEO- och hemsideanalys</strong></a>
+      </div>
+    </div>
+  </section>
+  <!-- inquiry -->
+</main>
+<script type="module" src="/src/visibility.js"></script>
+</body>
+</html>

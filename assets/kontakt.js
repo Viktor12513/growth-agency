@@ -116,7 +116,10 @@ function setSubmitError(form, message) {
 }
 
 function getFormPayload(form) {
+  const day = form.elements.day?.value;
+  const time = form.elements.time?.value;
   return {
+    meeting: day ? [day, time || 'Valfri tid'].join(' ') : '',
     name: form.elements.name?.value?.trim() || '',
     email: form.elements.email?.value?.trim() || '',
     phone: form.elements.phone?.value?.trim() || '',

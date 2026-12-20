@@ -1,12 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="620" height="120" viewBox="0 0 620 120" role="img" aria-labelledby="title desc">
-  <title id="title">Plasma MEDIA AB logotyp</title>
-  <desc id="desc">Plasma MEDIA AB i mörkgrönt och guld.</desc>
-  <rect width="620" height="120" fill="none"/>
-  <text x="24" y="78"
-        font-family="'DM Serif Display', Georgia, 'Times New Roman', serif"
-        font-size="54"
-        font-weight="600"
-        letter-spacing="-0.2">
-    <tspan fill="#12391f">Plasma </tspan><tspan fill="#b1841d">MEDIA</tspan><tspan fill="#12391f"> AB</tspan>
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="96" viewBox="0 0 428 96" role="img" aria-labelledby="title">
+  <title id="title">Plasma Media</title>
+  <g transform="rotate(38 48 48)" fill="none" stroke="#926734" stroke-width="4">
+    <ellipse cx="34" cy="48" rx="19" ry="36"/>
+    <ellipse cx="48" cy="48" rx="19" ry="36"/>
+    <ellipse cx="62" cy="48" rx="19" ry="36"/>
+  </g>
+  <text x="102" y="66" font-family="DM Sans, Arial, sans-serif" font-weight="600" font-size="50" letter-spacing="-2.7" fill="#061512">Plasma Media</text>
 </svg>
