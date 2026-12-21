@@ -60,7 +60,7 @@ function head({ title, description, canonical, css = ['/assets/cluster.css'], ty
 <meta property="og:url" content="${canonical}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description).slice(0, 180)}">
-<meta property="og:image" content="${site}${post ? coverPath(post) : '/images/logo.png'}">
+<meta property="og:image" content="${site}${post ? coverPath(post) : '/images/plasma-media-share.png'}">
 ${post ? `<meta name="twitter:image" content="${site}${coverPath(post)}">
 <meta name="author" content="${esc(post.authorName)}">` : ''}
 <meta property="og:locale" content="sv_SE">
@@ -72,8 +72,6 @@ ${post ? `<meta name="twitter:image" content="${site}${coverPath(post)}">
 ${css.map((href) => `<link rel="stylesheet" href="${href}">`).join('\n')}
 <link rel="stylesheet" href="/assets/footer-areas.css">
 <link rel="stylesheet" href="/assets/site-shell.css?v=20260714c">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="alternate icon" type="image/png" href="/favicon.png">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ML4E8DFP54"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ML4E8DFP54');</script>

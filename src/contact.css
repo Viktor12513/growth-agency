@@ -1,5 +1,9 @@
 /* One-click contact in the menu and on the page being read. */
-html:has(.pm-head) { scroll-padding-top: calc(var(--bar) + .75rem); }
+html:has(.pm-head) {
+  scroll-padding-top: calc(var(--bar) + .75rem);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
 body:has(.pm-head) { overflow-x: clip; }
 body .pm-head {
   position: sticky; inset: 0 0 auto; z-index: 80; width: 100%;
@@ -82,7 +86,22 @@ body .pm-direct--side a.pm-ring:hover { color:var(--champagne); background:none;
 }
 @media (max-width:940px) {
   .pm-direct--head { margin-left:auto; }
-  .pm-head #pm-menu { max-height:calc(100dvh - var(--bar)); }
+  .pm-head #pm-menu {
+    max-height:calc(100dvh - var(--bar));
+    overscroll-behavior:contain;
+    padding-bottom:calc(1.5rem + env(safe-area-inset-bottom));
+  }
+  .pm-head:has(#pm-menu.expanded) + #pm-cookies { visibility:hidden; }
+  .pm-head .pm-menu-toggle { width:44px; flex:none; justify-content:end; padding-right:3px; }
+  .pm-head .wordmark { min-height:44px; }
+  .pm-head :is(a,button,summary) { -webkit-tap-highlight-color: #e4cba22e; }
+  #pm-menu .pm-dropdown a { min-height:44px; }
+  body article .pm-direct-inline { padding:1.15rem; }
+  .pm-inquiry-actions, .pm-inquiry-inner > div { min-width:0; max-width:100%; }
+}
+@media (max-width:940px) and (max-height:480px) {
+  :root { --bar:60px; }
+  #pm-menu > a, #pm-menu summary { padding-block:.7rem; }
 }
 @media (max-width:740px) {
   .pm-inquiry-inner { grid-template-columns:minmax(0,1fr); gap:1.65rem; }
@@ -95,7 +114,6 @@ body .pm-direct--side a.pm-ring:hover { color:var(--champagne); background:none;
 @media (max-width:480px) {
   .pm-head .pm-bar { gap:.45rem; }
   .pm-direct--head { gap:.3rem; }
-  .pm-head .pm-menu-toggle { width:34px; flex:none; }
 }
 @media (max-width:370px) {
   .pm-head .pm-bar { width:calc(100% - 1.65rem); }
@@ -110,6 +128,7 @@ body .pm-direct--side a.pm-ring:hover { color:var(--champagne); background:none;
 #pm-cookie-settings {
   display:inline-flex; align-items:center; padding:0; font:inherit; border:0; background:none;
   color:var(--champagne); text-decoration:underline; text-underline-offset:.25rem; cursor:pointer;
+  min-height:44px;
 }
 #pm-cookies[hidden] { display:none !important; }
 #pm-cookies {

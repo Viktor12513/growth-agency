@@ -27,8 +27,10 @@ export function animateScene(stage, canvas, gl, draw, fallback) {
   }
 
   function resize() {
-    const size = Math.min(1200, Math.round(canvas.parentElement.clientWidth * Math.max(1.35, devicePixelRatio)));
-    if (size === 0) return;
+    // Keep fine detail while avoiding a 3x or 4x drawing buffer on phones.
+    const density = Math.min(matchMedia('(pointer: coarse)').matches ? 2 : Infinity, Math.max(1.35, devicePixelRatio));
+    const size = Math.min(1200, Math.round(canvas.parentElement.clientWidth * density));
+    if (size === 0 || (canvas.width === size && canvas.height === size)) return;
     canvas.width = canvas.height = size;
     gl.viewport(0, 0, size, size);
     if (reduced.matches) draw(0, 0, 0, 0);
@@ -43,6 +45,7 @@ export function animateScene(stage, canvas, gl, draw, fallback) {
   });
   visibility.observe(canvas);
   stage.addEventListener('pointermove', event => {
+    if (event.pointerType === 'touch' || reduced.matches || paused) return;
     const rect = stage.getBoundingClientRect();
     x = (event.clientX - rect.x) / rect.width - .5;
     y = (event.clientY - rect.y) / rect.height - .5;

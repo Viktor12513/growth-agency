@@ -18,7 +18,16 @@ function setMenu(open) {
   if (!open) dropdowns.forEach(item => item.open = false);
 }
 
-toggle.addEventListener('click', () => setMenu(!menu.classList.contains('expanded')));
+toggle.addEventListener('click', event => {
+  const open = !menu.classList.contains('expanded');
+  setMenu(open);
+  if (open) {
+    menu.scrollTop = 0;
+    // The trigger follows the menu in the DOM. A keyboard user needs a way in.
+    if (event.detail === 0) menu.querySelector('summary').focus();
+  }
+});
+matchMedia('(max-width: 940px)').addEventListener('change', () => setMenu(false));
 dropdowns.forEach(item => item.addEventListener('toggle', () => {
   if (item.open) dropdowns.filter(other => other !== item).forEach(other => other.open = false);
 }));

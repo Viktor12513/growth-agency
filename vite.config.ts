@@ -5,6 +5,7 @@ import { blogListing } from './scripts/blog-list.mjs';
 import { pageSchema } from './scripts/page-schema.mjs';
 import { guideIndex } from './scripts/guide-index.mjs';
 import { contactFor } from './scripts/contact.mjs';
+import { labelMobileTables } from './scripts/mobile-tables.mjs';
 
 const excludedInputDirs = new Set([
   '.git',
@@ -90,8 +91,13 @@ export default defineConfig({
       order: 'pre',
       handler(html, context) {
         const partial = (name: string) => readFileSync(resolve(__dirname, 'src/layout', name + '.html'), 'utf8');
+        // Use the same icon URLs for all templates, including the legacy redirect.
+        html = html.replace(/<link rel="(?:alternate )?icon"[^>]*>\s*/gi, '')
+          .replace(/<meta name="theme-color"[^>]*>\s*/gi, '')
+          .replace('</head>', () => partial('icons') + '\n</head>');
         const studio = html.includes('<body class="studio">');
         if (!studio && !html.includes('<header role="banner">')) return html;
+        if (html.includes('<table')) html = labelMobileTables(html);
         if (html.includes('<!-- guides -->')) html = html.replace('<!-- guides -->', blogListing);
         // Emit the same crawlable navigation in Vite development and every built page.
         const route = relative(__dirname, context.filename).replaceAll('\\', '/').replace(/\/?index\.html$/, '');
