@@ -1,5 +1,5 @@
 // One animation loop per visible scene. Still frames also work on resize.
-export function animateScene(stage, canvas, gl, draw, fallback) {
+export function animateScene(stage, canvas, gl, draw, fallback, { minDensity = 1.35 } = {}) {
   const button = stage.querySelector('.motion');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let visible = false, paused = false;
@@ -28,7 +28,7 @@ export function animateScene(stage, canvas, gl, draw, fallback) {
 
   function resize() {
     // Keep fine detail while avoiding a 3x or 4x drawing buffer on phones.
-    const density = Math.min(matchMedia('(pointer: coarse)').matches ? 2 : Infinity, Math.max(1.35, devicePixelRatio));
+    const density = Math.min(matchMedia('(pointer: coarse)').matches ? 2 : Infinity, Math.max(minDensity, devicePixelRatio));
     const size = Math.min(1200, Math.round(canvas.parentElement.clientWidth * density));
     if (size === 0 || (canvas.width === size && canvas.height === size)) return;
     canvas.width = canvas.height = size;
