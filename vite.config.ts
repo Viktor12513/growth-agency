@@ -105,8 +105,7 @@ export default defineConfig({
         html = contact.insert(html,partial('inquiry')).replace('<!-- direct-hero -->',contact.links('hero'));
         const header = partial('header').replace('<!-- direct -->',contact.links('head')) + partial('cookies');
         const footer = partial('footer');
-        const common = `<link rel="stylesheet" href="/assets/fonts.css">
-<link rel="stylesheet" href="/src/studio.css">
+        const common = `<link rel="stylesheet" href="/src/studio.css">
 <link rel="stylesheet" href="/src/contact.css">
 <script type="module" src="/src/studio.js"></script>`;
         // Defer optional analytics until the visitor has opted in.

@@ -53,5 +53,7 @@ test('Advice links to selected tools and services without implying current avail
     ['Hur jobbar ni med nyhetsbrev?','/e-postmarknadsforing/'],
     ['Vad kostar varumärkesstrategi?','/varumarkesstrategi/'],
   ]) assert.equal(advise(q).link[1],url);
-  assert.match(advise('Hur många kunder tar ni?').intro,/högst 20/);
+  const capacity = advise('Hur många kunder tar ni?');
+  assert.match(capacity.intro,/ett begränsat antal kunder/);
+  assert.doesNotMatch(JSON.stringify(capacity),/\b20\b/);
 });

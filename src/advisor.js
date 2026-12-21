@@ -317,7 +317,7 @@ export function advise(question, previous = {}, input, articles) {
     return result('Två personer i Helsingborg','Vi arbetar digitalt med kunder i hela Sverige. Ni har direktkontakt med dem som utför arbetet.',[],['Lär känna oss','/om-oss/']);
   }
   if (/exklusiv|hur manga (?:lopande )?kunder (?:tar|har|arbetar)|konkurrenter i|helhetslosning|vilka tjanster|vad erbjuder/.test(q)) {
-    return result('Högst 20 löpande kunder','Vi arbetar med högst 20 löpande kunder åt gången. Vi kan samla webb, SEO, annonser, innehåll, varumärkesstrategi, e-post och automation i ett avtal. Geografisk branschexklusivitet kan avtalas separat.',[],['Våra helhetslösningar','/helhetslosningar/']);
+    return result('Nära samarbete med varje kund','Vi arbetar endast med ett begränsat antal kunder åt gången. Vi kan samla webb, SEO, annonser, innehåll, varumärkesstrategi, e-post och automation i ett avtal. Geografisk branschexklusivitet kan avtalas separat.',[],['Våra helhetslösningar','/helhetslosningar/']);
   }
   if (pricing && !plan && !compare && !keywords && !/per (?:lead|klick|kund|konvertering)|leadkostnad/.test(q)) {
     if (ctx.service === 'E-handel' || /\be-?handel/.test(q)) return result('Offert för e-handel','Vi räknar på sortiment, betalning, leveranser och integrationer. E-handel får en egen offert.',[evidence,trade.split],['Diskutera webbutiken','/kontakt/?service=ehandel']);

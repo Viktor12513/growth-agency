@@ -14,8 +14,9 @@
   <meta property="og:description" content="Digitalbyrå i Helsingborg för företag i hela Sverige. Få fler relevanta förfrågningar med webbdesign, SEO, annonsering och skräddarsydd automation.">
   <meta property="og:url" content="https://www.plasmamedia.se/">
   <meta property="og:image" content="https://www.plasmamedia.se/images/plasma-glass.webp">
-  <link rel="preload" href="/assets/fonts/dm-sans-500.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="preload" href="/assets/fonts/playfair-display-italic-400.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="/assets/fonts/dm-sans-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/playfair-display-italic-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/dm-sans-400.woff2" as="font" type="font/woff2" crossorigin>
   <!-- Schema: Organization -->
 <script type="application/ld+json">
 {
@@ -91,13 +92,16 @@
 <section class="opening" aria-labelledby="headline">
     <div class="pm-wrap stage">
       <div class="glass" aria-hidden="true">
-        <img src="/images/plasma-glass.webp" width="1254" height="1254" fetchpriority="high" alt="">
+        <img src="/images/plasma-glass.webp"
+             srcset="/images/plasma-glass-768.webp 768w, /images/plasma-glass-960.webp 960w, /images/plasma-glass.webp 1254w"
+             sizes="(max-width: 740px) min(92vw, 435px), min(53vw, 81svh, 900px)"
+             width="1254" height="1254" fetchpriority="high" alt="">
         <canvas hidden></canvas>
       </div>
       <div class="headline">
         <p class="label">Digitalbyrå i Helsingborg</p>
         <h1 id="headline">Marknadsföring<br><em>för fler uppdrag.</em></h1>
-        <p class="intro">Vi hjälper tjänsteföretag i hela Sverige att vinna fler lönsamma uppdrag. Vi arbetar med högst 20 löpande kunder åt gången.</p>
+        <p class="intro">Vi hjälper tjänsteföretag i hela Sverige att vinna fler lönsamma uppdrag. Vi arbetar endast med ett begränsat antal kunder.</p>
         <!-- direct-hero -->
       </div>
       <button class="motion" type="button" aria-label="Pausa animationen" hidden><span></span></button>
@@ -140,7 +144,8 @@
     </div>
   </section>
   <section class="paper editorial" id="om-oss">
-    <img src="/images/hamn.webp" width="1536" height="1024" loading="lazy" alt="Kvällsljus över en glasfasad vid vattnet">
+    <img src="/images/hamn.webp" srcset="/images/hamn-768.webp 768w, /images/hamn-1024.webp 1024w, /images/hamn.webp 1536w"
+         sizes="(max-width: 740px) 100vw, 50vw" width="1536" height="1024" loading="lazy" decoding="async" alt="Kvällsljus över en glasfasad vid vattnet">
     <div>
       <p class="label">Plasma Media</p>
       <h2>Två personer.<br><em>En nära kontakt.</em></h2>
