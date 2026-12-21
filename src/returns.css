@@ -84,8 +84,19 @@
   .return-summary dl { font-size: .94rem; }
   .studio .return-summary { position: static; }
   .control-head { gap: .4rem; }
-  .studio .figure-input input[type=number] { width: 6.6ch; font-size: 1rem; }
+  .studio .figure-input input[type=number] { width: 7.3ch; font-size: 1rem; }
   .return-grid:focus-within .return-summary #net { font-size: 2.4rem; }
+}
+@media (max-width: 940px), (pointer: coarse) {
+  .studio .figure-input input[type=number], .website-choice > label { min-height: 44px; }
+  .studio .figure-input input:is([name=value],[name=ads]) { width: 9.8ch; }
+  .studio #return-form input[type=range] { height: 44px; margin: .15rem 0; touch-action: pan-y pinch-zoom; }
+  #return-form input[type=range]::-webkit-slider-thumb { width: 24px; height: 24px; }
+  #return-form input[type=range]::-moz-range-thumb { width: 22px; height: 22px; }
+  .studio .fee-steps button { width: 44px; height: 44px; }
+  .studio #fee-title { min-height: 44px; padding-right: 6.3rem; overflow-wrap: anywhere; }
+  .return-summary dl div { flex-wrap: wrap; }
+  .return-summary dd { margin-left: auto; }
 }
 @media (max-height: 730px) { .studio .return-summary { position: static; } }
 

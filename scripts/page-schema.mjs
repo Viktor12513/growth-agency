@@ -1,7 +1,10 @@
 import { parse } from 'parse5';
 
 const base = 'https://www.plasmamedia.se';
-const organization = { '@type': 'Organization', '@id': base + '/#organization', name: 'Plasma Media AB', url: base + '/' };
+const organization = {
+  '@type': 'Organization', '@id': base + '/#organization', name: 'Plasma Media AB',
+  url: base + '/', logo: base + '/icons/plasma-512.png',
+};
 const services = new Map([
   ['/hemsida/', 'Webbdesign och hemsida på abonnemang'],
   ['/hemsida-smaforetag/', 'Hemsida för småföretag'],

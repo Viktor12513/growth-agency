@@ -24,6 +24,17 @@ const text = node => node.value ?? (node.childNodes || []).map(text).join('');
 const read = (node, key) => node.attrs.find(a => a.name === key)?.value || '';
 const clean = str => str.replace(/\s+/g, ' ').trim();
 
+const iconLinks = [
+  ...[16, 32, 96].map(size => ['icon', '/icons/plasma-' + size + '.png', size + 'x' + size]),
+  ['apple-touch-icon', '/apple-touch-icon.png', '180x180'],
+  ['mask-icon', '/icons/plasma-pin.svg', ''],
+  ['manifest', '/site.webmanifest', ''],
+];
+const manifest = JSON.parse(readFileSync('dist/site.webmanifest', 'utf8'));
+for (const asset of ['/favicon.ico', '/images/plasma-media-share.png', ...iconLinks.map(entry => entry[1]), ...manifest.icons.map(icon => icon.src)]) {
+  if (!existsSync('dist' + asset)) errors.push('Missing brand asset ' + asset);
+}
+
 for (const [, value] of xml.matchAll(/<loc>(.*?)<\/loc>/g)) {
   const { pathname } = new URL(value);
   if (sitemap.has(pathname) || value !== origin + pathname) errors.push('Invalid sitemap URL ' + value);
@@ -76,6 +87,31 @@ for (const file of readdirSync('dist', { recursive: true }).filter(file => /(^|[
   const meta = name => tags('meta').filter(n => read(n,'name').toLowerCase() === name).map(n => clean(read(n,'content')));
   const indexable = !meta('robots').some(value => /\bnoindex\b/i.test(value));
   if (indexable !== sitemap.has(path)) errors.push(path + ' sitemap and robots mismatch');
+  if (path !== '/blog/') {
+    const viewport = meta('viewport');
+    if (viewport.length !== 1 || !viewport[0].includes('width=device-width') || /user-scalable\s*=\s*(no|0)/i.test(viewport[0])) {
+      errors.push(path + ' missing mobile viewport or prevents zoom');
+    }
+    for (const table of tags('table').filter(n => /\b(cluster|data|compare|industry)-table\b/.test(read(n,'class')))) {
+      const rows = section => table.childNodes.find(n => n.tagName === section)?.childNodes.filter(n => n.tagName === 'tr') ?? [];
+      const headings = rows('thead')[0]?.childNodes.filter(n => n.tagName === 'th').map(n => clean(text(n))) ?? [];
+      const body = rows('tbody');
+      if (!table.attrs.some(a => a.name === 'data-mobile-rows') || !body.length || body.some(row => {
+        const cells = row.childNodes.filter(n => n.tagName === 'td');
+        return cells.length !== headings.length || cells.some((cell,i) => i > 0 && clean(read(cell,'data-label')) !== headings[i]);
+      })) {
+        errors.push(path + ' missing mobile table labels');
+      }
+    }
+  }
+  const icons = tags('link').filter(n => /icon|manifest/.test(read(n, 'rel')));
+  if (icons.length !== iconLinks.length || iconLinks.some(([rel, href, sizes]) =>
+    !icons.some(n => read(n, 'rel') === rel && read(n, 'href') === href && read(n, 'sizes') === sizes))) {
+    errors.push(path + ' incorrect or duplicate browser icons');
+  }
+  if (tags('meta').some(n => read(n,'property') === 'og:image' && read(n,'content').endsWith('/logo.png'))) {
+    errors.push(path + ' uses a legacy sharing image');
+  }
 
   if (path !== '/blog/') {
     const hasClass = (node,key) => read(node,'class').split(/\s+/).includes(key);

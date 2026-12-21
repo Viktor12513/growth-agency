@@ -17,9 +17,9 @@ export default function Navbar() {
     <nav className={`navbar ${scrolled ? "navbar-scrolled" : ""}`}>
       <Container>
         <div className="nav-inner">
-  <div className="nav-logo">
-  <img src="/images/logo.png" alt="Digital Growth" />
-</div>
+          <div className="nav-logo">
+            <img src="/assets/plasmamedia-logo.svg" alt="Plasma Media" />
+          </div>
 
           <ul className="nav-links">
             <li><a href="#tjanster">Tjänster</a></li>

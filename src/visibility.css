@@ -45,7 +45,17 @@
 @media (max-width: 540px) {
   #visibility-form .visibility-pair { grid-template-columns: 1fr; }
   .studio .visibility-cover .actions, #visibility-report .actions { gap: 1.3rem; }
-  .visibility-body th, .visibility-body td { font-size: .84rem; padding-right: .4rem; hyphens: auto; }
+}
+@media screen and (max-width: 540px) {
+  .visibility-body table, .visibility-body tbody { display: block; }
+  .visibility-body thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .visibility-body tbody tr { display: block; border-top: 1px solid var(--rule); padding-block: 1rem; }
+  .visibility-body tbody th:first-child { display: block; width: 100%; padding: 0; border: 0; font-size: 1rem; }
+  .visibility-body tbody td {
+    display: grid; grid-template-columns: 42% minmax(0,1fr); gap: .75rem;
+    padding: .55rem 0 0; border: 0; font-size: .94rem;
+  }
+  .visibility-body tbody td::before { content: attr(data-label); font-weight: 500; color: var(--deep); }
 }
 @media print {
   html:has(#visibility-report:not([hidden])) body { color: #111; background: white; }

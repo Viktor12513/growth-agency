@@ -36,7 +36,12 @@ function render(report, demo = false) {
       const row = group.insertRow();
       const heading = node('th',title);
       heading.scope = 'row';
-      row.append(heading,node('td',first),node('td',second));
+      row.append(heading);
+      for (const [index,value] of [first,second].entries()) {
+        const cell = node('td',value);
+        cell.dataset.label = report.headers[index + 1];
+        row.append(cell);
+      }
     }
     body.append(table);
   }

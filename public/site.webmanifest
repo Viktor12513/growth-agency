@@ -1,0 +1,13 @@
+{
+  "name": "Plasma Media",
+  "short_name": "Plasma Media",
+  "lang": "sv-SE",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#061512",
+  "theme_color": "#061512",
+  "icons": [
+    { "src": "/icons/plasma-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/plasma-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
