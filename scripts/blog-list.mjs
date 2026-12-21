@@ -1,14 +1,6 @@
+import { toIsoDate } from './article-date.mjs';
 import { blogPosts } from '../src/data/blogPosts.js';
 import { coverImage } from './article-images.mjs';
-
-function toIsoDate(value) {
-  const months = {
-    jan: '01', feb: '02', mar: '03', apr: '04', maj: '05', jun: '06',
-    jul: '07', aug: '08', sep: '09', okt: '10', nov: '11', dec: '12',
-  };
-  const [day, month, year] = value.trim().split(/\s+/);
-  return `${year}-${months[month]}-${day.padStart(2, '0')}`;
-}
 
 function arrowIcon() {
   return '<svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
@@ -69,7 +61,7 @@ function renderFeaturedPost(post) {
         <div class="post-meta">
           <span class="post-cat ${catClass(post)}">${post.category}</span>
           <span class="post-author">Av ${authorLabel(post)}</span>
-          <span class="post-date">${post.issue ? 'Utgåva ' : ''}${post.date}</span>
+          <span class="post-date">${post.updated ? 'Uppdaterad ' + post.updated : (post.issue ? 'Utgåva ' : '') + post.date}</span>
           <span class="post-read">${post.readingTime}</span>
         </div>
         <h2 class="journal-headline"><a href="${href}">${post.title}</a></h2>
@@ -88,7 +80,7 @@ function renderPostCard(post) {
       <div class="post-meta">
         <span class="post-cat ${catClass(post)}">${post.category}</span>
         <span class="post-author">Av ${authorLabel(post)}</span>
-        <span class="post-date">${post.issue ? 'Utgåva ' : ''}${post.date}</span>
+        <span class="post-date">${post.updated ? 'Uppdaterad ' + post.updated : (post.issue ? 'Utgåva ' : '') + post.date}</span>
         <span class="post-read">${post.readingTime.replace(/ l(?:&auml;|ä)sning/, '')}</span>
       </div>
       <h2 class="post-card-title"><a href="${href}">${post.title}</a></h2>
