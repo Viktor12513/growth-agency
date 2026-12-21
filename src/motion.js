@@ -1,5 +1,5 @@
 // One animation loop per visible scene. Still frames also work on resize.
-export function animateScene(stage, canvas, gl, draw, fallback, { minDensity = 1.35 } = {}) {
+export function animateScene(stage, canvas, gl, draw, fallback, { minDensity = 1.35, resizeBuffer } = {}) {
   const button = stage.querySelector('.motion');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let visible = false, paused = false;
@@ -26,13 +26,18 @@ export function animateScene(stage, canvas, gl, draw, fallback, { minDensity = 1
     else if (visible && !paused && !document.hidden) paint(performance.now());
   }
 
+  let bufferSize = 0;
   function resize() {
     // Keep fine detail while avoiding a 3x or 4x drawing buffer on phones.
     const density = Math.min(matchMedia('(pointer: coarse)').matches ? 2 : Infinity, Math.max(minDensity, devicePixelRatio));
     const size = Math.min(1200, Math.round(canvas.parentElement.clientWidth * density));
-    if (size === 0 || (canvas.width === size && canvas.height === size)) return;
-    canvas.width = canvas.height = size;
-    gl.viewport(0, 0, size, size);
+    if (size === 0 || bufferSize === size) return;
+    bufferSize = size;
+    if (resizeBuffer) resizeBuffer(size);
+    else {
+      canvas.width = canvas.height = size;
+      gl.viewport(0, 0, size, size);
+    }
     if (reduced.matches) draw(0, 0, 0, 0);
     else draw(time, yaw, pitch, scroll);
   }
@@ -59,7 +64,7 @@ export function animateScene(stage, canvas, gl, draw, fallback, { minDensity = 1
   });
   reduced.addEventListener('change', update);
   document.addEventListener('visibilitychange', update);
-  canvas.addEventListener('webglcontextlost', () => {
+  function stop() {
     cancelAnimationFrame(frame);
     geometry.disconnect();
     visibility.disconnect();
@@ -67,7 +72,9 @@ export function animateScene(stage, canvas, gl, draw, fallback, { minDensity = 1
     reduced.removeEventListener('change', update);
     button.hidden = canvas.hidden = true;
     fallback();
-  }, { once: true });
+  }
+  canvas.addEventListener('webglcontextlost', stop, { once: true });
+  return stop;
 }
 
 export function linkProgram(gl, vertex, fragment) {
