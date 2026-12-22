@@ -724,21 +724,26 @@ export const blogPostsQuestionGuides2026 = [
   },
   {
     slug: "konverteringssparning-google-ads",
-    title: "Konverteringsspårning i Google Ads: vad ska företag mäta för att inte slösa budget?",
+    title: "Konverteringsspårning i Google Ads – testa själv",
     category: "Google Ads",
     categoryKey: "google-ads",
     date: "18 feb 2026",
-    readingTime: "12 min l&auml;sning",
-    excerpt: "Google Ads utan korrekt konverteringsspårning är nästan omöjligt att optimera. Här går vi igenom samtal, formulär, leads, värden och vanliga mätfel.",
+    readingTime: "6 min l&auml;sning",
+    excerpt: "Spårar ni samma förfrågan två gånger? Testa formulär och telefonsamtal i Google Ads och räkna ut vad en bokad kund faktiskt kostar.",
+    answer: "Konverteringsspårning i Google Ads visar vilka handlingar som kopplas till en annons. För ett tjänsteföretag kan det vara en inskickad förfrågan, ett samtal eller en bokning. Bestäm först vilken handling ni vill betala för.",
+    updated: "21 dec 2026",
     coverStyle: "ads",
     icon: "chart",
     featured: false,
     contentSections: [
       {
-        heading: "Kort svar: vad är konverteringsspårning?",
+        id: "kort-svar-vad-ar-konverteringssparning",
+        heading: "Testa om en förfrågan räknas två gånger",
         body: [
-          "Konverteringsspårning visar vilka klick som leder till viktiga handlingar: formulär, samtal, bokningar, köp eller offertförfrågningar. Utan korrekt spårning vet du inte vilka sökord, annonser och kampanjer som skapar affär. Då riskerar Google Ads att optimera mot fel saker eller bara rapportera klick som ser bra ut men inte ger kunder.",
-          "För företag som vill få leads är spårningen ofta viktigare än själva annonsuppsättningen. En kampanj kan ha bra klickfrekvens och låg CPC men ändå vara olönsam. Det du behöver veta är kostnad per kvalificerat lead och i bästa fall kostnad per ny kund. Det kräver att rätt händelser mäts från början."
+          "<strong>Börja med formuläret.</strong> Öppna sidan i en testmiljö eller i förhandsgranskningen för era taggar. Prova att skicka ett ofullständigt formulär. Ett felmeddelande ska inte registreras som en lyckad förfrågan.",
+          "<strong>Skicka en giltig testförfrågan.</strong> Kontrollera att den tas emot och att rätt händelse registreras en gång. Ladda sedan om tacksidan. Om samma händelse skickas på nytt behöver ni se över vad som utlöser den. Kontrollera också om både en importerad händelse och en separat annonstagg mäter samma sak.",
+          "<strong>Stäm av mot kundlistan.</strong> Anta att ni lägger 6 000 kr på annonser, ser 30 registrerade händelser och hittar 20 unika förfrågningar i kundsystemet. Fem blir kunder. Annonskostnaden blir då 200 kr per händelse, 300 kr per förfrågan och 1 200 kr per kund. Lägg till arvodet om ni vill veta hela kostnaden.",
+          "Använd <a href=\"/verktyg/#kalkyl\">kalkylatorn för avkastning</a> för att testa vad som händer om en större andel av era förfrågningar blir bokade uppdrag."
         ]
       },
       {

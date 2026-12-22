@@ -1,3 +1,4 @@
+import { toIsoDate } from './article-date.mjs';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { parse } from 'parse5';
 import { cities } from '../src/data/areas.js';
@@ -176,6 +177,12 @@ for (const file of readdirSync('dist', { recursive: true }).filter(file => /(^|[
     const post = posts.get(path);
     const article = schema.find(n => n['@type'] === 'BlogPosting');
     const byline = elements.find(n => read(n, 'class') === 'article-meta');
+    if (post.updated) {
+      if (article?.dateModified !== toIsoDate(post.updated) || article?.headline !== clean(tags('h1').map(text).join(' ')) ||
+          article?.headline !== post.title || article?.description !== post.excerpt || meta('description')[0] !== post.excerpt) {
+        errors.push(path + ' article data, HTML and structured data disagree after update');
+      }
+    }
     if (!byline || !text(byline).includes(post.authorName) || meta('author')[0] !== post.authorName ||
         article?.author?.['@type'] !== 'Person' || article.author.name !== post.authorName) {
       errors.push('Inconsistent article byline ' + path);
@@ -208,6 +215,9 @@ for (const [path, {links}] of pages) {
   for (const url of links) {
     total++;
     const target = pages.get(pageKey(url));
+    if (target && url.pathname !== pageKey(url)) {
+      errors.push(path + ' links to a noncanonical page address ' + url.pathname);
+    }
     if (!target || (url.hash && !target.ids.has(decodeURIComponent(url.hash.slice(1))))) {
       errors.push(path + ' broken link to ' + url.pathname + url.hash);
     }

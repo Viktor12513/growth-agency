@@ -113,21 +113,26 @@ const baseBlogPosts2026 = [
   },
   {
     slug: "hur-syns-man-i-chatgpt",
-    title: "Hur syns man i ChatGPT? Guide för företag 2026",
+    title: "Hur syns man i ChatGPT? Testa ditt företag",
     category: "AI & SEO",
     categoryKey: "seo",
     date: "24 jun 2026",
-    readingTime: "9 min l&auml;sning",
-    excerpt: "Du kan inte k&ouml;pa en garanterad plats i ChatGPTs svar. D&auml;remot kan webbplatsen g&ouml;ras tillg&auml;nglig, tydlig och trov&auml;rdig s&aring; att inneh&aring;llet kan hittas och citeras.",
+    readingTime: "6 min l&auml;sning",
+    excerpt: "Testa om ChatGPT nämner ditt företag och länkar till rätt sida. Följ tre steg, kontrollera OAI-SearchBot och jämför svaren i vårt kostnadsfria verktyg.",
+    answer: "För att kunna synas i ChatGPT:s webbsökning behöver ditt innehåll gå att hitta och läsa. Kontrollera åtkomsten för OAI-SearchBot och publicera tydliga svar på kundernas frågor. Det finns ingen garanti för att en viss sida väljs som källa.",
+    updated: "21 dec 2026",
     coverStyle: "seo",
     icon: "chat",
     featured: false,
     contentSections: [
       {
-        heading: "Kort svar",
+        id: "kort-svar",
+        heading: "Så testar du synligheten i tre steg",
         body: [
-          "Det finns ingen knapp eller metatagg som garanterar att ett f&ouml;retag rekommenderas i ChatGPT. OpenAI uppger att offentliga webbplatser kan visas i ChatGPT Search och att rankningen bygger p&aring; flera faktorer f&ouml;r relevans och tillf&ouml;rlitlighet.",
-          "Den tekniska grunden &auml;r att OAI-SearchBot ska kunna bes&ouml;ka webbplatsen. Inneh&aring;llet beh&ouml;ver sedan vara offentligt, begripligt, aktuellt och konkret nog att fungera som k&auml;lla."
+          "<strong>1. Ställ en fråga utan företagsnamnet.</strong> Prova exempelvis ”Vilka företag i Helsingborg byter plåttak åt bostadsrättsföreningar?” Använd webbsökning i en ny konversation. Spara frågan, svaret, länkarna och datumet.",
+          "<strong>2. Granska källorna.</strong> Nämns företaget? Länkar svaret till er egen domän eller till en katalog? Öppna länken och se om villkoren på sidan stödjer det som står i svaret. Ett företagsnamn i texten och en länk till hemsidan är två olika saker.",
+          "<strong>3. Jämför svaren.</strong> Klistra in dem i <a href=\"/verktyg/ai-synlighet/\">vår kostnadsfria AI-synlighetsanalys</a>. Prova samma fråga vid flera tillfällen och kontrollera källorna igen. Ett enstaka svar säger inget säkert om hur ofta ni syns för andra användare.",
+          "Om svaret saknar en viktig uppgift, kontrollera att den står tydligt på tjänstesidan. Visa till exempel vilka typer av tak ni arbetar med, vilka områden ni täcker och hur en förening bokar en besiktning. Läs mer om <a href=\"/ai-seo/\">hur vi arbetar med AI-synlighet</a>."
         ]
       },
       {
@@ -154,7 +159,7 @@ const baseBlogPosts2026 = [
       {
         heading: "Officiella k&auml;llor",
         body: [
-          "Se OpenAI:s <a href=\"https://help.openai.com/en/articles/12627856-publishers-and-developers-faq\" rel=\"nofollow noopener\">FAQ f&ouml;r publicister</a> och information om <a href=\"https://help.openai.com/en/articles/9237897-chatgpt-search\" rel=\"nofollow noopener\">ChatGPT Search</a>."
+          "Se OpenAI:s <a href=\"https://developers.openai.com/api/docs/bots/\" rel=\"nofollow noopener\">dokumentation om OAI-SearchBot</a> och information om <a href=\"https://help.openai.com/en/articles/9237897-chatgpt-search\" rel=\"nofollow noopener\">ChatGPT Search</a>."
         ]
       }
     ],

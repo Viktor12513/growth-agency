@@ -10,12 +10,12 @@ export const blogPosts = [
   ...blogPosts2026,
   {
     "slug": "hur-lang-tid-tar-seo",
-    "title": "Hur lång tid tar SEO? Komplett guide med tidslinje (2026)",
+    "title": "Hur lång tid tar SEO? Tidslinje för 3–12 månader",
     "category": "SEO",
     "categoryKey": "seo",
     "date": "17 jun 2026",
     "readingTime": "14 min l&auml;sning",
-    "excerpt": "Hur lång tid tar det innan SEO ger resultat? Komplett guide med realistisk tidslinje, branschexempel, konkreta tips och vanliga misstag – skriven för svenska företagare.",
+    "excerpt": "Planera de första 3–12 månaderna med SEO. Se när ni kan följa visningar, klick och bokningar och vad ni ska kontrollera om resultaten dröjer.",
     "coverStyle": "seo",
     "icon": "search",
     "featured": false,
@@ -23,7 +23,8 @@ export const blogPosts = [
     "contentSections": [],
     "imageAlt": "Årsringar i en grov trädstam omgiven av mossa.",
     "authorName": "Albin Hagman",
-    "authorRole": "Strategi och kundrelationer"
+    "authorRole": "Strategi och kundrelationer",
+    "updated": "21 dec 2026"
   },
   {
     "slug": "vad-ar-meta-description",
@@ -1926,142 +1927,110 @@ export const blogPosts = [
   },
   {
     "slug": "vad-kostar-digital-marknadsforing",
-    "title": "Vad kostar digital marknadsföring? En ärlig prisguide för 2026",
+    "title": "Vad kostar digital marknadsföring per månad?",
     "category": "Strategi",
     "categoryKey": "strategi",
     "date": "26 feb 2026",
-    "readingTime": "11 min l&auml;sning",
-    "excerpt": "Vad kostar digital marknadsföring egentligen? Vi går igenom priser på SEO, Google Ads, innehåll och hemsidor – och hjälper dig förstå vad som är värt pengarna för ditt företag.",
+    "readingTime": "7 min l&auml;sning",
+    "excerpt": "Jämför kostnaden för SEO, hemsida och annonsering. Se en månadsbudget på 5 245 kr och räkna ut vad du kan betala för en ny kund. Alla belopp är exkl. moms.",
     "coverStyle": "strategy",
     "icon": "chart",
     "featured": false,
     "contentSections": [
       {
-        "heading": "Introduktion",
+        "id": "introduktion",
+        "heading": "Så läser du en marknadsföringsbudget",
         "body": [
-          "Det är en av de första frågorna vi får när vi pratar med en ny kund: <strong>\"Vad kostar digital marknadsföring egentligen?\"</strong> Och det är en helt rimlig fråga – för ärligt talat är svaret allt annat än enkelt. Priserna varierar enormt beroende på vad du väljer, vem som levererar och vad du faktiskt vill åstadkomma.",
-          "Det vi ser alldeles för ofta är att företagare antingen betalar alldeles för mycket för väldigt lite, eller investerar alldeles för lite och sedan undrar varför ingenting händer. Båda scenarierna är onödiga – och det är precis därför vi skriver den här guiden.",
-          "Här går vi igenom vad de vanligaste kanalerna kostar, hur du tänker kring din budget och – viktigast av allt – hur du avgör vad som faktiskt är värt pengarna för just ditt företag."
+          "Tänk dig två offerter med samma slutbelopp på 12 000 kr i månaden. I den ena ingår 7 000 kr i annonsbudget och 5 000 kr för arbetet. Den andra gäller enbart arbetet. Ska samma annonser visas för samma belopp blir kostnaden i det andra fallet 19 000 kr. På ett år skiljer det 84 000 kr.",
+          "Det är ett räkneexempel. Alla belopp i guiden är exklusive moms. När vi använder våra egna priser anger vi det. Övriga belopp visar hur du kan räkna på en offert."
         ]
       },
       {
-        "heading": "Vad ingår egentligen i \"digital marknadsföring\"?",
+        "id": "vad-ingar-egentligen-i-digital-marknadsforing",
+        "heading": "Vilka kostnader ska stå på egna rader?",
         "body": [
-          "Innan vi pratar kronor och ören är det värt att reda ut vad vi faktiskt menar när vi säger \"digital marknadsföring\". Det är nämligen ett paraplybegrepp som kan innefatta massor av saker – och det är lätt att jämföra äpplen med päron om du inte vet vad du tittar på.",
-          "De vanligaste delarna är SEO (sökmotoroptimering), betald annonsering via Google Ads, innehåll-hantering, innehållsmarknadsföring och hemsidor. Sedan finns det mer nischade delar som e-postmarknadsföring, displayannonsering och videoannonsering. Varje del har sin egen prisbild och sin egen tidslinje för resultat.",
-          "En viktig sak att förstå är att dessa delar inte nödvändigtvis ersätter varandra – de förstärker varandra. En bra hemsida gör din SEO mer effektiv. En väloptimerad SEO gör dina Google Ads billigare. Bra innehåll gör dina innehåll mer engagerande. Det är ett ekosystem, och hur mycket av det du väljer att bygga ut beror på din budget och dina mål.",
-          "<strong>Viktigt att veta:</strong> Försök aldrig pressa in en hel digital strategi i en alldeles för liten budget. Det är mycket bättre att göra ett par saker riktigt bra än att göra allt halvdåligt. Välj en kanal, gör den rätt, och lägg till fler när pengarna tillåter."
+          "<strong>Byråarvode.</strong> Här betalar du för arbetstiden och det som ska levereras. För sökmotoroptimering kan det vara en teknisk genomgång, förbättringar av befintliga sidor och uppföljning. För annonsering kan det handla om nya annonser, sökord och löpande justering av kampanjer.",
+          "<strong>Annonsbudget.</strong> Det är pengarna som går till annonsplattformen. Fråga vem som betalar plattformen, vem som kan ändra budgeten och om arvodet förändras när du höjer eller sänker den.",
+          "<strong>Produktion och drift.</strong> Be om separata belopp för foto, film, hemsida och eventuella licenser. En fotografering kan vara en enstaka kostnad medan webbhotellet behöver betalas varje år. Räkna också på den tid en medarbetare lägger på att ta fram underlag och svara på offerter."
         ]
       },
       {
-        "heading": "Priser per kanal – vad kostar vad?",
+        "id": "priser-per-kanal-vad-kostar-vad",
+        "heading": "Vad kostar SEO, hemsida och annonsering hos Plasma Media?",
         "body": [
-          "Nedan är en ärlig genomgång av vad du kan förvänta dig att betala i Sverige 2026 för de vanligaste kanalerna. Priserna är riktmärken – det finns alltid billigare alternativ och dyrare premiumlösningar.",
-          "SEO är den kanal som bygger långsiktig synlighet på Google utan att du betalar per klick. Det är också den kanal som är svårast att prissätta, eftersom insatserna varierar enormt.",
-          "<strong>Google Ads – betald söknonsering</strong>",
-          "Med Google Ads betalar du per klick (CPC – cost per click) och kan vara synlig på Google redan dagen efter du startat. Budgeten består av dels en annonsbudget som går direkt till Google, och dels en eventuell hanteringsavgift om du anlitar en byrå.",
-          "Lägg till byråavgift om du anlitar någon att hantera kampanjerna: 1 500–5 000 kr/mån beroende på volym och komplexitet.",
-          "Att vara aktiv på innehåll handlar om två saker: organisk närvaro (gratisinnehåll du publicerar) och betalda annonser. För de flesta lokala företag är en kombination av de två mest effektivt.",
-          "Hemsidan är grunden för allt. Utan en bra hemsida är det ingen idé att köra trafik – varken via SEO eller annonser. Tänk på den som ditt skyltfönster på nätet."
-        ],
-        "bullets": [
-          "Google Business-optimering",
-          "Teknisk genomgång",
-          "Grundläggande innehåll",
-          "Månadsrapport",
-          "Allt i Bas",
-          "Blogginlägg varje månad",
-          "Länkbyggande",
-          "Search Console-analys"
+          "<strong>Lokal SEO från 3 995 kr per månad.</strong> För den som tar uppdrag på en lokal marknad arbetar vi med företagets profil på Google och de tjänster kunder söker efter där. Tolv månader till startpriset kostar 47 940 kr.",
+          "<strong>Bredare SEO från 5 995 kr per månad.</strong> När flera marknader eller tjänsteområden behöver bearbetas blir årskostnaden från 71 940 kr. Se <a href=\"/seo-pris/\">vad som påverkar priset på SEO</a>. Välj den nivå som passar uppdraget, de två priserna ska inte läggas ihop.",
+          "<strong>Hemsida från 1 250 kr per månad.</strong> En <a href=\"/hemsida/\">företagshemsida på abonnemang</a> kostar normalt 15 000–25 000 kr per år, fördelat på tolv månader. Design, utveckling, drift och löpande underhåll ingår. Stäm av vad som gäller för till exempel ytterligare språk eller en webbutik.",
+          "<strong>Annonser och innehåll enligt offert.</strong> För <a href=\"/google-ads/\">Google Ads och Meta Ads</a> skiljer vi arbetet med kampanjerna från pengarna som går till visningar och klick. För sociala medier beror kostnaden bland annat på vem som tar bilderna och hur ofta nytt material ska produceras."
         ]
       },
       {
-        "heading": "Hur mycket bör du lägga på marknadsföring?",
+        "id": "hur-mycket-bor-du-lagga-pa-marknadsforing",
+        "heading": "Hur mycket kan du lägga på marknadsföring?",
         "body": [
-          "Det finns en tumregel som vi brukar luta oss mot: <strong>5–10 % av omsättningen</strong> är en sund marknadsföringsbudget för de flesta små och medelstora företag. Vill du växa snabbt kan 10–15 % vara motiverat under en period.",
-          "Men – och det är ett viktigt men – tumregeln tar inte hänsyn till var du befinner dig i dag. Ett nystartat företag som behöver bygga upp sin synlighet från noll kan behöva lägga mer. Ett etablerat företag med god organisk trafik och nöjda stamkunder kan klara sig med mindre.",
-          "Det viktigaste är inte hur mycket du lägger – utan att det du lägger faktiskt mäts och optimeras. Marknadsföring utan uppföljning är som att köra bil med ögonbindel.",
-          "<strong>Bra startpunkt:</strong> Om du aldrig jobbat med digital marknadsföring och har en begränsad budget – börja med lokal SEO och en bra hemsida. Det är grunden som allt annat bygger på, och det har lägst löpande kostnad med högst långsiktig avkastning."
-        ],
-        "bullets": [
-          "<strong>1 miljon kr i omsättning →</strong> 50 000–100 000 kr per år, ungefär 4 000–8 000 kr/mån",
-          "<strong>3 miljoner kr i omsättning →</strong> 150 000–300 000 kr per år, ungefär 12 000–25 000 kr/mån",
-          "<strong>5 miljoner kr i omsättning →</strong> 250 000–500 000 kr per år, ungefär 20 000–40 000 kr/mån"
+          "Börja med vad ett extra jobb lämnar kvar. Om kunden betalar 20 000 kr och material, restid och övriga direkta kostnader är 14 000 kr återstår 6 000 kr. Det kallas täckningsbidrag och ska räcka till bland annat marknadsföring, fasta kostnader och vinst.",
+          "Anta att du vill använda högst en tredjedel av de 6 000 kronorna till att få in jobbet. Då kan du betala högst 2 000 kr per ny kund. Vinner du en av fyra relevanta förfrågningar får varje sådan förfrågan i snitt kosta 500 kr.",
+          "Behöver du fyra nya jobb i månaden ger samma kalkyl ett utrymme på 8 000 kr. Om du bara har tid för två jobb är utrymmet med samma antaganden 4 000 kr. Ändra siffrorna i <a href=\"/verktyg/#kalkyl\">avkastningskalkylatorn</a> och se hur känslig budgeten är för andelen offerter du vinner."
         ]
       },
       {
-        "heading": "Byrå, frilans eller göra det själv?",
+        "id": "byra-frilans-eller-gora-det-sjalv",
+        "heading": "Byrå, frilansare eller egen tid?",
         "body": [
-          "Det är en av de frågor vi får mest – och svaret beror på tre saker: hur mycket tid du har, hur mycket kompetens du har och hur snabbt du vill se resultat. Här är en ärlig genomgång av de tre alternativen.",
-          "Det billigaste alternativet i reda pengar – men inte i tid. SEO och Google Ads är färdigheter som tar tid att lära sig, och misstag i till exempel Google Ads kan kosta dig pengar utan att ge resultat. Lämpar sig bäst om du är i uppstartsfasen, har tid att lära dig och inte behöver snabba resultat.",
-          "Flexibelt och ofta kostnadseffektivt för specifika insatser – en bloggpost här, en annonsuppsättning där. Utmaningen är att koordinera flera frilansare kan bli rörigt, och du behöver ändå ha koll på helheten själv. Passar bra för avgränsade uppdrag när du vet exakt vad du behöver.",
-          "Dyrare per timme, men du köper ett helt team och en färdig process. En bra byrå ser helheten, håller ihop strategi och exekvering, och kan eskalera insatserna när det behövs. Det viktigaste är att hitta en byrå som är transparent med vad du faktiskt betalar för – och som rapporterar resultat, inte bara aktivitet."
-        ],
-        "bullets": [
-          "Gör det själv - Frilansare - Byrå",
-          "Kostnad - Låg - Medel - Hög",
-          "Tid du lägger - Hög - Medel - Låg",
-          "Expertis - Beror på dig - Nischad - Bred",
-          "Snabbhet till resultat - Långsam - Medel - Snabb",
-          "Bäst för - Startup, tight budget - Specifika insatser - Tillväxt, helhetslösning"
+          "Om du har egna bilder från jobben och någon som kan skriva om dem behöver du kanske främst hjälp med urval, redigering och publicering. Har du ingen som kan lämna ifrån sig material behöver även produktionen få plats i offerten.",
+          "Jämför med vad det kostar att göra arbetet internt. Åtta timmar i månaden till en intern kostnad på 500 kr i timmen motsvarar 4 000 kr. Räkna på vad medarbetaren annars hade gjort under tiden. Har ni redan ledig kapacitet kan det vara värt att behålla mer av arbetet själva.",
+          "Fråga vem som uppdaterar hemsidan, följer upp annonserna och kontrollerar att formulären fungerar. Uppgifter som hamnar mellan två leverantörer behöver ofta köpas till eller göras internt."
         ]
       },
       {
-        "heading": "Vad kostar det för ett lokalt företag?",
+        "id": "vad-kostar-det-for-ett-lokalt-foretag",
+        "heading": "Räkneexempel för ett lokalt företag",
         "body": [
-          "Vi jobbar mestadels med lokala företag – hantverkare, salonger, vårdgivare, restauranger, butiker – och vi vet att budgetarna ofta ser helt annorlunda ut jämfört med stora nationella bolag. Här är ett realistiskt scenario.",
-          "Ta en fönstermontör i Helsingborg med en omsättning på 2 miljoner kronor. En vettig startbudget för digital marknadsföring kan se ut såhär:",
-          "<strong>Hemsida med SEO-grund – engångskostnad</strong>",
-          "En skräddarsydd hemsida med rätt struktur, mobilanpassning, CMS och analytics kopplat. Räkna på 15 000–25 000 kr. Det är en investering, inte en kostnad – den jobbar för dig i år efter år.",
-          "2 995 kr/mån för Google Business-optimering, en bloggpost i månaden och teknisk uppföljning. Ger organisk synlighet som byggs upp månad för månad.",
-          "2 000–4 000 kr/mån i annonsbudget under perioder med säsongstopp eller när man snabbt vill fylla upp orderboken. Stänger man av annonseringen händer inget med SEO:n.",
-          "Total löpande kostnad: ungefär <strong>5 000–8 000 kr/mån</strong> inkl. Google Ads. Det är 4–6 % av omsättningen – precis i linje med tumregeln. Och om hemsidan hämtar in ett enda nytt jobb per månad har den i de flesta branscher betalat sig redan under första halvåret."
+          "En fönstermontör i Helsingborg behöver en ny hemsida och vill få fler förfrågningar om fönsterbyten. Med våra startpriser för hemsida och lokal SEO blir månadskostnaden 1 250 + 3 995 = <strong>5 245 kr</strong>. Under tolv månader blir det <strong>62 940 kr</strong>.",
+          "Om montören även vill annonsera för 4 000 kr per månad under tre vårmånader tillkommer 12 000 kr till annonsplattformen. Anta att montören i det här exemplet själv sköter kampanjerna. Då blir kostnaden för hemsida, SEO och annonsutrymme 74 940 kr under året, plus montörens egen arbetstid.",
+          "Ska en byrå sköta annonserna lägger du till arvodet från offerten. Kontrollera om det finns en startavgift och om arvodet löper även under månader då annonserna är pausade."
         ]
       },
       {
-        "heading": "Vad ger bäst avkastning för pengarna?",
+        "id": "vad-ger-bast-avkastning-for-pengarna",
+        "heading": "Vad ger bäst avkastning?",
         "body": [
-          "Det är det egentliga svaret du är ute efter, eller hur? Inte vad saker kostar – utan vad de ger tillbaka. Och här är vår ärliga bild baserat på vad vi ser hos de företag vi arbetar med.",
-          "Av alla kanaler vi arbetar med är lokal SEO den som ger bäst avkastning över tid för lokala företag. Anledningen är enkel: när du väl rankar högt på dina viktigaste sökord kostar varje besökare dig ingenting. Till skillnad från annonser betalar du inte per klick. Det tar tid att komma dit – men när du är där, är du där.",
-          "<strong>Google Ads – bäst för omedelbar trafik</strong>",
-          "Ingenting slår Google Ads när du snabbt behöver fylla orderboken. Du kan vara synlig på Google redan i morgon. Men stänger du kranen, stängs trafiken. Tänk på det som hyreskostnad snarare än en investering – du betalar för att vara synlig just nu, inte för att bygga något bestående.",
-          "<strong>Hemsida – bäst för konvertering</strong>",
-          "Det här är den underskattade hjälten. En bra hemsida som är snabb, tydlig och mobilanpassad kan fördubbla effekten av allt annat du gör. Vi ser företag som betalar för trafik men har en hemsida som tappar hälften av besökarna på 10 sekunder. Det är som att hälla vatten i en hink med hål.",
-          "<strong>Vår rekommendation:</strong> För de allra flesta lokala företag är prioriteringen: <strong>1) Bra hemsida, 2) Lokal SEO, 3) Google Ads som komplement.</strong> I den ordningen. Gör inte steg 3 innan steg 1 och 2 är på plats."
+          "Om telefonen redan ringer men få samtal leder till rätt jobb, börja med att läsa igenom de senaste tio förfrågningarna. Kanske frågar kunder om tjänster du slutat erbjuda eller om orter utanför ditt arbetsområde. Att förtydliga hemsidan kan då ge bättre utfall av trafiken du redan betalar för.",
+          "Om en bra tjänstesida knappt får besök är nästa fråga hur snabbt du behöver nå kunderna. En tidsbegränsad annonskampanj går att anpassa efter lediga tider. För uppdrag du vill ha året runt kan det finnas skäl att arbeta löpande med sökresultaten. Läs mer om <a href=\"/blogg/google-ads-eller-seo/\">när SEO eller Google Ads passar bäst</a>.",
+          "Jämför till sist kostnaden per vunnet uppdrag med vad just de uppdragen gav. En enda större installation kan bära en högre kostnad än flera korta servicebesök."
         ]
       },
       {
-        "heading": "Fallgropar – när du betalar utan att få tillbaka",
+        "id": "fallgropar-nar-du-betalar-utan-att-fa-tillbaka",
+        "heading": "Tre budgetfel som är lätta att missa",
         "body": [
-          "Vi hade inte gjort rätt mot dig om vi inte tog upp de vanligaste sätten företag slösar pengar på digital marknadsföring. Inte för att skrämma – utan för att du ska kunna undvika dem.",
-          "<strong>Betala för trafik till en dålig hemsida</strong>",
-          "Det vanligaste av alla misstag. Du startar Google Ads eller betalar för SEO, folk klickar sig in – och lämnar direkt för att hemsidan är seg, ful eller rörig. Fixen är enkel: se till att hemsidan är i ordning innan du kör trafik till den.",
-          "Det finns gott om aktörer som säljer SEO för 500–1 000 kr i månaden. Vad du i bästa fall får är ingenting. I sämsta fall skadar det din sida via spam-länkar eller tunt innehåll som Google straffar. Bra SEO kostar vad det kostar – och det är i regel minst 2 000–3 000 kr/mån för att det ska röra sig framåt.",
-          "<strong>Betala för innehåll utan strategi</strong>",
-          "Att posta \"för att man måste\" är ett effektivt sätt att bränna tid och pengar. Innehåll fungerar bäst när du har en tydlig målgrupp och ett tydligt syfte. Är det inte din starkaste kanal – prioritera ned det och satsa på SEO och hemsida istället.",
-          "Om du inte vet vad din marknadsföring genererar i form av samtal, leads och affärer – vet du inte heller om du spenderar rätt. Google Analytics och Search Console är gratis. Se till att de är uppsatta och att du faktiskt tittar på dem en gång i månaden."
+          "<strong>Att räkna ett telefonsamtal två gånger.</strong> En person kan både fylla i ett formulär och ringa. Stäm av med kundlistan innan du delar månadens kostnad med antalet nya kunder. Se hur du kan <a href=\"/blogg/konverteringssparning-google-ads/\">kontrollera konverteringsspårningen</a>.",
+          "<strong>Att jämföra olika tidsperioder.</strong> Ett takbyte kan säljas långt efter det första samtalet. Följ upp vad som hände med förfrågningarna som kom in under samma månad, även när affären stängdes senare.",
+          "<strong>Att glömma engångskostnader.</strong> En film för 12 000 kr motsvarar 1 000 kr i månaden om den används i ett år. I likviditetsbudgeten behöver du ändå ha råd att betala hela fakturan när den förfaller."
         ]
       },
       {
-        "heading": "Vanliga frågor om kostnader för digital marknadsföring",
+        "id": "vanliga-fragor-om-kostnader-for-digital-marknadsforing",
+        "heading": "Vanliga frågor om kostnaden",
         "body": [
-          "Det beror helt på vilka kanaler och insatser du väljer. En grundläggande lokal SEO-insats kan kosta 2 000–4 000 kr/mån. Lägger du till Google Ads och eventuell byråhantering landar en typisk budget för ett litet lokalt företag på 5 000–10 000 kr/mån. Mer avancerade satsningar med flera kanaler och nationell räckvidd kan kosta 20 000–50 000 kr/mån eller mer.",
-          "Tumregeln är 5–10 % av omsättningen. Vill du växa snabbt kan 10–15 % vara motiverat under en period. Men viktigare än hur mycket du lägger är att du mäter vad du får tillbaka. Börja hellre med en lägre budget på rätt kanal än att sprida en stor budget på fel kanaler.",
-          "Ofta ja – framförallt om du saknar tid eller kompetens att göra det effektivt själv. En bra byrå kostar mer per timme men levererar snabbare resultat och undviker kostsamma misstag. Det viktigaste är att hitta en byrå som är transparent: vad ingår exakt, hur rapporterar de resultat och vad är det konkreta målet?",
-          "SEO är nästan alltid billigare per lead på lång sikt. Med Google Ads betalar du för varje klick, för alltid. Med SEO betalar du för att bygga upp en position – och när du väl rankar högt kostar varje besökare dig ingenting. Kombinationen av båda är ofta det smartaste upplägget: Ads ger omedelbar synlighet medan SEO byggs upp parallellt.",
-          "Absolut – men du måste prioritera rätt. Med en begränsad budget är lokal SEO och en bra hemsida den starkaste kombinationen. Det är bättre att göra en sak riktigt bra än att sprida en liten budget på fem kanaler. Börja smalt, mät resultaten och bygg på successivt."
+          "<strong>Vad kostar hemsida och lokal SEO tillsammans?</strong> Med våra startpriser blir summan 5 245 kr i månaden exklusive moms. Annonsbudget ingår inte.",
+          "<strong>Behöver vi köpa en ny hemsida?</strong> Har ni en snabb, tydlig sida som går att redigera kan det räcka att förbättra innehållet och vägen till bokning. Be om en genomgång innan ni beställer en ny.",
+          "<strong>Kan vi ändra budgeten efter säsong?</strong> Planera annonsbudgeten utifrån när kunderna jämför leverantörer. Stäm av villkoren för byråarvode och avtalstid separat."
         ]
       },
       {
-        "heading": "Vill du j&auml;mf&ouml;ra kostnad och paket?",
+        "id": "vill-du-jamfora-kostnad-och-paket",
+        "heading": "Ta med det här till första mötet",
         "body": [
-          "Om du vill se hur olika insatser kan paketeras kan du g&aring; vidare till v&aring;r sida med <a href=\"/priser/\">priser och paket</a>. D&auml;r hittar du hemsidor, SEO och Google Ads samlade p&aring; ett st&auml;lle."
+          "Skriv ned tre uppgifter inför mötet. Vilket jobb vill du ha fler av? Hur mycket återstår efter direkta kostnader? Hur många sådana jobb ryms i kalendern nästa månad? Då kan vi diskutera en konkret budget och vad den behöver ge tillbaka. <a href=\"/priser/\">Se alla våra startpriser</a>."
         ]
       }
     ],
     "imageAlt": "En balansvåg i mässing med små träklossar.",
     "authorName": "Albin Hagman",
-    "authorRole": "Strategi och kundrelationer"
+    "authorRole": "Strategi och kundrelationer",
+    "updated": "21 dec 2026",
+    "answer": "Hos Plasma Media kostar lokal SEO från 3 995 kr i månaden och hemsida från 1 250 kr. Tillsammans blir det från 5 245 kr per månad exklusive moms. För annonsering tillkommer byråarvode enligt offert och den budget du väljer att lägga på annonser."
   },
   {
     "slug": "ai-seo-ai-overviews",
@@ -2221,7 +2190,7 @@ export const blogPosts = [
           "Skriv tydliga direktsvar på vanliga frågor tidigt i din text, använd FAQ-sektioner med konkreta svar, implementera FAQ-schema och Article-schema, bygg topical authority genom innehållskluster och stärk ditt E-E-A-T med verklig expertis och trovärdiga källor. Löpande manuell testning i Google och AI-verktyg hjälper dig följa upp resultaten.",
           "Vid informationssökningar kan AI Overviews minska klicktrafiken eftersom användaren ibland får sitt svar direkt utan att behöva klicka. Samtidigt kan du som citerad källa få exponering som väger upp en del av det förlorade klickflödet. Transaktionella sökningar – där kunden är redo att köpa eller boka – påverkas generellt sett mycket mindre.",
           "Topical authority innebär att din webbplats ses som en pålitlig och djupgående källa inom ett specifikt ämnesområde. Det byggs upp genom att täcka ett ämne brett och djupt – navsidor, stödsidor, FAQ och guides som sammantaget visar att du verkligen kan ditt ämne. Både Google och AI-modeller premierar webbplatser med hög topical authority när de väljer vilka källor att citera.",
-          "Vi hjälper svenska företag att växa digitalt med SEO, AI SEO och digital marknadsföring som faktiskt ger resultat. <a href=\"/kontakt\">Hör av dig</a> om du vill veta mer om hur vi kan hjälpa just ditt företag.",
+          "Vi hjälper svenska företag att växa digitalt med SEO, AI SEO och digital marknadsföring som faktiskt ger resultat. <a href=\"/kontakt/\">Hör av dig</a> om du vill veta mer om hur vi kan hjälpa just ditt företag.",
           "AI Overviews är Googles AI-genererade sammanfattningar som kan visas högst upp i sökresultaten. De skapar ett direkt svar på din sökning och väljer ut ett antal webbplatser att citera och länka till. Funktionen lanserades brett i USA i maj 2024 och finns nu tillgänglig i Sverige. Den visas framför allt vid informationssökningar."
         ]
       },
@@ -2522,145 +2491,128 @@ export const blogPosts = [
   },
   {
     "slug": "vad-ar-content-marketing",
-    "title": "Vad &auml;r content marketing och varf&ouml;r &auml;r det ert b&auml;sta SEO-verktyg?",
+    "title": "Vad är content marketing? Tre exempel och en plan",
     "category": "SEO",
     "categoryKey": "seo",
     "date": "29 dec 2025",
-    "readingTime": "19 min l&auml;sning",
-    "excerpt": "Content marketing g&ouml;r att du kan svara p&aring; kundernas fr&aring;gor innan de kontaktar dig. R&auml;tt inneh&aring;ll bygger f&ouml;rtroende, f&aring;ngar s&ouml;kningar och g&ouml;r s&auml;ljarbetet enklare l&aring;ngt efter att artikeln publicerats.",
+    "readingTime": "7 min l&auml;sning",
+    "excerpt": "Tre exempel på innehållsmarknadsföring för tjänsteföretag. Följ en plan för fyra veckor, räkna på kostnaden och mät hur många nya uppdrag innehållet ger.",
     "coverStyle": "seo",
     "icon": "file",
     "featured": false,
     "contentSections": [
       {
-        "heading": "Kort sammanfattning",
+        "id": "kort-sammanfattning",
+        "heading": "Vad betyder content marketing?",
         "body": [
-          "Content marketing g&ouml;r att du kan svara p&aring; kundernas fr&aring;gor innan de kontaktar dig. R&auml;tt inneh&aring;ll bygger f&ouml;rtroende, f&aring;ngar s&ouml;kningar och g&ouml;r s&auml;ljarbetet enklare l&aring;ngt efter att artikeln publicerats.",
-          "Guiden &auml;r skriven f&ouml;r dig som driver eller marknadsf&ouml;r ett svenskt f&ouml;retag och vill f&ouml;rst&aring; vad som faktiskt g&ouml;r skillnad. Vi g&aring;r igenom b&aring;de strategi och praktiska steg, s&aring; att du kan fatta b&auml;ttre beslut &auml;ven om du inte arbetar med digital marknadsf&ouml;ring varje dag."
+          "Tänk på den fråga som nästan alltid dyker upp i ditt första kundsamtal. Om du spelade in svaret eller skrev ned det, vem skulle kunna använda det innan ni ens har pratat? Där har du ett ämne för din första guide.",
+          "En flyttfirma kan till exempel visa hur man uppskattar mängden bohag i en lägenhet. Kunden får ett underlag att jämföra offerter med. Firman får bättre information om hur stor bil och hur många flyttare som behövs. Samma innehåll hjälper alltså båda parter."
         ]
       },
       {
-        "heading": "Varf&ouml;r det h&auml;r &auml;r viktigt",
+        "id": "varfor-det-har-ar-viktigt",
+        "heading": "Vad är skillnaden mellan innehållsmarknadsföring och reklam?",
         "body": [
-          "SEO fungerar b&auml;st n&auml;r det kopplas till aff&auml;ren, inte bara till placeringar. F&ouml;r ett mindre f&ouml;retag &auml;r m&aring;let s&auml;llan att f&aring; mest trafik, utan att bli hittad av r&auml;tt personer i r&auml;tt &ouml;gonblick.",
-          "Varje sida beh&ouml;ver d&auml;rf&ouml;r ha en tydlig uppgift. En sida kan bygga f&ouml;rtroende, en annan kan f&aring;nga lokal efterfr&aring;gan och en tredje kan hj&auml;lpa kunden att f&ouml;rst&aring; varf&ouml;r just din l&ouml;sning &auml;r r&auml;tt."
+          "En annons för en flyttfirma kan erbjuda lediga tider i april. En packlista kan hjälpa någon som precis sålt sin lägenhet och ännu inte vet vilken hjälp som behövs. Båda kan leda till en bokning, men kunden befinner sig i olika delar av beslutet.",
+          "Det går också att annonsera för en guide. Content marketing beskriver vad kunden får ut av innehållet. Annonsering beskriver hur du betalar för att nå en publik. SEO hjälper människor att hitta innehållet när de söker."
         ]
       },
       {
-        "heading": "S&aring; g&ouml;r du i praktiken",
+        "id": "sa-gor-du-i-praktiken",
+        "heading": "Tre exempel på content marketing för tjänsteföretag",
         "body": [
-          "B&ouml;rja med att v&auml;lja ett huvud&auml;mne per sida. Skriv sedan inneh&aring;llet s&aring; att en bes&ouml;kare snabbt f&ouml;rst&aring;r vad du erbjuder, var du erbjuder det och vilket n&auml;sta steg som &auml;r rimligt.",
-          "St&auml;rk sidan med interna l&auml;nkar fr&aring;n relaterade sidor, tydliga rubriker och konkreta svar p&aring; vanliga fr&aring;gor. Det g&ouml;r sidan enklare att f&ouml;rst&aring; b&aring;de f&ouml;r m&auml;nniskor och s&ouml;kmotorer."
-        ],
-        "bullets": [
-          "V&auml;lj ett tydligt m&aring;l innan du b&ouml;rjar &auml;ndra sidan, kampanjen eller inneh&aring;llet.",
-          "M&auml;t nul&auml;get s&aring; att du kan se om f&ouml;rb&auml;ttringen faktiskt gav effekt.",
-          "G&ouml;r en f&ouml;r&auml;ndring i taget n&auml;r det g&aring;r, annars blir det sv&aring;rt att veta vad som fungerade.",
-          "Spara l&auml;rdomarna i en enkel logg s&aring; att arbetet blir b&auml;ttre f&ouml;r varje m&aring;nad."
+          "<strong>En takfirma gör en offertmall för bostadsrättsföreningar.</strong> Mallen har kolumner för ställningar, bortforsling, garantier och alternativa material. Styrelsen kan använda den när den jämför anbud och ta med den till nästa möte. På samma sida kan firman visa hur en takbesiktning går till.",
+          "<strong>En redovisningsbyrå spelar in en kort skärmfilm.</strong> Filmen visar hur företagaren hittar en saknad verifikation i sitt bokföringsprogram. Byrån använder ett testkonto och bifogar en enkel lista över vad som behöver vara klart inför nästa avstämning.",
+          "<strong>En arborist visar tre bilder från samma träd.</strong> En översiktsbild, en närbild och ett foto av vägen fram gör det lättare att förstå vilka bilder arboristen behöver för en första bedömning. Guiden avslutas med möjlighet att skicka egna bilder inför ett platsbesök."
         ]
       },
       {
-        "heading": "Vad du b&ouml;r m&auml;ta",
+        "id": "vad-du-bor-mata",
+        "heading": "Så mäter du om innehållet hjälper försäljningen",
         "body": [
-          "Bra uppf&ouml;ljning handlar inte om att samla s&aring; m&aring;nga siffror som m&ouml;jligt. Det handlar om att v&auml;lja de signaler som visar om arbetet leder n&auml;rmare aff&auml;ren.",
-          "Titta d&auml;rf&ouml;r p&aring; b&aring;de tidiga och sena signaler. Tidiga signaler kan vara synlighet, klick, r&auml;ckvidd eller engagemang. Sena signaler &auml;r f&ouml;rfr&aring;gningar, bokningar, samtal och nya kunder."
-        ],
-        "bullets": [
-          "Synlighet: visas ni f&ouml;r r&auml;tt s&ouml;kningar eller r&auml;tt m&aring;lgrupp?",
-          "Kvalitet: stannar bes&ouml;karen kvar och g&aring;r vidare?",
-          "Handling: klickar bes&ouml;karen p&aring; kontakt, offert, telefon eller bokning?",
-          "Aff&auml;r: leder insatsen till kunder som faktiskt passar f&ouml;retaget?"
+          "Välj ett mått som hör ihop med uppgiften. För en mall kan det vara hur många som använder den inför ett möte. För en film om underlag kan det vara hur ofta kunden skickar in allt som behövs på första försöket.",
+          "Anta att 200 personer läser en guide, 20 går vidare till offertformuläret, åtta skickar en förfrågan och två bokar. Då har 4 procent av läsarna skickat en förfrågan och 1 procent bokat. Det är ett räkneexempel. En person kan ha träffat företaget på flera ställen längs vägen.",
+          "Är det många som läser men få som går vidare? Titta på de frågor som gav besöken och kontrollera att erbjudandet faktiskt hör ihop med svaret. En person som letar efter en packlista behöver kanske en uppskattning av antalet kartonger innan det är dags att boka en bil."
         ]
       },
       {
-        "heading": "Vanliga misstag",
+        "id": "vanliga-misstag",
+        "heading": "När innehållet missar kundens fråga",
         "body": [
-          "Ett vanligt misstag &auml;r att skriva f&ouml;r brett. Om sidan f&ouml;rs&ouml;ker ranka p&aring; allt blir den ofta svag p&aring; allt.",
-          "Ett annat misstag &auml;r att bara m&auml;ta positioner. F&ouml;lj &auml;ven upp klick, f&ouml;rfr&aring;gningar, telefonsamtal och vilka sidor som faktiskt hj&auml;lper kunden vidare."
+          "En guide med rubriken ”Vad kostar en flytt?” behöver ge en prisbild. En lista över faktorer som påverkar priset lämnar fortfarande läsaren med jobbet att själv räkna ut vad det kan bli.",
+          "Visa hellre två tydligt märkta räkneexempel med samma mängd bohag. Ändra bara en förutsättning, till exempel tillgången till hiss, och förklara hur bärtiden påverkas. Då ser läsaren vilka delar av offerten som är värda att fråga om."
         ]
       },
       {
-        "heading": "N&auml;r du ska prioritera detta",
+        "id": "nar-du-ska-prioritera-detta",
+        "heading": "När passar en guide bättre än en tjänstesida?",
         "body": [
-          "Det h&auml;r omr&aring;det b&ouml;r prioriteras n&auml;r du redan har en fungerande grund men k&auml;nner att resultatet inte motsvarar potentialen. Det kan vara att hemsidan f&aring;r trafik men f&aring; leads, att annonser kostar utan tydlig avkastning eller att inneh&aring;llet publiceras utan plan.",
-          "Om grunden d&auml;remot saknas helt &auml;r det klokt att b&ouml;rja smalare. V&auml;lj en kanal, ett erbjudande och en tydlig m&aring;lgrupp. N&auml;r det fungerar kan du bygga vidare med fler sidor, kampanjer eller inneh&aring;llsformat."
+          "Om kunden jämför alternativ behövs ofta en guide som går att skicka till en kollega eller en partner. När kunden redan vet vilken hjälp som behövs ska tjänstesidan göra det enkelt att se tillgänglighet, pris och kontaktväg.",
+          "Pröva att läsa rubrikerna för någon som möter kunder varje dag. Om två sidor lovar samma svar kan en <a href=\"/innehallsanalys-seo/\">innehållsanalys</a> hjälpa dig att välja vilken sida du ska förbättra först."
         ]
       },
       {
-        "heading": "F&ouml;rdjupning: vad det betyder i praktiken",
+        "id": "fordjupning-vad-det-betyder-i-praktiken",
+        "heading": "Vad kostar content marketing?",
         "body": [
-          "Content marketing fungerar n&auml;r inneh&aring;llet hj&auml;lper kunden fram&aring;t innan s&auml;ljsamtalet. Det kan utbilda, j&auml;mf&ouml;ra, f&ouml;rklara, lugna och skapa f&ouml;rtroende i r&auml;tt ordning.",
-          "F&ouml;r SEO blir content extra starkt n&auml;r varje artikel har en tydlig plats i helheten och l&auml;nkar vidare till relevanta tj&auml;nster, guider eller kontaktv&auml;gar.",
-          "Det &auml;r h&auml;r m&aring;nga f&ouml;retag fastnar: de vet att omr&aring;det &auml;r viktigt, men arbetet blir f&ouml;r stort och otydligt. Dela d&auml;rf&ouml;r upp f&ouml;rb&auml;ttringen i mindre beslut. Vad ska g&ouml;ras nu, vad ska v&auml;nta och vad beh&ouml;ver m&auml;tas innan n&auml;sta steg tas?"
+          "Räkna med tid för intervju, faktakontroll, produktion och distribution. Även en guide ni skriver själva tar tid från annat. Ett enkelt sätt att få ett jämförbart pris är att först bestämma vad som ska vara färdigt.",
+          "Anta att en montör lägger två timmar på underlag och granskning till en intern kostnad på 500 kr i timmen. En skribent tar i det här exemplet 5 000 kr för intervju, text och publicering. Totalt kostar guiden 6 000 kr före eventuell annonsering. Beloppen är exempel. Hos oss lämnas offert efter genomgång av uppdraget.",
+          "Om varje nytt uppdrag lämnar 3 000 kr efter direkta kostnader behövs två extra uppdrag för att täcka produktionen. I vår <a href=\"/blogg/vad-kostar-digital-marknadsforing/\">guide till marknadsföringskostnader</a> kan du räkna på hela budgeten."
         ]
       },
       {
-        "heading": "En enkel arbetsmodell",
+        "id": "en-enkel-arbetsmodell",
+        "heading": "En innehållsplan för fyra veckor",
         "body": [
-          "B&ouml;rja med att samla de viktigaste sidorna i en enkel karta: startsida, tj&auml;nstesidor, lokala sidor, guider och kontaktv&auml;gar. Markera vilken kundfr&aring;ga varje sida ska besvara och vilket n&auml;sta steg bes&ouml;karen ska ta.",
-          "N&auml;r grunden &auml;r tydlig blir det l&auml;ttare att prioritera. Du slipper hoppa mellan id&eacute;er och kan i st&auml;llet arbeta med en tydlig kedja: problem, &aring;tg&auml;rd, m&auml;tning och n&auml;sta f&ouml;rb&auml;ttring.",
-          "F&ouml;r b&auml;sta effekt b&ouml;r arbetet dokumenteras enkelt. Skriv ner vad som &auml;ndrades, varf&ouml;r det &auml;ndrades och vilket resultat du f&ouml;rv&auml;ntar dig. Det g&ouml;r att varje m&aring;nad bygger vidare p&aring; den f&ouml;rra."
-        ],
-        "bullets": [
-          "Definiera vilken m&aring;lgrupp eller vilket s&ouml;kbeteende insatsen ska f&aring;nga.",
-          "Best&auml;m vilken sida, kampanj eller kanal som &auml;r viktigast att f&ouml;rb&auml;ttra f&ouml;rst.",
-          "S&auml;tt ett m&auml;tbart m&aring;l innan &auml;ndringen g&ouml;rs.",
-          "F&ouml;lj upp efter tillr&auml;ckligt l&aring;ng tid och v&auml;lj n&auml;sta steg utifr&aring;n data."
+          "<strong>Vecka 1.</strong> Samla frågor från fem kundsamtal. Välj en fråga som återkommer och där en kollega kan visa ett konkret exempel.",
+          "<strong>Vecka 2.</strong> Intervjua kollegan. Be om ett vanligt missförstånd, vad kunden ska göra först och en situation där rådet inte gäller. Skriv utkastet medan detaljerna är färska.",
+          "<strong>Vecka 3.</strong> Be en person utanför företaget att använda guiden. Var stannade läsaren upp? Lägg till den bild eller förklaring som saknas och låt kollegan faktagranska.",
+          "<strong>Vecka 4.</strong> Publicera på hemsidan. Länka till guiden från rätt tjänst, ge säljarna länken och välj ett av exemplen till ett kort inlägg i sociala medier."
         ]
       },
       {
-        "heading": "S&aring; bygger du f&ouml;rtroende",
+        "id": "sa-bygger-du-fortroende",
+        "heading": "Så får en intervju flera användningar",
         "body": [
-          "F&ouml;r SEO &auml;r bevisen ofta lika viktiga som texten. Visa exempel, geografisk n&auml;rvaro, tydliga tj&auml;nstepaket, vanliga fr&aring;gor och konkreta sk&auml;l att v&auml;lja er framf&ouml;r en anonym akt&ouml;r i s&ouml;kresultatet.",
-          "F&ouml;rtroende skapas ocks&aring; av detaljer. Bes&ouml;karen vill f&ouml;rst&aring; hur ni arbetar, vad som h&auml;nder efter kontakt och varf&ouml;r ni &auml;r ett tryggt val. Ju tydligare detta blir, desto mindre beh&ouml;ver kunden gissa.",
-          "Anv&auml;nd g&auml;rna exempel fr&aring;n verkliga situationer: vanliga fr&aring;gor, f&ouml;re- och efterl&auml;gen, typiska problem, kundcase eller korta f&ouml;rklaringar av er process. Det g&ouml;r inneh&aring;llet mer konkret och l&auml;ttare att tro p&aring;."
-        ],
-        "bullets": [
-          "Visa vem tj&auml;nsten passar f&ouml;r och n&auml;r den inte passar.",
-          "F&ouml;rklara processen fr&aring;n f&ouml;rsta kontakt till leverans eller uppf&ouml;ljning.",
-          "Lyft bevis som recensioner, case, resultat, certifieringar eller lokal n&auml;rvaro.",
-          "G&ouml;r n&auml;sta steg tydligt utan att pressa bes&ouml;karen."
+          "En inspelad genomgång av en offert kan bli en checklista för hemsidan, ett svar på en vanlig invändning i ett offertmejl och ett kort filmklipp som förklarar en enskild post. Anpassa varje version till platsen där den används.",
+          "Visa bara underlag som ni har rätt att dela. Ett anonymiserat räkneexempel räcker ofta för att förklara skillnaden mellan två alternativ."
         ]
       },
       {
-        "heading": "Uppf&ouml;ljning efter 30, 60 och 90 dagar",
+        "id": "uppfoljning-efter-30-60-och-90-dagar",
+        "heading": "Följ upp efter 30, 60 och 90 dagar",
         "body": [
-          "F&ouml;lj utvecklingen m&aring;nad f&ouml;r m&aring;nad: vilka s&ouml;kord b&ouml;rjar r&ouml;ra sig, vilka sidor f&aring;r visningar men f&aring; klick och vilka bes&ouml;k leder till kontakt? N&auml;r du ser m&ouml;nstret blir n&auml;sta &aring;tg&auml;rd mycket l&auml;ttare att prioritera.",
-          "Efter 30 dagar tittar du fr&auml;mst p&aring; att allt fungerar: sp&aring;rning, publicering, indexering, klick, formul&auml;r och tekniska detaljer. Efter 60 dagar b&ouml;rjar du se vilka delar som f&aring;r respons. Efter 90 dagar blir det l&auml;ttare att avg&ouml;ra vad som ska skalas, justeras eller avslutas.",
-          "Den viktigaste vanan &auml;r att inte bara fr&aring;ga om resultatet blev bra eller d&aring;ligt. Fr&aring;ga varf&ouml;r. N&auml;r du f&ouml;rst&aring;r orsaken bakom siffrorna kan du g&ouml;ra smartare f&ouml;rb&auml;ttringar i st&auml;llet f&ouml;r att b&ouml;rja om fr&aring;n b&ouml;rjan varje g&aring;ng."
+          "Efter 30 dagar kan du kontrollera om artikeln finns i Googles index och vilka frågor som börjat ge visningar. Efter 60 dagar kan du se om rätt läsare går vidare till tjänsten och fråga säljarna hur guiden används.",
+          "Efter 90 dagar är det dags att granska vilka förfrågningar som faktiskt blev uppdrag. För längre säljprocesser kan ett bokat möte vara en mer användbar första signal. Anteckna vad du ändrar så att du kan följa nästa period."
         ]
       },
       {
-        "heading": "Checklista innan du g&aring;r vidare",
+        "id": "checklista-innan-du-gar-vidare",
+        "heading": "Checklista före publicering",
         "body": [
-          "Innan du investerar mer tid eller budget i &auml;mnet b&ouml;r du s&auml;kerst&auml;lla att grunden h&aring;ller. Det g&ouml;r arbetet mer f&ouml;ruts&auml;gbart och minskar risken att du betalar f&ouml;r trafik, inneh&aring;ll eller design som inte leder n&aring;gonstans.",
-          "Anv&auml;nd checklistan som en snabb kontroll. Om flera punkter saknas &auml;r det ofta b&auml;ttre att f&ouml;rb&auml;ttra grunden innan du skalar upp."
-        ],
-        "bullets": [
-          "&Auml;r m&aring;lgruppen tydlig nog f&ouml;r att inneh&aring;llet ska kunna bli specifikt?",
-          "Finns en tydlig v&auml;g fr&aring;n intresse till kontakt?",
-          "G&aring;r det att m&auml;ta vilka insatser som leder till f&ouml;rfr&aring;gningar?",
-          "&Auml;r budskap, erbjudande och n&auml;sta steg konsekventa genom hela kundresan?",
-          "Finns en plan f&ouml;r vad som ska f&ouml;rb&auml;ttras n&auml;sta m&aring;nad?"
+          "Får läsaren svar redan i första stycket? Finns ett exempel som gör svaret användbart? Är kostnader och antaganden tydliga? Framgår det vem som har granskat fakta? Fungerar länkar, bilder och kontaktvägar även i mobilen?"
         ]
       },
       {
-        "heading": "N&auml;sta steg",
+        "id": "nasta-steg",
+        "heading": "Välj ditt första ämne",
         "body": [
-          "B&ouml;rja med en konkret f&ouml;rb&auml;ttring som g&aring;r att genomf&ouml;ra den h&auml;r veckan. Det kan vara att skriva om en viktig rubrik, l&auml;gga till en tydligare CTA, f&ouml;rb&auml;ttra en landningssida eller skapa en enkel plan f&ouml;r kommande inneh&aring;ll.",
-          "N&auml;r du har gjort f&ouml;rsta f&ouml;rb&auml;ttringen f&ouml;ljer du upp resultatet och v&auml;ljer n&auml;sta steg utifr&aring;n data. P&aring; s&aring; s&auml;tt blir arbetet lugnare, mer tr&auml;ffs&auml;kert och l&auml;ttare att h&aring;lla i &ouml;ver tid."
+          "Ta fram den senaste offerten där kunden bad om en förklaring. Skriv kundens fråga som arbetsrubrik och börja med ditt svar. Se ett <a href=\"/seo-anpassade-texter/\">exempel på en SEO-anpassad text före och efter redigering</a>."
         ]
       },
       {
-        "heading": "Relaterad tj&auml;nst: SEO",
+        "id": "relaterad-tjanst-seo",
+        "heading": "När ni vill nå ut med innehållet",
         "body": [
-          "Vill du arbeta vidare med samma typ av synlighet? L&auml;s mer om v&aring;r <a href=\"/seo/\">SEO-tj&auml;nst</a> och hur vi hj&auml;lper f&ouml;retag att synas b&auml;ttre p&aring; Google."
+          "En guide som besvarar en återkommande sökfråga kan ingå i ert <a href=\"/seo/\">SEO-arbete</a>. En visuell demonstration kan passa bättre i <a href=\"/sociala-medier/\">sociala medier</a>. Börja där era kunder brukar leta efter hjälp."
         ]
       }
     ],
     "imageAlt": "En kamera på stativ inför en intervju i en keramikverkstad.",
     "authorName": "Albin Hagman",
-    "authorRole": "Strategi och kundrelationer"
+    "authorRole": "Strategi och kundrelationer",
+    "updated": "21 dec 2026",
+    "answer": "Content marketing, eller innehållsmarknadsföring, innebär att ett företag skapar och delar guider, filmer eller andra resurser som hjälper kunder att lösa ett problem. Målet är att kunderna ska känna igen och lita på företaget när de behöver köpa tjänsten."
   },
   {
     "slug": "meta-ads-vs-google-ads",

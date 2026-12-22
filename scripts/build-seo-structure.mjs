@@ -1,3 +1,4 @@
+import { toIsoDate } from './article-date.mjs';
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
@@ -36,16 +37,6 @@ function slugToInputName(slug) {
   return slug.replace(/-([a-z0-9])/g, (_, char) => char.toUpperCase()).replace(/[^a-zA-Z0-9]/g, '');
 }
 
-const months = {
-  jan: '01', feb: '02', mar: '03', apr: '04', maj: '05', jun: '06',
-  jul: '07', aug: '08', sep: '09', okt: '10', nov: '11', dec: '12',
-};
-
-function toIsoDate(date) {
-  const [day, month, year] = String(date).trim().split(/\s+/);
-  return `${year}-${months[month] || '01'}-${String(day).padStart(2, '0')}`;
-}
-
 function head({ title, description, canonical, css = ['/assets/cluster.css'], type = 'website', schema = [], post }) {
   return `<!DOCTYPE html>
 <html lang="sv">
@@ -71,7 +62,7 @@ ${post ? `<meta name="twitter:image" content="${site}${coverPath(post)}">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 ${css.map((href) => `<link rel="stylesheet" href="${href}">`).join('\n')}
 <link rel="stylesheet" href="/assets/footer-areas.css">
-<link rel="stylesheet" href="/assets/site-shell.css?v=20260714c">
+<link rel="stylesheet" href="/assets/site-shell.css?v=20260823a">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ML4E8DFP54"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ML4E8DFP54');</script>
@@ -140,7 +131,7 @@ function footer() {
     <div class="footer-bottom"><p>&copy; 2026 Plasma MEDIA AB. Org.nr: 559565-4277</p><p><a href="/integritetspolicy/" class="footer-legal-link">Integritetspolicy</a></p></div>
   </div>
 </footer>
-<script src="/assets/site-shell.js?v=20260714h" defer></script>
+<script src="/assets/site-shell.js?v=20260823a" defer></script>
 </body>
 </html>`;
 }
@@ -238,7 +229,7 @@ function renderBlogPost(post) {
       description: strip(post.excerpt),
       url: canonical,
       datePublished: toIsoDate(post.date),
-      dateModified: toIsoDate(post.date),
+      dateModified: toIsoDate(post.updated || post.date),
       inLanguage: 'sv-SE',
       author: { '@type': 'Person', name: post.authorName },
       image: site + coverPath(post),
@@ -251,14 +242,13 @@ function renderBlogPost(post) {
   const articleSections = (post.contentSections || []).map((section, index) => ({
     section,
     index,
-    id: sectionIdFor(section, index),
+    id: section.id || sectionIdFor(section, index),
   }));
 
   const sections = articleSections.map(({ section, id }) => `
     <section class="article-section">
       <h2 id="${id}">${section.heading}</h2>
-      ${(section.body || []).map((paragraph) => `<p>${paragraph}</p>`).join('\n')}
-      ${section.bullets ? `<ul class="guide-list">${section.bullets.map((item) => `<li>${item}</li>`).join('')}</ul>` : ''}
+      ${(section.body || []).map((paragraph) => `<p>${paragraph}</p>`).join('\n')}${section.bullets ? `\n      <ul class="guide-list">${section.bullets.map((item) => `<li>${item}</li>`).join('')}</ul>` : ''}
     </section>`).join('\n');
 
   const tocItems = articleSections.slice(0, 10).map(({ section, id }, index) =>
@@ -266,7 +256,7 @@ function renderBlogPost(post) {
   ).join('\n          ');
 
   return `${head({
-    title: `${strip(post.title)} | Plasma MEDIA AB`,
+    title: `${strip(post.title)} | Plasma Media`,
     description: post.excerpt,
     canonical,
     css: ['/assets/blog.css?v=20260714c', '/assets/blogg.css?v=20260714d'],
@@ -276,15 +266,15 @@ function renderBlogPost(post) {
   })}
 ${header()}
 <main id="main-content" class="article-page article-page--static">
-  <nav class="breadcrumb" aria-label="breadcrumb"><ol><li><a href="/">Startsida</a></li><li class="sep">›</li><li><a href="/blogg/">Blogg</a></li><li class="sep">›</li><li><span>${esc(post.title)}</span></li></ol></nav>
   <div class="article-wrap">
     <article class="blog-post blog-post--guide">
       <header class="article-header">
         <a href="/blogg/" class="article-back article-back--guide">Tillbaka till bloggen</a>
         <div class="post-badges"><span class="badge badge-cat">${post.category}</span><span class="badge badge-time">${post.readingTime}</span></div>
         <h1 class="article-title">${post.title}</h1>
+        ${post.answer ? `<div class="featured-answer"><span class="featured-answer-label">Kort svar</span><p>${post.answer}</p></div>` : ''}
         <p class="article-lead">${post.excerpt}</p>
-        <div class="article-meta"><span><strong>Publicerad:</strong> ${post.date}</span><span><strong>Av:</strong> ${post.authorName || 'Plasma MEDIA AB'}</span><span><strong>Kategori:</strong> ${post.category}</span></div>
+        <div class="article-meta"><span><strong>Publicerad:</strong> ${post.date}</span>${post.updated ? `<span><strong>Uppdaterad:</strong> ${post.updated}</span>` : ''}<span><strong>Av:</strong> ${post.authorName || 'Plasma MEDIA AB'}</span><span><strong>Kategori:</strong> ${post.category}</span></div>
         ${coverImage(post)}
       </header>
       <div class="article-body">${sections}
@@ -466,8 +456,8 @@ async function renderRedirectBlog() {
   await writePage('blog', `<!DOCTYPE html><html lang="sv"><head><meta charset="UTF-8"><meta name="robots" content="noindex, follow"><link rel="canonical" href="${site}/blogg/"><meta http-equiv="refresh" content="0; url=/blogg/"><title>Bloggen har flyttat | Plasma MEDIA AB</title><script>location.replace('/blogg/');</script></head><body><p>Bloggen har flyttat till <a href="/blogg/">/blogg/</a>.</p></body></html>`);
 }
 
-async function buildBlogPosts() {
-  for (const post of blogPosts) {
+async function buildBlogPosts(posts = blogPosts) {
+  for (const post of posts) {
     if (!post.contentSections?.length || post.staticArticle) continue;
     await writePage(path.join('blogg', post.slug), renderBlogPost(post));
   }
@@ -524,9 +514,16 @@ async function buildSitemap() {
   await writeFile(path.join(root, 'public', 'sitemap.xml'), xml, 'utf8');
 }
 
-await buildBlogPosts();
-await buildPages();
-await buildSitemap();
-
-console.log(`Generated ${blogPosts.filter((post) => post.contentSections?.length && !post.staticArticle).length} blog pages`);
-console.log(`Suggested Vite input names: ${[...seoPages, ...commercialPages].map((page) => `${slugToInputName(page.route)}: ${page.route}`).join(', ')}`);
+// Refresh existing guides without regenerating unrelated, hand-edited pages.
+if (process.argv[2] === '--articles') {
+  const slugs = new Set(process.argv.slice(3));
+  const posts = blogPosts.filter(post => slugs.has(post.slug) && post.contentSections?.length && !post.staticArticle);
+  if (!posts.length || posts.length !== slugs.size) throw Error('Expected slugs of generated articles');
+  await buildBlogPosts(posts);
+} else {
+  await buildBlogPosts();
+  await buildPages();
+  await buildSitemap();
+  console.log(`Generated ${blogPosts.filter((post) => post.contentSections?.length && !post.staticArticle).length} blog pages`);
+  console.log(`Suggested Vite input names: ${[...seoPages, ...commercialPages].map((page) => `${slugToInputName(page.route)}: ${page.route}`).join(', ')}`);
+}
