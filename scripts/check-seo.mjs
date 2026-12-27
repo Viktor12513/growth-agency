@@ -117,6 +117,17 @@ for (const file of readdirSync('dist', { recursive: true }).filter(file => /(^|[
   if (path !== '/blog/') {
     const hasClass = (node,key) => read(node,'class').split(/\s+/).includes(key);
     const byId = key => elements.filter(n=>read(n,'id') === key);
+    // A disabled or delayed module must leave the right artwork in the HTML.
+    for (const scene of elements.filter(n => ['sculpture','glass','ai-signal'].some(key => hasClass(n,key)))) {
+      const [image, canvas] = scene.childNodes.filter(node => node.tagName);
+      const shape = read(scene.parentNode,'data-shape');
+      const src = image?.tagName === 'img' && read(image,'src');
+      if (!src || !existsSync('dist' + src) || image.attrs.some(a => a.name === 'hidden') ||
+          canvas?.tagName !== 'canvas' || !canvas.attrs.some(a => a.name === 'hidden') ||
+          (shape && shape !== 'klein' && src !== '/images/shape-' + shape + '.webp')) {
+        errors.push(path + ' missing visible still image or initially hidden animation canvas');
+      }
+    }
     const topic = topics[path.slice(1,-1)];
     for (const kind of topic ? ['head','body'] : ['head']) {
       const groups = elements.filter(n=>hasClass(n,'pm-direct--' + kind));

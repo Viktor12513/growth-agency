@@ -1,4 +1,4 @@
-import { animateScene, linkProgram } from './motion.js';
+import { mountScene, linkProgram } from './motion.js';
 
 // Sweep a rounded glass profile around a closed 3D curve. The rings have
 // independent centres and planes, the knot and wave pass over and under.
@@ -118,16 +118,14 @@ void main() {
 }`;
 
 const gallery = document.querySelector('.gallery');
-const canvas = gallery.querySelector('canvas');
 const shapes = ['knot','orbit','wave','ribbon'];
 const shape = shapes.indexOf(gallery.dataset.shape);
-const fallback = () => gallery.querySelector('.sculpture').classList.add('still');
 
-function start() {
+mountScene(gallery, canvas => {
   const gl = canvas.getContext('webgl2', { alpha: true, antialias: true });
-  if (!gl) return fallback();
+  if (!gl) return;
   const program = linkProgram(gl, vertex, fragment);
-  if (!program) return fallback();
+  if (!program) return;
 
   const indices = new Uint16Array(240 * 64 * 6);
   for (let i = 0; i < 240 * 64; i++) {
@@ -148,7 +146,5 @@ function start() {
       angle + .16 * Math.sin(time * .34) - scroll * .48, time);
     gl.drawElementsInstanced(gl.TRIANGLES, indices.length, gl.UNSIGNED_SHORT, 0, shape === 1 ? 3 : 1);
   }
-  animateScene(gallery, canvas, gl, draw, fallback);
-}
-
-try { start(); } catch { fallback(); }
+  return { gl, draw };
+});
