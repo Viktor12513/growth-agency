@@ -1,4 +1,4 @@
-import { animateScene, linkProgram } from './motion.js';
+import { mountScene, linkProgram } from './motion.js';
 
 // A trefoil seen in perspective. Each fine strand winds around the tangent
 // of the same closed curve. Two moving highlights follow each strand.
@@ -46,10 +46,7 @@ precision mediump float;
 varying vec3 light;
 void main() { gl_FragColor = vec4(light,1.); }`;
 
-function initSignal() {
-  const stage = document.querySelector('.ai-intro');
-  const canvas = stage.querySelector('canvas');
-  const still = stage.querySelector('img');
+mountScene(document.querySelector('.ai-intro'), canvas => {
   const gl = canvas.getContext('webgl', { alpha:false, antialias:true, depth:false, powerPreference:'low-power' });
   if (!gl) return;
   const program = linkProgram(gl, vertex, fragment);
@@ -73,12 +70,10 @@ function initSignal() {
   const camera = gl.getUniformLocation(program,'view');
   gl.enable(gl.BLEND);
   gl.blendFunc(gl.ONE,gl.ONE);
-  canvas.hidden = false;
-  still.hidden = true;
-  animateScene(stage, canvas, gl, (time,x,y,scroll) => {
+  function draw(time,x,y,scroll) {
     gl.clear(gl.COLOR_BUFFER_BIT);
     gl.uniform4f(camera,time,x,y,scroll);
     gl.drawArrays(gl.LINE_STRIP,0,data.length / 3);
-  }, () => { still.hidden = false; });
-}
-initSignal();
+  }
+  return { gl, draw };
+});

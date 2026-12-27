@@ -117,7 +117,11 @@ export default defineConfig({
             .replace('<!-- industries -->', () => partial('industries'))
             .replace('<!-- calculator -->', () => partial('calculator'))
             .replace('<!-- team -->', () => partial('team'))
-            .replace('<!-- sculpture -->', () => partial('sculpture'))
+            .replace('<!-- sculpture -->', () => {
+              const shape = html.match(/data-shape="([a-z]+)"/)?.[1];
+              if (!shape) throw new Error('Missing sculpture type on ' + route);
+              return partial('sculpture').replace('{{shape}}', shape);
+            })
             .replace('<!-- reporting -->', () => context.server ? partial('reporting') : '')
             .replace('</body>', footer + '\n</body>');
         }

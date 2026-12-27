@@ -1,4 +1,4 @@
-import { animateScene, linkProgram } from './motion.js';
+import { mountScene, linkProgram } from './motion.js';
 
 // A glass immersion of the Klein bottle. The neck goes through the wall,
 // folds into the base and joins the first ring in the opposite direction.
@@ -120,13 +120,11 @@ void main() {
 }`;
 
 const gallery = document.querySelector('[data-shape="klein"]');
-const canvas = gallery.querySelector('canvas');
-const fallback = () => { canvas.hidden = true; gallery.querySelector('img').hidden = false; };
-function start() {
+mountScene(gallery, canvas => {
   const gl = canvas.getContext('webgl2', { alpha:true, antialias:true });
-  if (!gl) return fallback();
+  if (!gl) return;
   const program = linkProgram(gl,vertex,fragment);
-  if (!program) return fallback();
+  if (!program) return;
 
   const { vertices, indices, body } = surface();
   gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());
@@ -155,8 +153,5 @@ function start() {
     layer(gl.BACK,body,indices.length);
     layer(gl.BACK,0,body);
   }
-  canvas.hidden = false;
-  gallery.querySelector('img').hidden = true;
-  animateScene(gallery,canvas,gl,draw,fallback);
-}
-try { start(); } catch { fallback(); }
+  return { gl, draw };
+});
