@@ -1,4 +1,5 @@
 import { aiReport, comparePages, mapsReport, mapsUrl, question, website } from './visibility-reports.js';
+import { resultMail } from './contact-mail.js';
 
 const form = document.getElementById('visibility-form');
 const mode = form.dataset.analysis;
@@ -50,7 +51,7 @@ function render(report, demo = false) {
   for (const item of report.actions) actions.append(node('li',item));
   plan.append(node('h3','Förslag på nästa steg'),actions);
   const links = node('div','','actions');
-  const link = node('a',demo ? 'Gör en egen analys' : 'Diskutera rapporten','action');
+  const link = node('a',demo ? 'Gör en egen analys' : 'Diskutera rapporten',demo ? 'action' : 'inline');
   link.href = demo ? '#test' : '/kontakt/?service=seo&source=analys#contact-form';
   if (!demo) {
     link.addEventListener('click', () => {
@@ -67,6 +68,7 @@ function render(report, demo = false) {
     links.append(print);
   }
   links.prepend(link);
+  if (!demo) links.prepend(resultMail(labels[mode], [report.title, report.intro, ...report.actions.slice(0, 2)]));
   const columns = node('div','','visibility-columns');
   columns.append(body,plan);
   panel.replaceChildren(label,columns,node('p',report.note,'visibility-note'),links);
@@ -159,7 +161,8 @@ form.addEventListener('submit',async event => {
   if (button.disabled) return;
   syncForm();
   const data = Object.fromEntries(new FormData(form));
-  button.disabled = sample.disabled = true;
+  button.disabled = true;
+  if (sample) sample.disabled = true;
   try {
     if (mode === 'konkurrentanalys') {
       for (const field of form.querySelectorAll('input')) field.readOnly = true;
@@ -172,13 +175,15 @@ form.addEventListener('submit',async event => {
     status.textContent = error.message;
   } finally {
     for (const field of form.querySelectorAll('input')) field.readOnly = false;
-    button.disabled = sample.disabled = false;
+    button.disabled = false;
+    if (sample) sample.disabled = false;
     button.textContent = initial;
   }
 });
-sample.addEventListener('click', () => {
+sample?.addEventListener('click', () => {
   status.textContent = '';
   render(demoReport(),true);
 });
 syncForm();
-button.disabled = sample.hidden = false;
+button.disabled = false;
+if (sample) sample.hidden = false;

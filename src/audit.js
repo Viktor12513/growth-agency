@@ -1,4 +1,5 @@
 import './audit.css';
+import { resultMail } from './contact-mail.js';
 
 const form = document.getElementById('audit');
 const address = document.getElementById('url');
@@ -112,16 +113,17 @@ function render(data) {
     if (check.action) item.append(el('p',check.action));
     printable.append(item);
   }
-  const link = el('a','Ta med sammanfattningen till ett möte','action');
+  const link = el('a','Ta med sammanfattningen till ett möte','inline');
   link.href = '/kontakt/?source=analys&service=seo';
+  const parts = ['Jag vill diskutera analysen av ' + data.url];
+  if (phrase.value.trim()) parts.push('Sökfras: ' + phrase.value.trim());
+  parts.push(urgent.length + ' att åtgärda och ' + (attention.length - urgent.length) + ' att granska av ' + checks.length + ' kontroller.');
+  if (attention.length) parts.push('Att se över: ' + attention.map(c => c.name).join(', ') + '.');
   link.addEventListener('click', () => {
-    const parts = ['Jag vill diskutera analysen av ' + data.url];
-    if (phrase.value.trim()) parts.push('Sökfras: ' + phrase.value.trim());
-    if (attention.length) parts.push('Att se över: ' + attention.map(c => c.name).join(', ') + '.');
     try { sessionStorage.setItem('pm-recommendation', parts.join('\n')); }
     catch { link.href = '/kontakt/?service=seo'; }
   });
-  foot.append(link,print);
+  foot.append(resultMail('Hemsidesanalys', parts),link,print);
   const note = el('p','Rapporten gäller den hämtade sidans HTML och svarshuvuden. Den mäter inte faktisk indexering, sökplaceringar, mobilprestanda eller innehåll som laddas med JavaScript.', 'audit-note');
   report.replaceChildren(overview,content,printable,foot,note);
   report.hidden = false;

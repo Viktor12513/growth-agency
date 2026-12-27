@@ -117,7 +117,7 @@ void main() {
   color = vec4(pow(glass,vec3(.9)), 1.);
 }`;
 
-const gallery = document.querySelector('.gallery');
+const gallery = document.querySelector('.gallery, .pm-article-glass');
 const shapes = ['knot','orbit','wave','ribbon'];
 const shape = shapes.indexOf(gallery.dataset.shape);
 
