@@ -32,6 +32,8 @@ body .pm-direct a.pm-mail:hover { color:var(--champagne); }
   outline: 2px solid var(--champagne); outline-offset: 4px;
 }
 .pm-direct--hero { margin-top:2rem; }
+.studio .pm-result-mail { max-width:100%; text-align:center; }
+.studio :is(#advice,.return-summary) .pm-result-mail + .inline { display:block; width:fit-content; margin-top:1.15rem; }
 .pm-direct--head { flex:0 0 auto; flex-wrap:nowrap; gap: .55rem; }
 .pm-head .pm-direct--head a:is(.pm-mail,.pm-ring) {
   min-height:44px; padding:.65rem 1.05rem; font-size:.94rem; gap:.45rem;
@@ -63,7 +65,6 @@ body article .pm-inquiry .pm-inquiry-inner { width:100%; display:block; }
 body article .pm-inquiry #pm-inquiry-heading { max-width:100%; font-size:clamp(1.75rem,2.7vw,2.7rem); }
 body article .pm-inquiry .pm-inquiry-actions { margin-top:1.6rem; justify-self:start; }
 body article .pm-inquiry-actions .pm-direct { flex-direction:row; align-items:center; gap:.65rem 1.45rem; }
-body article .pm-direct-inline { background:var(--deep); padding:1.5rem; margin-block:2rem; }
 body article .pm-inquiry .pm-meeting { margin-top:.6rem; }
 body .pm-side-contact { background:var(--deep); color:var(--porcelain); padding:1.45rem 1.25rem; text-align:left; }
 body .pm-side-contact strong { display:block; color:var(--champagne); font:500 1.15rem/1.35 var(--sans); letter-spacing:-.025em; }
@@ -96,7 +97,6 @@ body .pm-direct--side a.pm-ring:hover { color:var(--champagne); background:none;
   .pm-head .wordmark { min-height:44px; }
   .pm-head :is(a,button,summary) { -webkit-tap-highlight-color: #e4cba22e; }
   #pm-menu .pm-dropdown a { min-height:44px; }
-  body article .pm-direct-inline { padding:1.15rem; }
   .pm-inquiry-actions, .pm-inquiry-inner > div { min-width:0; max-width:100%; }
 }
 @media (max-width:940px) and (max-height:480px) {

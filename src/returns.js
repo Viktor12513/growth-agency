@@ -1,5 +1,6 @@
 import { estimate, money, format } from './marketing-math.js';
 import { feeOptions } from './agency-fees.js';
+import { resultDraft } from './contact-mail.js';
 import './returns.css';
 
 const form = document.getElementById('return-form');
@@ -7,6 +8,7 @@ const sliders = [...form.querySelectorAll('input[type=range]')];
 const set = (id, value) => { document.getElementById(id).textContent = value; };
 const websiteToggle = document.getElementById('include-website');
 const websitePrice = form.elements.websiteAnnual;
+const mail = document.getElementById('mail-return');
 export function readEstimate() {
   if (!form.checkValidity()) return null;
   const fields = Object.fromEntries([...new FormData(form)].map(([key,v]) => [key, Number(v)]));
@@ -59,9 +61,10 @@ function update() {
   const link = document.getElementById('discuss-return');
   const live = form.querySelector('.return-live strong');
   live.textContent = '–';
-  link.hidden = !valid;
+  link.hidden = mail.hidden = !valid;
   document.querySelector('.return-summary').classList.toggle('incomplete', !valid);
   if (!valid) {
+    mail.removeAttribute('href');
     set('net', '–');
     set('roi', 'Kontrollera det markerade värdet.');
     set('margin-example','');
@@ -78,6 +81,7 @@ function update() {
     range.setAttribute('aria-valuetext', format(n) + ' ' + range.dataset.unit);
   }
   const r = estimate(current);
+  mail.href = resultDraft('Avkastningskalkyl', calculationSummary(r));
   set('margin-example', 'Av ' + money(current.value) + ' blir då ' + money(r.perJob) + ' kvar.');
   set('net-label',r.net < 0 ? 'Underskott efter marknadsföring' : 'Kvar efter marknadsföring');
   set('net',money(r.net));
@@ -108,7 +112,7 @@ form.addEventListener('input',update);
 form.addEventListener('submit',e=>e.preventDefault());
 form.addEventListener('reset',()=>requestAnimationFrame(update));
 
-document.getElementById('discuss-return').addEventListener('click', event => {
+function calculationSummary(result) {
   const { value,margin,leads,rate,budget,ads,websiteAnnual } = current;
   const note = [
     'Jag vill diskutera vår månadskalkyl.',
@@ -116,8 +120,13 @@ document.getElementById('discuss-return').addEventListener('click', event => {
     leads + ' leads per månad, varav ' + rate + ' % blir kunder.',
     'Byråarvode ' + money(budget) + ' och annonsbudget ' + money(ads) + '.'
   ];
-  if (websiteAnnual) note.push('Hemsida på abonnemang för ' + money(websiteAnnual) + ' per år, motsvarande ' + money(estimate(current).websiteMonthly) + ' per månad.');
-  try { sessionStorage.setItem('pm-recommendation', note.join('\n')); }
+  if (websiteAnnual) note.push('Hemsida på abonnemang för ' + money(websiteAnnual) + ' per år, motsvarande ' + money(result.websiteMonthly) + ' per månad.');
+  note.push('Beräknat resultat efter marknadsföring: ' + money(result.net) + ' per månad.');
+  return note;
+}
+
+document.getElementById('discuss-return').addEventListener('click', event => {
+  try { sessionStorage.setItem('pm-recommendation', calculationSummary(estimate(current)).join('\n')); }
   catch { event.currentTarget.href = '/kontakt/?service=paket'; }
 });
 

@@ -19,6 +19,8 @@ const localCopy = new Map();
 const localPhrases = new Map();
 const articlePrompts = new Map();
 const articleSubjects = new Map();
+const articleQuestions = new Map();
+const articleDrafts = new Map();
 const posts = new Map(blogPosts.map(post => ['/blogg/' + post.slug + '/', post]));
 const isCover = node => node.tagName === 'img' && read(node, 'class') === 'journal-cover';
 const text = node => node.value ?? (node.childNodes || []).map(text).join('');
@@ -129,15 +131,29 @@ for (const file of readdirSync('dist', { recursive: true }).filter(file => /(^|[
       }
     }
     const topic = topics[path.slice(1,-1)];
-    for (const kind of topic ? ['head','body'] : ['head']) {
+    const kinds = posts.has(path) ? ['head','side','inline','bar','body'] : topic ? ['head','body'] : ['head'];
+    for (const kind of kinds) {
       const groups = elements.filter(n=>hasClass(n,'pm-direct--' + kind));
       if (!groups.length) errors.push(path + ' missing direct contact in ' + kind);
+      if (posts.has(path) && groups.length > 1) errors.push(path + ' duplicate contact in ' + kind);
       for (const group of groups) {
         const hrefs = group.childNodes.filter(n=>n.tagName==='a').map(n=>read(n,'href'));
         const mail = hrefs.find(s=>s.startsWith('mailto:albin@plasmamedia.se?'));
         if (!hrefs.includes('tel:+46735365788') || !mail) errors.push(path + ' invalid phone or email link');
         if (topic && mail && new URL(mail).searchParams.get('subject') !== topic[0]) errors.push(path + ' wrong email subject');
+        if (posts.has(path) && mail) {
+          const draft = new URL(mail).searchParams.get('body') || '';
+          if (!draft.startsWith('Hej Albin!\r\n\r\n')) errors.push(path + ' missing draft in ' + kind);
+          if (kind === 'inline') checkUnique(articleDrafts, 'email body', [draft], path);
+        }
       }
+    }
+    if (posts.has(path)) {
+      const questions = tags('strong').filter(n=>hasClass(n.parentNode,'pm-article-help'));
+      checkUnique(articleQuestions, 'inline question', questions.map(n=>clean(text(n))), path);
+      const tools = tags('a').filter(n=>read(n,'data-pm-tool'));
+      if (tools.length !== 1 || !read(tools[0],'href').startsWith('/verktyg/') ||
+          !tags('dialog').some(n=>hasClass(n,'pm-tool-dialog'))) errors.push(path + ' missing article tool');
     }
     for (const link of tags('a').filter(n=>hasClass(n,'pm-ring'))) {
       if (read(link,'href') !== 'tel:+46735365788' || !read(link,'aria-label').includes('073-536 57 88')) {
@@ -250,5 +266,6 @@ for (const path of posts.keys()) if (!sitemap.has(path)) errors.push('Article mi
 for (const slug of Object.keys(topics)) if (!pages.has('/'+slug+'/')) errors.push('Missing topic page ' + slug);
 if (errors.length) throw Error([...new Set(errors)].join('\n'));
 console.log('Verified %d unique article invitations and email subjects.',articlePrompts.size);
+console.log('Verified direct contacts, individual questions, drafts and tools for %d posts.',articleQuestions.size);
 console.log('Checked local copy and FAQ markup for %d cities in %d counties.', localPhrases.size, new Set(cities.map(city=>city.county)).size);
 console.log('SEO checks passed for %d HTML pages, %d sitemap entries and %d internal links.', pages.size, sitemap.size, total);

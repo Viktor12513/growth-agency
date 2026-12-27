@@ -1,4 +1,4 @@
-import './guide.js';
+import { resultMail } from './contact-mail.js';
 
 function element(tag, text) {
   const node = document.createElement(tag);
@@ -47,8 +47,9 @@ needs.addEventListener('submit', event => {
   const [service, title, task] = plans[goal.value];
   const text = [task, territory[market.value], schedules[timing.value]].join(' ');
   const link = showAnswer(advice, title, text, '/kontakt/?source=analys&service=' + service, 'Ta med svaren till ett möte');
+  const choices = [goal, market, timing].map(field => field.selectedOptions[0].textContent);
+  link.before(resultMail('Behovsanalys', [...choices, '', title, text]));
   link.addEventListener('click', () => {
-    const choices = [goal, market, timing].map(field => field.selectedOptions[0].textContent);
     try {
       sessionStorage.setItem('pm-recommendation', choices.join('\n') + '\n\n' + title + '. ' + text);
     } catch {

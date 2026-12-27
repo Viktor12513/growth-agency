@@ -1,4 +1,7 @@
 import { topics } from '../src/data/contact-topics.js';
+import { albinMail as mail, draft } from '../src/contact-mail.js';
+import { articleTopics } from './article-topics.mjs';
+import { articleContact } from './article-contact.mjs';
 import { cities } from '../src/data/areas.js';
 
 const pages = {
@@ -31,7 +34,6 @@ const pages = {
 };
 const phone = '073-536 57 88';
 const phoneHref = 'tel:+46' + phone.replace(/\D/g, '').slice(1);
-const mail = 'albin@plasmamedia.se';
 const callIcon = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7.4 3H4.6C3.6 3 2.9 3.8 3 4.9A18.1 18.1 0 0 0 19.1 21c1.1.1 1.9-.6 1.9-1.6v-2.8c0-.8-.6-1.5-1.4-1.6l-3.1-.7a1.7 1.7 0 0 0-1.6.5l-1.5 1.5a15 15 0 0 1-5.7-5.7l1.5-1.5a1.7 1.7 0 0 0 .5-1.6L9 4.4A1.7 1.7 0 0 0 7.4 3Z"/></svg>';
 const mailIcon = '<svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>';
 const escape = text => text.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -44,14 +46,19 @@ export function contactFor(route) {
     'Berätta vilka kunder ni vill nå och hur långt ni kan resa för ett jobb. Vi går igenom hur ni kan synas där uppdragen passar er.',
   ];
   const [subject, heading, prompt] = topics[route] || pages[route] || cityTopic || ['Fråga till Plasma Media'];
-  const href = 'mailto:' + mail + '?subject=' + encodeURIComponent(subject);
+  const article = route.startsWith('blogg/') && articleTopics[route.slice(6)];
+  if (route.startsWith('blogg/') && !article) throw Error('Missing article contact details for ' + route);
+  const href = article ? draft(subject, [
+    article[3], '', 'Vår hemsida är …', 'Vi arbetar med …', 'Vi vill nå …',
+  ]) : 'mailto:' + mail + '?subject=' + encodeURIComponent(subject);
   function links(kind) {
     const compact = kind === 'head';
+    const personal = kind === 'inline' || kind === 'bar';
     return '<div class="pm-direct pm-direct--' + kind + '">' +
       '<a class="pm-ring" href="' + phoneHref + '" aria-label="Ring Albin på ' + phone + '" title="Ring Albin på ' + phone + '">' + callIcon +
-      '<span>' + (compact ? 'Ring' : 'Ring ' + phone) + '</span></a>' +
-      '<a class="pm-mail" href="' + href + '" aria-label="Mejla Plasma Media på ' + mail + '" title="Mejla ' + mail + '">' + mailIcon +
-      '<span>' + (compact ? 'Mejla' : kind === 'hero' ? 'Mejla oss' : mail) + '</span></a></div>';
+      '<span>' + (compact ? 'Ring' : personal ? 'Ring Albin' : 'Ring ' + phone) + '</span></a>' +
+      '<a class="pm-mail" href="' + escape(href) + '" aria-label="Mejla Albin på ' + mail + '" title="Mejla ' + mail + '">' + mailIcon +
+      '<span>' + (compact ? 'Mejla' : personal ? 'Mejla Albin' : kind === 'hero' ? 'Mejla oss' : mail) + '</span></a></div>';
   }
 
   function insert(html,template) {
@@ -61,18 +68,13 @@ export function contactFor(route) {
       }
       return html;
     }
+    if (article) {
+      const invitation = '<h2 id="pm-inquiry-heading">' + escape(heading) + '</h2><p>' + escape(prompt) + '</p>';
+      return articleContact(html, article, links, invitation, escape(subject));
+    }
     const block = template.replace('<!-- heading -->',escape(heading)).replace('<!-- prompt -->',escape(prompt))
       .replace('<!-- direct -->',links('body'));
     if (html.includes('<!-- inquiry -->')) return html.replace('<!-- inquiry -->',block);
-    if (route.startsWith('blogg/')) {
-      const rail = '<div class="pm-side-contact"><strong>' + escape(subject) + '</strong>' + links('side') + '</div>';
-      html = html.replace(/<div class="sidebar-cta">[\s\S]*?<\/div>/,rail);
-      if (route === 'blogg/hur-lang-tid-tar-seo') {
-        return html.replace(/<div class="inline-cta">[\s\S]*?<\/div>/,'<div class="pm-direct-inline">' + links('body') + '</div>')
-          .replace(/<section class="cta-band">[\s\S]*?<\/section>/,block);
-      }
-      return html.replace(/<section class="article-section article-section--service">[\s\S]*?<\/section>/,block);
-    }
     if (route==='faq') return html.replace('</main>',block + '</main>');
     return html.replace(/<section class="(?:cluster-cta|cta-band|cta-section)">[\s\S]*?<\/section>/,block);
   }
