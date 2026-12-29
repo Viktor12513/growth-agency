@@ -52,7 +52,7 @@ export const partnerPosts = [
   },
   {
     "slug": "rikstackande-seo",
-    "title": "Rikstäckande SEO eller lokala sidor – vad ska ni välja?",
+    "title": "När passar rikstäckande SEO och när behövs lokala sidor?",
     "excerpt": "En maskinverkstad skickar detaljer i hela landet men utför service nära fabriken. Så kan samma företag bygga en tydlig webbplats för båda marknaderna.",
     "categoryKey": "seo",
     "category": "SEO",
@@ -86,7 +86,7 @@ export const partnerPosts = [
   },
   {
     "slug": "google-ads-flera-orter",
-    "title": "Google Ads på flera orter – var lönar sig nästa bokning?",
+    "title": "Var lönar sig Google Ads när ni jobbar på flera orter?",
     "excerpt": "En billig förfrågan kan betyda en dyr körning. Jämför två arbetsområden med hjälp av restid, bokningsgrad och lediga montörer.",
     "categoryKey": "google-ads",
     "category": "Google Ads",

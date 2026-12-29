@@ -54,7 +54,7 @@ function showTime() {
     uppgift: state.task, antal: count, fore: before, efter: after,
   });
   byId('contact').href = '/kontakt/?' + brief + '#contact-form';
-  byId('email').href = 'mailto:albin@plasmamedia.se?subject=' + encodeURIComponent('AI-labbet – ' + state.industry) +
+  byId('email').href = 'mailto:albin@plasmamedia.se?subject=' + encodeURIComponent('AI-labbet för ' + state.industry) +
     '&body=' + encodeURIComponent(meetingBrief(brief));
 }
 

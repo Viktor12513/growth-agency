@@ -107,7 +107,7 @@ test('Follow-ups retain sector, locality, target market and monthly budget',()=>
 });
 
 test('Pricing distinguishes total, media, agency, annual and project amounts',()=>{
-  assert.match(plain(ask('Vad kostar hemsidan?')),/15 000–25 000 kr per år/);
+  assert.match(plain(ask('Vad kostar hemsidan?')),/15 000 till 25 000 kr per år/);
   assert.match(plain(ask('Vad kostar lokal SEO?')),/3 995 kr/);
   assert.match(plain(ask('Vad kostar annonsering?')),/offert/);
   assert.equal(ask('Vi har 15k i annonsbudget').context.spend.media,true);

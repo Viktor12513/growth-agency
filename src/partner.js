@@ -36,7 +36,7 @@ const requested = new URLSearchParams(location.search).get('bransch');
 if (sectors.includes(requested)) field('trade').value = requested;
 function season() {
   const q = Number(quarter.value);
-  byId('season').textContent = ['Jan–mar', 'Apr–jun', 'Jul–sep', 'Okt–dec'][q];
+  byId('season').textContent = ['Jan till mar', 'Apr till jun', 'Jul till sep', 'Okt till dec'][q];
   byId('task').textContent = plans[sector.selectedIndex][q + 1];
 }
 sector.onchange = () => {

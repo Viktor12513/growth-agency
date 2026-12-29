@@ -17,7 +17,7 @@ const baseBlogPosts2026 = [
         heading: "Kort svar: vad kostar Google Ads 2026?",
         body: [
           "Det finns inget fast pris f&ouml;r Google Ads. Du best&auml;mmer annonsbudgeten, medan konkurrensen, s&ouml;kordens k&ouml;pintention och kampanjens kvalitet p&aring;verkar kostnaden per klick och kundf&ouml;rfr&aring;gan.",
-          "Ett lokalt sm&aring;f&ouml;retag kan ofta testa med 5&nbsp;000&ndash;15&nbsp;000 kronor per m&aring;nad. Konkurrensutsatta B2B-branscher och nationella kampanjer kan beh&ouml;va 20&nbsp;000&ndash;75&nbsp;000 kronor eller mer. Intervallen &auml;r planeringsexempel, inte garantier."
+          "Ett lokalt sm&aring;f&ouml;retag kan ofta testa med 5&nbsp;000 till 15&nbsp;000 kronor per m&aring;nad. Konkurrensutsatta B2B-branscher och nationella kampanjer kan beh&ouml;va 20&nbsp;000 till 75&nbsp;000 kronor eller mer. Intervallen &auml;r planeringsexempel, inte garantier."
         ]
       },
       {
@@ -75,7 +75,7 @@ const baseBlogPosts2026 = [
       {
         heading: "Kort svar: SEO-priser 2026",
         body: [
-          "Mindre lokala f&ouml;retag kan ofta b&ouml;rja omkring 5&nbsp;000&ndash;12&nbsp;000 kronor per m&aring;nad. Konkurrensutsatta tj&auml;nstef&ouml;retag och e-handlare investerar ofta 15&nbsp;000&ndash;50&nbsp;000 kronor eller mer. En avgr&auml;nsad analys kan priss&auml;ttas som projekt.",
+          "Mindre lokala f&ouml;retag kan ofta b&ouml;rja omkring 5&nbsp;000 till 12&nbsp;000 kronor per m&aring;nad. Konkurrensutsatta tj&auml;nstef&ouml;retag och e-handlare investerar ofta 15&nbsp;000 till 50&nbsp;000 kronor eller mer. En avgr&auml;nsad analys kan priss&auml;ttas som projekt.",
           "SEO &auml;r en kombination av teknik, inneh&aring;ll, internl&auml;nkning, analys, auktoritet och l&ouml;pande prioritering."
         ]
       },

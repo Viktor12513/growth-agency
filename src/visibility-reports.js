@@ -110,7 +110,7 @@ function reviews(raw) {
 }
 
 export function mapsReport(data) {
-  const rank = {top:'Bland de tre första',middle:'Plats 4–10',outside:'Utanför topp tio',missing:'Profilen hittades inte'}[data.rank];
+  const rank = {top:'Bland de tre första',middle:'Plats 4 till 10',outside:'Utanför topp tio',missing:'Profilen hittades inte'}[data.rank];
   if (!rank || !data.service.trim() || !data.area.trim()) throw Error('Ange sökfras, område och var ni såg företaget i listan.');
   const stars = rating(data.stars), rivalStars = rating(data.rivalstars);
   const own = reviews(data.reviews), other = reviews(data.rivalreviews);

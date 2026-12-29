@@ -12,12 +12,12 @@ export const blogPosts = [
   ...blogPosts2026,
   {
     "slug": "hur-lang-tid-tar-seo",
-    "title": "Hur lång tid tar SEO? Tidslinje för 3–12 månader",
+    "title": "Hur lång tid tar SEO? Tidslinje för 3 till 12 månader",
     "category": "SEO",
     "categoryKey": "seo",
     "date": "17 jun 2026",
     "readingTime": "14 min l&auml;sning",
-    "excerpt": "Planera de första 3–12 månaderna med SEO. Se när ni kan följa visningar, klick och bokningar och vad ni ska kontrollera om resultaten dröjer.",
+    "excerpt": "Planera de första 3 till 12 månaderna med SEO. Se när ni kan följa visningar, klick och bokningar och vad ni ska kontrollera om resultaten dröjer.",
     "coverStyle": "seo",
     "icon": "search",
     "featured": false,
@@ -172,12 +172,12 @@ export const blogPosts = [
   },
   {
     "slug": "google-ads-eller-seo",
-    "title": "SEO eller Google Ads 2026 – vilken strategi passar ditt företag?",
+    "title": "Hur väljer du mellan SEO och Google Ads?",
     "category": "Google Ads",
     "categoryKey": "google-ads",
     "date": "1 jun 2026",
     "readingTime": "13 min l&auml;sning",
-    "excerpt": "Ska du välja Google Ads eller SEO? Vi går igenom skillnaderna, för- och nackdelarna och hjälper dig avgöra vad som passar ditt företag bäst – eller om du ska kombinera båda.",
+    "excerpt": "Ska du välja Google Ads eller SEO? Vi går igenom skillnaderna, för- och nackdelarna och hjälper dig avgöra vad som passar ditt företag bäst eller om du ska kombinera båda.",
     "coverStyle": "ads",
     "icon": "pulse",
     "featured": false,
@@ -185,36 +185,36 @@ export const blogPosts = [
       {
         "heading": "Introduktion",
         "body": [
-          "Låt oss börja med ett ärligt erkännande: <strong>det finns inget universellt rätt svar</strong> på frågan om Google Ads eller SEO. Det beror på var ditt företag befinner sig just nu, vad du har för mål och framförallt – hur snabbt du behöver resultat.",
-          "Men det finns ett svar som passar de <em>flesta</em> – och det är att förstå hur de två kanalerna faktiskt fungerar, vad de kostar på riktigt och när du ska välja vad. Det ska vi gå igenom nu, utan krångel och utan att försöka sälja dig på någonting i förväg."
+          "Har du lediga tider nästa vecka kan du testa Google Ads för att nå kunder som söker just nu. Om du vill få återkommande förfrågningar om samma tjänst är det värt att lägga tid på SEO.",
+          "Men det finns ett svar som passar de <em>flesta</em> och det är att förstå hur de två kanalerna faktiskt fungerar, vad de kostar på riktigt och när du ska välja vad. Det ska vi gå igenom nu, utan krångel och utan att försöka sälja dig på någonting i förväg."
         ]
       },
       {
         "heading": "Vad är egentligen skillnaden?",
         "body": [
           "Innan vi ens börjar jämföra dem är det värt att förstå vad vi pratar om. Google är i grunden ett digitalt bibliotek som hjälper användare hitta det de letar efter. Varje dag görs det över åtta miljarder sökningar. Frågan är bara: hittar de <em>dig</em>?",
-          "Det finns i princip två sätt att synas: du betalar dig in till toppen via <strong>Google Ads</strong>, eller du förtjänar din plats organiskt via <strong>SEO</strong>. Ser du sökresultaten nästa gång du googlar – de övre resultaten med liten \"Sponsrad\"-text är annonser. Allt under det är organiskt.",
-          "Enkelt uttryckt: Google Ads är som att hyra en plats i butiksgatan – du syns direkt, men den dagen du slutar betala försvinner skylten. SEO är att äga din butik. Det tar längre tid att bygga, men när det väl är gjort jobbar det för dig dygnet runt."
+          "Det finns i princip två sätt att synas: du betalar dig in till toppen via <strong>Google Ads</strong>, eller du förtjänar din plats organiskt via <strong>SEO</strong>. Ser du sökresultaten nästa gång du googlar. De övre resultaten med liten \"Sponsrad\"-text är annonser. Allt under det är organiskt.",
+          "Enkelt uttryckt: Google Ads är som att hyra en plats i butiksgatan. Du syns direkt, men den dagen du slutar betala försvinner skylten. SEO är att äga din butik. Det tar längre tid att bygga, men när det väl är gjort jobbar det för dig dygnet runt."
         ],
         "bullets": [
-          "Resultat när? - Direkt – inom 24 timmar - 3–12 månader",
+          "Resultat när? - Direkt. Inom 24 timmar - 3 till 12 månader",
           "Kostnad per klick - Betalar per klick (PPC) - Ingen direkt klickkostnad",
           "Varaktighet - Försvinner när budget tar slut - Bygger bestående värde",
-          "Kontroll - Hög – du styr allt - Lägre – Google bestämmer",
-          "Trovärdighet - Lägre – \"Sponsrad\"-stämpel - Hög – organisk position",
+          "Kontroll - Hög. Du styr allt - Lägre. Google bestämmer",
+          "Trovärdighet - Lägre. \"Sponsrad\"-stämpel - Hög. Organisk position",
           "Skalbarhet - Öka budget = mer trafik direkt - Skalar långsammare men stadigt",
-          "Teknisk tröskel - Moderat – kräver kampanjkunskap - Hög – teknisk + innehållsmässig"
+          "Teknisk tröskel - Moderat kräver kampanjkunskap - Hög. Teknisk + innehållsmässig"
         ]
       },
       {
         "heading": "Fördelar och nackdelar: Google Ads",
         "body": [
-          "Google Ads – tidigare känt som Google AdWords – är Googles plattform för betald annonsering. Du skapar annonser, väljer vilka sökord du vill synas på och betalar varje gång någon klickar. Det låter enkelt, och grundkonceptet är det faktiskt. Men att göra det <em>lönsamt</em> är en annan historia.",
-          "Systemet bygger på en auktionsmodell. Varje gång en användare söker på ett sökord du budgivit på, sker en blixtsnabb auktion bakom kulisserna. Den som vinner syns överst – men det handlar inte bara om vem som budar högst. Google väger också in hur relevant din annons är och hur bra din landningssida är. Det kallas kvalitetspoäng, och det spelar stor roll.",
-          "Fördelar med Google Ads Nackdelar med Google Ads En av de vanligaste fallgroparna vi ser: företag väljer för breda sökord och för stora geografiska områden. Om du driver ett snickeri i Umeå och visar annonser för hela Norrland – ja, du syns. Men hur många av dessa klick leder faktiskt till kunder? <strong>Precision slår räckvidd varje gång.</strong>"
+          "Google Ads är Googles plattform för betald annonsering. Du skapar annonser, väljer vilka sökord du vill synas på och betalar varje gång någon klickar. Det låter enkelt, och grundkonceptet är det faktiskt. Men att göra det <em>lönsamt</em> är en annan historia.",
+          "Systemet bygger på en auktionsmodell. Varje gång en användare söker på ett sökord du budgivit på, sker en blixtsnabb auktion bakom kulisserna. Den som vinner syns överst, men det handlar inte bara om vem som budar högst. Google väger också in hur relevant din annons är och hur bra din landningssida är. Det kallas kvalitetspoäng, och det spelar stor roll.",
+          "Fördelar med Google Ads Nackdelar med Google Ads En av de vanligaste fallgroparna vi ser: företag väljer för breda sökord och för stora geografiska områden. Om du driver ett snickeri i Umeå och visar annonser för hela Norrland, du syns. Men hur många av dessa klick leder faktiskt till kunder? <strong>Precision slår räckvidd varje gång.</strong>"
         ],
         "bullets": [
-          "Synlighet direkt – starta idag, se trafik imorgon",
+          "Synlighet direkt. Starta idag, se trafik imorgon",
           "Betalar bara när någon klickar (pay-per-click)",
           "Full kontroll över budget, tidpunkt och geografi",
           "Utmärkt för att testa budskap och erbjudanden",
@@ -227,28 +227,28 @@ export const blogPosts = [
       {
         "heading": "Fördelar och nackdelar: SEO",
         "body": [
-          "SEO – Search Engine Optimization, eller sökmotoroptimering på svenska – handlar om att göra din webbplats mer attraktiv för Google så att den dyker upp högt i de organiska sökresultaten. Det är inte en enda sak, utan ett pussel av teknisk prestanda, innehållskvalitet, webbplatsstruktur och externa länkars auktoritet.",
-          "Google använder hundratals faktorer när de rankar sidor. Några av de viktigaste: hur relevant ditt innehåll är, hur snabb och tekniskt välbyggd din sajt är, hur många trovärdiga sajter som länkar till dig, och om din sida är mobilanpassad. Det är ett maratonlopp – inte en sprint.",
-          "Fördelar med SEO Nackdelar med SEO En sak som ofta underskattas med SEO är vad det gör med hela din digitala närvaro. När du jobbar med SEO förbättrar du inte bara din placering i Google – du gör också din webbplats snabbare, mer lättnavigerad och mer relevant. Det märker dina besökare, oavsett hur de hittat till dig."
+          "Sökmotoroptimering handlar om att göra din webbplats mer attraktiv för Google så att den dyker upp högt i de organiska sökresultaten. Det är inte en enda sak, utan ett pussel av teknisk prestanda, innehållskvalitet, webbplatsstruktur och externa länkars auktoritet.",
+          "Google använder hundratals faktorer när de rankar sidor. Några av de viktigaste: hur relevant ditt innehåll är, hur snabb och tekniskt välbyggd din sajt är, hur många trovärdiga sajter som länkar till dig, och om din sida är mobilanpassad. Det tar tid att se vilka ändringar som ger fler besök.",
+          "Fördelar med SEO Nackdelar med SEO En sak som ofta underskattas med SEO är vad det gör med hela din digitala närvaro. När du jobbar med SEO förbättrar du inte bara din placering i Google. Du gör också din webbplats snabbare, mer lättnavigerad och mer relevant. Det märker dina besökare, oavsett hur de hittat till dig."
         ],
         "bullets": [
           "Gratis trafik när rankningen väl är etablerad",
-          "Bygger bestående värde – jobbar dygnet runt",
-          "Hög trovärdighet – organiska resultat upplevs som genuina",
+          "Bygger bestående värde. Jobbar dygnet runt",
+          "Hög trovärdighet. Organiska resultat upplevs som genuina",
           "Förbättrar hela webbplatsupplevelsen",
           "Kan ge enormt hög ROI på lång sikt",
-          "Varumärkesbyggande – syns = upplevs som ledande aktör",
+          "Varumärkesbyggande. Syns = upplevs som ledande aktör",
           "Nackdelar med SEO",
-          "Kräver löpande arbete – konkurrenter optimerar också"
+          "Kräver löpande arbete. Konkurrenter optimerar också"
         ]
       },
       {
         "heading": "Vad kostar det egentligen?",
         "body": [
           "Nu till den fråga alla vill ha svar på men ingen riktigt vill svara på: vad kostar det? Svaret varierar enormt, men vi ger dig en ärlig bild.",
-          "Med Google Ads betalar du per klick. Klickpriset varierar kraftigt beroende på bransch och konkurrens. En snickare i en liten stad kan betala 5–15 kronor per klick. En advokat i Stockholm kan betala 150–400 kronor per klick. Det som bestämmer din totala kostnad är antal klick multiplicerat med klickpriset – plus eventuell hanteringsavgift om du anlitar en byrå.",
-          "En tumregel: räkna med att behöva investera minst 3 000–5 000 kronor per månad i annonsbidrag för att få tillräckligt med data för att se om det fungerar.",
-          "SEO är <em>inte</em> gratis – det är ett vanligt missförstånd. Vad du slipper är klickkostnaden. Men för att ranka högt krävs kompetent hjälp, bra innehåll och tekniskt välbyggd webb. En SEO-byrå tar typiskt 5 000–20 000 kronor per månad beroende på ambitionsnivå och bransch. Det kan verka dyrt – tills du jämför med vad ett klick via Google Ads kostar i din bransch och räknar ut vad 500 organiska besökare per månad faktiskt är värda."
+          "Med Google Ads betalar du per klick. Klickpriset varierar kraftigt beroende på bransch och konkurrens. En snickare i en liten stad kan betala 5 till 15 kronor per klick. En advokat i Stockholm kan betala 150 till 400 kronor per klick. Det som bestämmer din totala kostnad är antal klick multiplicerat med klickpriset, plus eventuell hanteringsavgift om du anlitar en byrå.",
+          "En tumregel: räkna med att behöva investera minst 3 000 till 5 000 kronor per månad i annonsbidrag för att få tillräckligt med data för att se om det fungerar.",
+          "SEO är <em>inte</em> gratis. Det är ett vanligt missförstånd. Vad du slipper är klickkostnaden. Men för att ranka högt krävs kompetent hjälp, bra innehåll och tekniskt välbyggd webb. En SEO-byrå tar typiskt 5 000 till 20 000 kronor per månad beroende på ambitionsnivå och bransch. Det kan verka dyrt, tills du jämför med vad ett klick via Google Ads kostar i din bransch och räknar ut vad 500 organiska besökare per månad faktiskt är värda."
         ],
         "bullets": [
           "Vad är genomsnittsvärdet på en ny kund för dig?",
@@ -261,8 +261,8 @@ export const blogPosts = [
       {
         "heading": "När ska du välja Google Ads?",
         "body": [
-          "Google Ads passar bäst i situationer där du behöver trafik <em>nu</em> – och du har en budget som kan bära det. Det är inte en strategi för den som är för snål för att betala, men det är en utmärkt strategi för den som förstår vad ett klick är värt i relation till vad en kund är värd.",
-          "Välj Google Ads när du… Kanske inte Google Ads om du… En sak som gör Google Ads extra värdefullt är möjligheten att lära sig. Inom en vecka kan du se vilka sökord som faktiskt konverterar och vad din genomsnittliga kostnad per lead är. Den insikten är guld värd – inte minst om du senare vill prioritera rätt sökord i din SEO-strategi."
+          "Google Ads passar bäst i situationer där du behöver trafik <em>nu</em> och du har en budget som kan bära det. Det är inte en strategi för den som är för snål för att betala, men det är en utmärkt strategi för den som förstår vad ett klick är värt i relation till vad en kund är värd.",
+          "Välj Google Ads när du… Kanske inte Google Ads om du… En sak som gör Google Ads extra värdefullt är möjligheten att lära sig. Inom en vecka kan du se vilka sökord som faktiskt konverterar och vad din genomsnittliga kostnad per lead är. Den insikten är guld värd, inte minst om du senare vill prioritera rätt sökord i din SEO-strategi."
         ],
         "bullets": [
           "Precis lanserat din webbplats och behöver trafik direkt",
@@ -278,8 +278,8 @@ export const blogPosts = [
       {
         "heading": "När ska du välja SEO?",
         "body": [
-          "SEO är inte den snabba lösningen – men det är ofta den bästa. Om du är beredd att investera i något som ger avkastning i flera år framåt, och du förstår att det tar tid att bygga rätt, är SEO ett av de klokaste pengarna du kan lägga på din digitala marknadsföring.",
-          "Tänk på det så här: ett välrankat blogginlägg eller en väloptimerad tjänstesida kan ligga kvar och dra in besökare utan extra kostnad i fem, tio eller femton år. Det är som att bygga en tillgång – till skillnad från annonser som är en löpande kostnad."
+          "SEO är inte den snabba lösningen, men det är ofta den bästa. Om du är beredd att investera i något som ger avkastning i flera år framåt, och du förstår att det tar tid att bygga rätt, är SEO ett av de klokaste pengarna du kan lägga på din digitala marknadsföring.",
+          "Tänk på det så här: ett välrankat blogginlägg eller en väloptimerad tjänstesida kan ligga kvar och dra in besökare utan extra kostnad i fem, tio eller femton år. Det är som att bygga en tillgång. Till skillnad från annonser som är en löpande kostnad."
         ],
         "bullets": [
           "Tänker långsiktigt och vill bygga ett stabilt kundflöde",
@@ -295,21 +295,21 @@ export const blogPosts = [
       {
         "heading": "Varför du ofta bör kombinera båda",
         "body": [
-          "Här är den ärliga sanningen som vi på Plasma MEDIA AB alltid pratar om: <strong>för de flesta etablerade företag är svaret inte \"antingen eller\" – det är \"båda, men på rätt sätt\".</strong>",
-          "Tänk dig en kapplöpning. SEO är maratonlöparen – lugn, metodisk, bygger upp sin fördel under loppets gång och vinner på lång sikt. Google Ads är sprintern – exploderar ut ur startblocken, tar täten direkt och kan hålla den ett tag. Problemet är att en ren sprintare inte klarar ett maraton, och en ren maratonlöpare hinner aldrig ikapp om de startar för sent.",
-          "Den smarta kombinationen ser ut ungefär så här: du använder Google Ads för att generera trafik och leads <em>nu</em>, medan du parallellt bygger upp ditt SEO-fundament. Med tiden minskar du gradvis beroendet av betald trafik och mer och mer av dina besökare kommer organiskt – gratis.",
-          "De företag som <strong>kombinerar Google Ads och SEO</strong> vinner på båda planen: de fångar upp köpredo kunder nu via annonser, och de bygger ett <strong>långsiktigt, självförsörjande kundflöde</strong> via organisk söktrafik. Det ena förstärker det andra – sökordsdata från Ads gör din SEO skarpare, och en stark SEO-sida ger bättre kvalitetspoäng i dina Ads-kampanjer."
+          "Här är den ärliga sanningen som vi på Plasma MEDIA AB alltid pratar om: <strong>för de flesta etablerade företag är svaret inte \"antingen eller\". Det är \"båda, men på rätt sätt\".</strong>",
+          "En flyttfirma kan annonsera om lediga dagar vid nästa månadsskifte. Samtidigt kan den bygga en sida som hjälper kunder att räkna på flyttkostnaden året runt.",
+          "Den smarta kombinationen ser ut ungefär så här: du använder Google Ads för att generera trafik och leads <em>nu</em>, medan du parallellt bygger upp ditt SEO-fundament. Med tiden minskar du gradvis beroendet av betald trafik och mer och mer av dina besökare kommer organiskt. Gratis.",
+          "De företag som <strong>kombinerar Google Ads och SEO</strong> vinner på båda planen: de fångar upp köpredo kunder nu via annonser, och de bygger ett <strong>långsiktigt, självförsörjande kundflöde</strong> via organisk söktrafik. Det ena förstärker det andra. Sökordsdata från Ads gör din SEO skarpare, och en stark SEO-sida ger bättre kvalitetspoäng i dina Ads-kampanjer."
         ]
       },
       {
-        "heading": "Så bygger du en smart strategi – steg för steg",
+        "heading": "Så planerar du sökarbetet",
         "body": [
           "Okej, vi har gått igenom vad som skiljer dem åt. Nu till det praktiska: hur gör du faktiskt? Här är ett ramverk som fungerar för de flesta svenska företag.",
           "<strong>Definiera vad du faktiskt mäter</strong>",
           "Vad är en konvertering för dig? Ifyllt kontaktformulär, telefonsamtal, köp? Utan tydlig konverteringsspårning vet du aldrig om dina pengar gör nytta.",
           "Ta reda på vilka ord dina potentiella kunder faktiskt söker på. Googles Keyword Planner är ett bra startverktyg och ger dig grunden för både SEO och Ads.",
           "<strong>Starta Google Ads för snabba lärdomar</strong>",
-          "Kör en tight, väldefinierad kampanj mot dina viktigaste sökord. Fokusera hellre på ett fåtal relevanta sökord än att sprida ut dig. Samla data i 4–8 veckor.",
+          "Kör en tight, väldefinierad kampanj mot dina viktigaste sökord. Fokusera hellre på ett fåtal relevanta sökord än att sprida ut dig. Samla data i 4 till 8 veckor.",
           "<strong>Bygg SEO-fundamentet parallellt</strong>",
           "Teknisk SEO först: snabb sajt, korrekt struktur, mobilanpassning. Sedan innehåll: skapa sidor och artiklar som svarar på vad dina kunder söker efter."
         ]
@@ -317,12 +317,12 @@ export const blogPosts = [
       {
         "heading": "Vanliga frågor om Google Ads och SEO",
         "body": [
-          "Google Ads är betald annonsering där du betalar per klick och syns direkt längst upp i sökresultaten (markerat med \"Sponsrad\"). SEO är sökmotoroptimering – ett långsiktigt arbete för att förbättra din organiska placering. Google Ads ger snabba resultat men kostar kontinuerligt. SEO tar längre tid men bygger ett bestående värde.",
-          "De flesta företag börjar se mätbara SEO-resultat efter 3–6 månader. I konkurrensutsatta branscher kan det ta upp till 12 månader. Det beror på hur stark konkurrensen är, hur bra den tekniska grunden är och hur konsekvent du producerar kvalitetsinnehåll. Har du en helt ny sajt tar det längre tid än om du har en etablerad domän med historik.",
-          "Ja, för de flesta företag är kombinationen den mest effektiva strategin. Google Ads ger dig trafik och leads direkt medan SEO byggs upp i bakgrunden. Data från dina Ads-kampanjer – vilka sökord som konverterar – gör din SEO-strategi skarpare. Och ett starkt SEO ökar din annons kvalitetspoäng, vilket gör dina Ads billigare. De förstärker varandra.",
-          "Kostnaden beror helt på din bransch och konkurrens. Klickpriset kan vara allt från 3 kronor till 300 kronor per klick. För att se meningsfulla resultat bör du räkna med minst 3 000–5 000 kronor per månad i annonsbidrag, plus eventuell hanteringsavgift. I högtävlande branscher som juridik eller finans kan budgetarna vara betydligt högre.",
-          "Nej – SEO är inte gratis, men du betalar inte per klick. Du betalar inte direkt för varje besökare, men för att ranka högt krävs investering i tid, kompetens och innehåll. En SEO-byrå tar typiskt 5 000–20 000 kronor per månad. Det som gör SEO attraktivt är att du bygger en tillgång som levererar trafik under lång tid – i motsats till annonser som slutar leverera när du stänger av budgeten.",
-          "Absolut – Google Ads kan fungera utmärkt för småföretag, men nyckelordet är precision. Fokusera på specifika, relevanta sökord. Begränsa den geografiska spridningen till dit dina kunder faktiskt finns. Och se till att sidan du skickar besökarna till är relevant och konverteringsoptimerad. En välskött kampanj med liten budget slår en slarvigt skött kampanj med stor budget."
+          "Google Ads är betald annonsering där du betalar per klick och syns direkt längst upp i sökresultaten (markerat med \"Sponsrad\"). SEO är sökmotoroptimering. Ett långsiktigt arbete för att förbättra din organiska placering. Google Ads ger snabba resultat men kostar kontinuerligt. SEO tar längre tid men bygger ett bestående värde.",
+          "De flesta företag börjar se mätbara SEO-resultat efter 3 till 6 månader. I konkurrensutsatta branscher kan det ta upp till 12 månader. Det beror på hur stark konkurrensen är, hur bra den tekniska grunden är och hur konsekvent du producerar kvalitetsinnehåll. Har du en helt ny sajt tar det längre tid än om du har en etablerad domän med historik.",
+          "Ja, för de flesta företag är kombinationen den mest effektiva strategin. Google Ads ger dig trafik och leads direkt medan SEO byggs upp i bakgrunden. Använd sökorden som leder till bokningar i Google Ads för att välja vilka tjänstesidor du ska förbättra först.",
+          "Kostnaden beror helt på din bransch och konkurrens. Klickpriset kan vara allt från 3 kronor till 300 kronor per klick. För att se meningsfulla resultat bör du räkna med minst 3 000 till 5 000 kronor per månad i annonsbidrag, plus eventuell hanteringsavgift. I högtävlande branscher som juridik eller finans kan budgetarna vara betydligt högre.",
+          "Nej, SEO är inte gratis, men du betalar inte per klick. Du betalar inte direkt för varje besökare, men för att ranka högt krävs investering i tid, kompetens och innehåll. En SEO-byrå tar typiskt 5 000 till 20 000 kronor per månad. Det som gör SEO attraktivt är att du bygger en tillgång som levererar trafik under lång tid. I motsats till annonser som slutar leverera när du stänger av budgeten.",
+          "Ja, Google Ads kan fungera utmärkt för småföretag, men nyckelordet är precision. Fokusera på specifika, relevanta sökord. Begränsa den geografiska spridningen till dit dina kunder faktiskt finns. Och se till att sidan du skickar besökarna till är relevant och konverteringsoptimerad. En välskött kampanj med liten budget slår en slarvigt skött kampanj med stor budget."
         ]
       },
       {
@@ -480,7 +480,7 @@ export const blogPosts = [
   },
   {
     "slug": "lokal-seo",
-    "title": "Lokal SEO 2026 – den kompletta guiden för svenska småföretag",
+    "title": "Så arbetar småföretag med lokal SEO",
     "category": "SEO",
     "categoryKey": "seo",
     "date": "16 maj 2026",
@@ -493,7 +493,7 @@ export const blogPosts = [
       {
         "heading": "Sammanfattning",
         "body": [
-          "Den här guiden ger dig en komplett bild av lokal SEO år 2026. Du lär dig varför lokal sökmotoroptimering är avgörande för platsberoende företag, hur du ställer in och optimerar din Google Business Profile, hur du hittar rätt lokala sökord och – kanske allra viktigast – hur allt hänger ihop i en sammanhållen strategi som faktiskt ger resultat.",
+          "Den här guiden ger dig en komplett bild av lokal SEO år 2026. Du lär dig varför lokal sökmotoroptimering är avgörande för platsberoende företag, hur du ställer in och optimerar din Google Business Profile, hur du hittar rätt lokala sökord och   hur allt hänger ihop i en sammanhållen strategi som faktiskt ger resultat.",
           "av alla Google-sökningar har lokal sökintention",
           "av lokala mobilsökare besöker en butik samma dag",
           "av lokala sökningar leder till ett köp inom 24 timmar"
@@ -501,49 +501,49 @@ export const blogPosts = [
         "bullets": [
           "<a href=\"#vad-ar-lokal-seo\">Vad är lokal SEO?</a>",
           "<a href=\"#varfor-ar-lokal-seo-sa-viktigt-2026\">Varför är lokal SEO så viktigt 2026?</a>",
-          "<a href=\"#google-business-profile-grunden-du-inte-far-missa\">Google Business Profile – grunden du inte får missa</a>",
+          "<a href=\"#google-business-profile-grunden-du-inte-far-missa\">Så fyller du i företagets profil på Google</a>",
           "<a href=\"#hur-hittar-du-ratt-lokala-sokord\">Hur hittar du rätt lokala sökord?</a>",
           "<a href=\"#nap-konsistens-och-lokala-citeringar\">NAP-konsistens och lokala citeringar</a>",
           "<a href=\"#on-page-seo-med-lokal-relevans\">On-page SEO med lokal relevans</a>",
-          "<a href=\"#recensioner-din-starkaste-lokala-signal\">Recensioner – din starkaste lokala signal</a>",
+          "<a href=\"#recensioner-din-starkaste-lokala-signal\">Hur hjälper recensioner lokala kunder?</a>",
           "<a href=\"#lokala-backlinks-och-omnamnanden\">Lokala backlinks och omnämnanden</a>"
         ]
       },
       {
         "heading": "Vad är lokal SEO?",
         "body": [
-          "Lokal SEO – eller lokal sökmotoroptimering som det heter på svenska – handlar om att se till att ditt företag syns i sökresultaten när folk söker efter produkter eller tjänster i ditt geografiska område. Det låter enkelt. Och i grunden är det det. Men att faktiskt göra det rätt är en annan sak.",
-          "Tänk dig att du driver ett VVS-företag i Helsingborg. Varje dag söker troligen hundratals helsingborgare på \"rörmokare helsingborg\", \"VVS-firma nära mig\" och \"akut rörläggare helsingborg\". Om du inte syns på de sökningarna – ja, då existerar du knappt för de potentiella kunderna, oavsett hur duktig du är på jobbet.",
-          "Det är precis det problemet som lokal SEO löser. Det handlar inte om att rankas för diffusa, nationella sökord med skyhög konkurrens. Det handlar om att äga din lokala marknad – att vara det uppenbara valet när grannen ska renovera badrummet eller hitta en bokföringsbyrå i närheten.",
-          "<strong>Lokal SEO vs. \"vanlig\" SEO:</strong> Den viktigaste skillnaden är att Google lägger stor vikt vid <em>var användaren befinner sig</em> och <em>var företaget är lokaliserat</em>. En sökning på \"frisör\" i Malmö och samma sökning i Göteborg ger helt olika resultat – även utan att något ortnamn skrivs in. Det kallas lokal sökintention."
+          "Lokal sökmotoroptimering handlar om att se till att ditt företag syns i sökresultaten när folk söker efter produkter eller tjänster i ditt geografiska område. Det låter enkelt. Och i grunden är det det. Men att faktiskt göra det rätt är en annan sak.",
+          "Tänk dig att du driver ett VVS-företag i Helsingborg. Varje dag söker troligen hundratals helsingborgare på \"rörmokare helsingborg\", \"VVS-firma nära mig\" och \"akut rörläggare helsingborg\". Om du inte syns på de sökningarna, då existerar du knappt för de potentiella kunderna, oavsett hur duktig du är på jobbet.",
+          "Det är precis det problemet som lokal SEO löser. Det handlar inte om att rankas för diffusa, nationella sökord med skyhög konkurrens. Det handlar om att äga din lokala marknad. Att vara det uppenbara valet när grannen ska renovera badrummet eller hitta en bokföringsbyrå i närheten.",
+          "<strong>Lokal SEO vs. \"vanlig\" SEO:</strong> Den viktigaste skillnaden är att Google lägger stor vikt vid <em>var användaren befinner sig</em> och <em>var företaget är lokaliserat</em>. En sökning på \"frisör\" i Malmö och samma sökning i Göteborg ger helt olika resultat, även utan att något ortnamn skrivs in. Det kallas lokal sökintention."
         ]
       },
       {
         "heading": "Varför är lokal SEO så viktigt 2026?",
         "body": [
           "Frågan borde egentligen vara: varför skulle du <em>inte</em> jobba med lokal SEO? Men vi förstår om det känns som ännu ett ord på en lång lista av saker du borde göra digitalt. Låt oss därför göra det konkret.",
-          "Mobilanvändandet har exploderat. Idag söker en stor del av dina kunder efter lokala företag direkt i mobilen – i realtid, när de befinner sig i din stad. De skriver \"plåtslagare härifrån\" eller trycker bara på \"Nära mig\" i Google Maps. Om du inte finns i de resultaten finns du inte alls i deras beslutsprocess.",
+          "Mobilanvändandet har exploderat. Idag söker en stor del av dina kunder efter lokala företag direkt i mobilen direkt, när de befinner sig i din stad. De skriver \"plåtslagare härifrån\" eller trycker bara på \"Nära mig\" i Google Maps. Om du inte finns i de resultaten finns du inte alls i deras beslutsprocess.",
           "Dessutom har röstsök blivit en faktor som ingen kan ignorera. Folk ber Siri och Google Assistant att \"hitta en bilverkstad i närheten\". De frågorna är nästan alltid lokala, och svaren baseras direkt på lokal SEO-data.",
-          "Söktrafiken från lokala kunder är inte bara mer – den är mer värdefull. En person som söker \"rörmokare helsingborg akut\" har en tydlig köpintention. Det är inte nyfikenhet. Det är ett behov som ska lösas. Sådana besökare konverterar långt bättre än generell trafik.",
-          "En annan faktor som ökat lokal SEO:s vikt är att Google fortsätter prioritera lokala svar med sin \"Snack Pack\" – de tre företag som visas med karta högst upp i sökresultaten. Den placeringen syns ovanför de organiska resultaten och stjäl enormt mycket trafik. Mer om Snack Pack senare, men poängen är tydlig: lokal synlighet och organisk synlighet är numera två separata spel du behöver spela."
+          "Söktrafiken från lokala kunder är inte bara mer. Den är mer värdefull. En person som söker \"rörmokare helsingborg akut\" har en tydlig köpintention. Det är inte nyfikenhet. Det är ett behov som ska lösas. Sådana besökare konverterar långt bättre än generell trafik.",
+          "En annan faktor som ökat lokal SEO:s vikt är att Google fortsätter prioritera lokala svar med sin \"Snack Pack\". De tre företag som visas med karta högst upp i sökresultaten. Den placeringen syns ovanför de organiska resultaten och stjäl enormt mycket trafik. Mer om Snack Pack senare, men poängen är tydlig: lokal synlighet och organisk synlighet är numera två separata spel du behöver spela."
         ]
       },
       {
-        "heading": "Google Business Profile – grunden du inte får missa",
+        "heading": "Så fyller du i företagets profil på Google",
         "body": [
-          "Om lokal SEO vore ett hus, är Google Business Profile (GBP) – som förut hette Google My Business – grunden som allt vilar på. Utan en väloptimerad GBP-profil kan du glömma att synas i Snack Pack eller på Google Maps. Det är helt enkelt inte möjligt.",
+          "Börja med att se över din företagsprofil på Google (GBP). Utan en väloptimerad GBP-profil kan du glömma att synas i Snack Pack eller på Google Maps. Det är helt enkelt inte möjligt.",
           "Det bra nyheten? Det är gratis. Det lite jobbiga? Många svenska småföretagare har skapat en profil och sedan aldrig rört den igen. Eller, ännu vanligare, skapade Google automatiskt en profil åt dem som de inte ens vet om.",
           "<strong>Så ställer du in din GBP ordentligt</strong>",
           "<strong>Kräv din profil.</strong> Sök på ditt företagsnamn på Google Maps. Finns det en profil som inte är verifierad? Kräv den. Om du aldrig haft någon, skapa en ny på <em>business.google.com</em>.",
-          "<strong>Verifiera med kod via post.</strong> Google skickar ett vykort till din adress med en verifieringskod. Det tar 1–2 veckor men är ett nödvändigt steg för att din profil ska rankas.",
-          "<strong>Fyll i allt – och mena det.</strong> Kategori, adress, telefonnummer, hemsida, öppettider. Hoppa inte över fälten. Varje tomt fält är en förlorad signal till Google.",
+          "<strong>Verifiera med kod via post.</strong> Google skickar ett vykort till din adress med en verifieringskod. Det tar 1 till 2 veckor men är ett nödvändigt steg för att din profil ska rankas.",
+          "<strong>Fyll i de uppgifter som gäller er.</strong> Kategori, adress, telefonnummer, hemsida, öppettider. Hoppa inte över fälten. Varje tomt fält är en förlorad signal till Google.",
           "<strong>Välj rätt primärkategori.</strong> Det är den viktigaste signalen. \"Rörmokare\" slår \"VVS-montör\" om det är vad kunderna söker på.",
           "<strong>Ladda upp bilder regelbundet.</strong> Profiler med bilder får fler klick. Enkelt som det. Lägg upp bilder på lokalen, teamet, färdiga projekt och logotypen."
         ],
         "bullets": [
           "<strong>Kräv din profil.</strong> Sök på ditt företagsnamn på Google Maps. Finns det en profil som inte är verifierad? Kräv den. Om du aldrig haft någon, skapa en ny på <em>business.google.com</em>.",
-          "<strong>Verifiera med kod via post.</strong> Google skickar ett vykort till din adress med en verifieringskod. Det tar 1–2 veckor men är ett nödvändigt steg för att din profil ska rankas.",
-          "<strong>Fyll i allt – och mena det.</strong> Kategori, adress, telefonnummer, hemsida, öppettider. Hoppa inte över fälten. Varje tomt fält är en förlorad signal till Google.",
+          "<strong>Verifiera med kod via post.</strong> Google skickar ett vykort till din adress med en verifieringskod. Det tar 1 till 2 veckor men är ett nödvändigt steg för att din profil ska rankas.",
+          "<strong>Fyll i de uppgifter som gäller er.</strong> Kategori, adress, telefonnummer, hemsida, öppettider. Hoppa inte över fälten. Varje tomt fält är en förlorad signal till Google.",
           "<strong>Välj rätt primärkategori.</strong> Det är den viktigaste signalen. \"Rörmokare\" slår \"VVS-montör\" om det är vad kunderna söker på.",
           "<strong>Ladda upp bilder regelbundet.</strong> Profiler med bilder får fler klick. Enkelt som det. Lägg upp bilder på lokalen, teamet, färdiga projekt och logotypen.",
           "<strong>Publicera Google-inlägg.</strong> Ja, din GBP-profil har en bloggfunktion. Använd den för erbjudanden, nyheter och säsongsanpassat innehåll. Det visar Google att profilen är aktiv."
@@ -552,25 +552,25 @@ export const blogPosts = [
       {
         "heading": "Hur hittar du rätt lokala sökord?",
         "body": [
-          "Sökord är kärnan i all SEO, och lokal SEO är inget undantag. Men metoden skiljer sig lite från vanlig sökordsanalys. Det handlar om att kombinera det du erbjuder med den plats du verkar på – det som inom lokal SEO kallas <em>Service in Location</em> (SiL).",
+          "Sökord är kärnan i all SEO, och lokal SEO är inget undantag. Men metoden skiljer sig lite från vanlig sökordsanalys. Det handlar om att kombinera det du erbjuder med den plats du verkar på. Det som inom lokal SEO kallas <em>Service in Location</em> (SiL).",
           "Konkret: om du är städfirma i Lund blir dina primära sökord saker som \"städfirma lund\", \"städhjälp lund\", \"hemstädning lund\" och \"kontorsstädning lund\". Men du ska inte sluta där.",
           "<strong>Tre lager av lokala sökord</strong>",
-          "<strong>Lager 1 – Stad + tjänst:</strong> Det uppenbara. \"Elektriker helsingborg\", \"bokföring malmö\". Hög konkurrens men hög sökvolym.",
-          "<strong>Lager 2 – Stadsdel eller grannkommun:</strong> \"Elektriker västra hamnen\", \"bokföring staffanstorp\". Lägre konkurrens och ofta mer köpklar publik.",
-          "<strong>Lager 3 – Frågesökningar:</strong> \"Vad kostar en elektriker i helsingborg?\", \"bästa VVS-firma i norra skåne\". Dessa funkar utmärkt som blogginnehåll och FAQ-sektioner.",
+          "<strong>Tjänst och ort:</strong> Det uppenbara. \"Elektriker helsingborg\", \"bokföring malmö\". Hög konkurrens men hög sökvolym.",
+          "<strong>Stadsdel eller grannkommun:</strong> \"Elektriker västra hamnen\", \"bokföring staffanstorp\". Lägre konkurrens och ofta mer köpklar publik.",
+          "<strong>Frågor från kunder:</strong> \"Vad kostar en elektriker i helsingborg?\", \"bästa VVS-firma i norra skåne\". Dessa funkar utmärkt som blogginnehåll och FAQ-sektioner.",
           "<strong>Verktyg att använda:</strong> Googles egna Sökordsplaneraren (gratis), Ahrefs, SEMrush och Ubersuggest är bra startpunkter. Men glöm inte det allra enklaste verktyget: skriv in ditt sökord i Google och titta noga på vad som föreslås i autocomplete och i sektionen \"Folk söker även på\". Där bor guldkornen."
         ]
       },
       {
         "heading": "NAP-konsistens och lokala citeringar",
         "body": [
-          "NAP är en förkortning för Name, Address, Phone – på svenska: namn, adress och telefonnummer. Idén är lika enkel som den är viktig: din information måste vara exakt identisk överallt den förekommer på nätet.",
-          "Det spelar ingen roll om skillnaden är liten. Om din hemsida säger \"O D Krooks gata 25\" och din Facebook-sida säger \"ODKrooks gata 25\" ser Google det som en inkonsekvens. Multiplicera det med dussintals sajter – Eniro, Hitta, Ratsit, branschregister, din Google Business Profile – och du förstår varför det snabbt blir en röra som urholkar ditt förtroende hos Google.",
-          "En <em>citering</em> (citation på engelska) är varje gång ditt företagsnamn, adress och telefonnummer nämns online – oavsett om det finns en länk till din sajt eller inte. Varje citering på en trovärdig källa är en signal till Google: det här företaget är legitimt och verkar på den här platsen."
+          "NAP är en förkortning för Name, Address, Phone. På svenska: namn, adress och telefonnummer. Idén är lika enkel som den är viktig: din information måste vara exakt identisk överallt den förekommer på nätet.",
+          "Det spelar ingen roll om skillnaden är liten. Om din hemsida säger \"O D Krooks gata 25\" och din Facebook-sida säger \"ODKrooks gata 25\" ser Google det som en inkonsekvens. Jämför därför uppgifterna på er webbplats med dem som visas i företagsprofilen och i de kataloger där kunderna hittar er.",
+          "En <em>citering</em> (citation på engelska) är varje gång ditt företagsnamn, adress och telefonnummer nämns online, oavsett om det finns en länk till din sajt eller inte. Varje citering på en trovärdig källa är en signal till Google: det här företaget är legitimt och verkar på den här platsen."
         ],
         "bullets": [
           "Sätt upp profiler på Eniro, Hitta.se, Gula sidorna och Ratsit",
-          "Kontrollera att din NAP är identisk på alla ställen – inklusive din hemsida",
+          "Kontrollera att din NAP är identisk på alla ställen, inklusive din hemsida",
           "Lägg till dig på branschspecifika register i din sektor",
           "Registrera dig i lokala handelskammarregister och kommunala företagsregister",
           "Säkerställ att Facebook, LinkedIn och Instagram har exakt samma adressuppgifter"
@@ -579,31 +579,31 @@ export const blogPosts = [
       {
         "heading": "On-page SEO med lokal relevans",
         "body": [
-          "Din hemsida behöver berätta för Google inte bara vad du gör – utan också var du gör det. Det är grundtanken bakom lokalt inriktad on-page SEO.",
+          "Din hemsida behöver berätta för Google inte bara vad du gör utan också var du gör det. Det är grundtanken bakom lokalt inriktad on-page SEO.",
           "Många svenska småföretagare har en hemsida som är befriad från varje spår av geografisk information. Det blir lite som en visitkort utan adress. Snyggt kanske, men inte speciellt användbart.",
-          "<strong>Title-tagg och meta-beskrivning:</strong> Inkludera ortnamnet naturligt. \"Rörmokare i Helsingborg – Snabb & Pålitlig VVS-service | Företagsnamn\" är tusen gånger bättre än \"Välkommen till vår hemsida\".",
+          "<strong>Title-tagg och meta-beskrivning:</strong> Inkludera ortnamnet naturligt. \"Rörmokare i Helsingborg. Snabb & Pålitlig VVS-service | Företagsnamn\" är tusen gånger bättre än \"Välkommen till vår hemsida\".",
           "<strong>H1-rubriken:</strong> Platsen bör finnas i din H1. Inte i varje mening, men det ska vara tydligt var du verkar.",
           "<strong>Lokalt innehåll i brödtexten:</strong> Skriv om din ort, referera till lokala projekt, nämna stadsdelar du jobbar i. Det kan kännas onaturligt i början, men det är exakt de signalerna Google värderar.",
           "<strong>Schema markup för lokalt företag:</strong> LocalBusiness-schema är ett sätt att koda din NAP-information direkt i sidans kod, maskinläsbart för Google. Det är inte jättesvårt att lägga till och det ger tydliga lokal-signaler.",
           "<strong>Inbäddad Google Maps-karta:</strong> Ha med en Google Maps-inbäddning på din kontakt- eller om-sida. Det är en liten detalj, men den stärker kopplingen mellan din hemsida och din GBP-profil.",
-          "Jobbar du i flera städer? Skapa en separat undersida för varje ort du betjänar, med unikt innehåll anpassat för den platsen. Undvik att kopiera samma text med bara ortnamnet ändrat – det kallas duplicerat innehåll och skadar snarare än hjälper."
+          "Jobbar du i flera städer? Skapa en separat undersida för varje ort du betjänar, med unikt innehåll anpassat för den platsen. Undvik att kopiera samma text med bara ortnamnet ändrat. Det kallas duplicerat innehåll och skadar snarare än hjälper."
         ]
       },
       {
-        "heading": "Recensioner – din starkaste lokala signal",
+        "heading": "Hur hjälper recensioner lokala kunder?",
         "body": [
-          "Om du bara gör <em>en</em> sak för din lokala SEO efter att ha läst den här artikeln, bör det vara att aktivt börja samla in Google-recensioner. Inget annat enskilt insats ger så mycket tillbaka – både för SEO och för din trovärdighet hos nya kunder.",
-          "Google mäter tre saker när det gäller recensioner: <strong>antal</strong>, <strong>betyg</strong> och <strong>frekvens</strong>. En profil med 80 recensioner och 4,7 i snitt slår nästan alltid en med 10 recensioner och 5,0 – för Google tolkar många recensioner som ett tecken på att du faktiskt är ett aktivt, välbesökt företag.",
+          "Om du bara gör <em>en</em> sak för din lokala SEO efter att ha läst den här artikeln, bör det vara att aktivt börja samla in Google-recensioner. Inget annat enskilt insats ger så mycket tillbaka. Både för SEO och för din trovärdighet hos nya kunder.",
+          "Google mäter tre saker när det gäller recensioner: <strong>antal</strong>, <strong>betyg</strong> och <strong>frekvens</strong>. En profil med 80 recensioner och 4,7 i snitt slår nästan alltid en med 10 recensioner och 5,0, för Google tolkar många recensioner som ett tecken på att du faktiskt är ett aktivt, välbesökt företag.",
           "<strong>Hur ber du om recensioner?</strong>",
-          "Det behöver inte vara krångligt. Skapa en direktlänk till din GBP-recensionssida och dela den med kunder efter avslutat jobb – via SMS, mejl eller på en lapp du lämnar kvar. Formulera en kort, naturlig text som \"Vi vore tacksamma om du kunde ta 30 sekunder och lämna oss ett omdöme på Google – det hjälper oss enormt.\"",
-          "Det fungerar. De flesta nöjda kunder vill gärna hjälpa – de behöver bara en enkel uppmaning och en direkt länk.",
-          "<strong>Viktigt:</strong> Köp aldrig recensioner och be inte vänner och familj att recensera dig om de inte är genuina kunder. Google är bra på att filtrera bort falska omdömen, och konsekvenserna om du åker fast kan vara allvarliga. Spela långt – bygg dina recensioner organiskt."
+          "Det behöver inte vara krångligt. Skapa en direktlänk till din GBP-recensionssida och dela den med kunder efter avslutat jobb, via SMS, mejl eller på en lapp du lämnar kvar. Formulera en kort, naturlig text som \"Vi vore tacksamma om du kunde ta 30 sekunder och lämna oss ett omdöme på Google. Det hjälper oss enormt.\"",
+          "Det fungerar. De flesta nöjda kunder vill gärna hjälpa. De behöver bara en enkel uppmaning och en direkt länk.",
+          "<strong>Viktigt:</strong> Köp aldrig recensioner och be inte vänner och familj att recensera dig om de inte är genuina kunder. Google är bra på att filtrera bort falska omdömen, och konsekvenserna om du åker fast kan vara allvarliga. Spela långt. Bygg dina recensioner organiskt."
         ]
       },
       {
         "heading": "Lokala backlinks och omnämnanden",
         "body": [
-          "Backlinks – alltså externa sajter som länkar till din hemsida – är en fundamental rankingfaktor i all SEO. I lokal SEO är <em>lokala</em> backlinks extra värdefulla. En länk från din kommuns hemsida, den lokala handelskammaren, ett lokalt nyhetsflöde eller en välbesökt regional blogg är guldvärda.",
+          "Länkar från andra webbplatser kan hjälpa kunder att hitta dig. I lokal SEO är <em>lokala</em> backlinks extra värdefulla. En länk från din kommuns hemsida, den lokala handelskammaren, ett lokalt nyhetsflöde eller en välbesökt regional blogg är guldvärda.",
           "Tänk på det: om femton lokalt etablerade sajter pekar på ditt företag, ger det Google en väldigt tydlig signal om att du är en del av det lokala näringslivet. Det är trovärdighet i siffror.",
           "<strong>Vägar till lokala backlinks</strong>",
           "<strong>Gå med i lokala organisationer:</strong> Handelskammare, företagarföreningar, branschorganisationer. De flesta har en lista med memberföretag med länk till hemsidan.",
@@ -615,37 +615,37 @@ export const blogPosts = [
       {
         "heading": "Snack Pack och Google Maps",
         "body": [
-          "Snack Pack är det populära smeknamnet på de tre företag som visas högst upp i Googles lokala sökresultat – ovanför de organiska resultaten – kompletterade med en karta. Att hamna i den rutan är i många fall viktigare än att rankas etta organiskt. Den syns mer, den upplevs som mer trovärdig och den stjäl en oproportionerligt stor del av klicken.",
+          "Snack Pack är det populära smeknamnet på de tre företag som visas högst upp i Googles lokala sökresultat, ovanför de organiska resultaten, kompletterade med en karta. Att hamna i den rutan är i många fall viktigare än att rankas etta organiskt. Den syns mer, den upplevs som mer trovärdig och den stjäl en oproportionerligt stor del av klicken.",
           "Vad avgör om du hamnar i Snack Pack? Tre övergripande faktorer:",
           "<strong>Relevans:</strong> Matchar ditt företag det som söks på? Det styrs av din GBP-kategori, ditt innehåll och dina sökord.",
           "<strong>Avstånd:</strong> Hur nära befinner sig sökaren i förhållande till ditt företag? Det kan du inte direkt påverka, men du kan se till att din adressdata är korrekt.",
           "<strong>Prominens:</strong> Hur välkänt och trovärdigt är ditt företag online? Det påverkas av recensioner, backlinks, citeringar och den generella auktoriteten på din sajt.",
-          "Ha som vana att regelbundet uppdatera din GBP med bilder, inlägg och svar på Q&A-frågor som dyker upp. Google Maps mäter aktivitet – en profil som ser ut att ha legat i dvala i tre år rankas sämre än en som uppdateras löpande."
+          "Ha som vana att regelbundet uppdatera din GBP med bilder, inlägg och svar på Q&A-frågor som dyker upp. Google Maps mäter aktivitet. En profil som ser ut att ha legat i dvala i tre år rankas sämre än en som uppdateras löpande."
         ]
       },
       {
         "heading": "Vanliga misstag med lokal SEO",
         "body": [
-          "Vi har sett ett och annat hos de svenska småföretag vi jobbar med. Här är de vanligaste fällorna – och hur du undviker dem.",
+          "Vi har sett ett och annat hos de svenska småföretag vi jobbar med. Här är de vanligaste fällorna och hur du undviker dem.",
           "<strong>Fällan 1: Inkonsekventa uppgifter</strong>",
           "Som vi gick igenom under NAP-avsnittet är det här ett av de enklaste misstagen att göra och ett av de svåraste att hitta. Gör en genomsökning av alla ställen ditt företag är omnämnt och se till att namn, adress och telefonnummer är pixelperfekt identiska överallt.",
           "<strong>Fällan 2: En övergiven GBP-profil</strong>",
-          "Att skapa en profil och sedan låta den samla digitalt damm är nästan sämre än att inte ha någon alls, eftersom profilen kan ge dålig information till kunder. Sätt en återkommande påminnelse i kalendern – en gång i månaden – att checka din GBP, uppdatera eventuell info och publicera ett inlägg.",
+          "Att skapa en profil och sedan låta den samla digitalt damm är nästan sämre än att inte ha någon alls, eftersom profilen kan ge dålig information till kunder. Sätt en återkommande påminnelse i kalendern en gång i månaden att checka din GBP, uppdatera eventuell info och publicera ett inlägg.",
           "<strong>Fällan 3: Ignorera mobilanvändarna</strong>",
-          "En majoritet av lokala sökningar sker på mobil. Om din hemsida laddar långsamt, är svår att navigera på en liten skärm eller har text som kräver inzoomning – tappar du kunder direkt. Teknisk mobilanpassning är inte ett \"nice to have\" i lokal SEO. Det är ett krav.",
+          "En majoritet av lokala sökningar sker på mobil. Om din hemsida laddar långsamt, är svår att navigera på en liten skärm eller har text som kräver inzoomning tappar du kunder direkt. Teknisk mobilanpassning är inte ett \"nice to have\" i lokal SEO. Det är ett krav.",
           "<strong>Fällan 4: Inga lokala landningssidor</strong>"
         ]
       },
       {
         "heading": "Snabbchecklista: kom igång med lokal SEO nu",
         "body": [
-          "Att läsa om lokal SEO är en sak. Att faktiskt göra något är en annan. Här är en konkret lista på vad du kan börja med – sorterad från enklast till mer avancerat.",
+          "Att läsa om lokal SEO är en sak. Att faktiskt göra något är en annan. Här är en konkret lista på vad du kan börja med. Sorterad från enklast till mer avancerat.",
           "Det är inte en lista du kryssar av på en fredag förmiddag. Det är en process du jobbar med löpande. Men varje punkt du bockar av är ett steg närmre att dominera din lokala marknad på Google.",
-          "Och vet du vad? Det är faktiskt möjligt för ett litet företag att slå stora bolag på lokal SEO. De stora har budget men de saknar ofta den autentiska, lokala närvaron som Google faktiskt belönar. Det är din fördel – nyttja den."
+          "Och vet du vad? Det är faktiskt möjligt för ett litet företag att slå stora bolag på lokal SEO. De stora har budget men de saknar ofta den autentiska, lokala närvaron som Google faktiskt belönar. Det är din fördel. Nyttja den."
         ],
         "bullets": [
           "Kräv och verifiera din Google Business Profile",
-          "Fyll i alla fält i GBP – kategori, öppettider, telefon, hemsida och beskrivning",
+          "Fyll i alla fält i GBP. Kategori, öppettider, telefon, hemsida och beskrivning",
           "Ladda upp minst 10 bilder av hög kvalitet",
           "Be dina fem nöjdaste kunder om en Google-recension",
           "Kontrollera att din NAP är identisk på hemsida, GBP, Eniro och Facebook",
@@ -951,12 +951,12 @@ export const blogPosts = [
   },
   {
     "slug": "google-ads-budstrategier",
-    "title": "Google Ads budstrategier – vilken är rätt för dig?",
+    "title": "Vilken budstrategi passar dig i Google Ads?",
     "category": "Google Ads",
     "categoryKey": "google-ads",
     "date": "19 apr 2026",
     "readingTime": "13 min l&auml;sning",
-    "excerpt": "Lär dig allt om Google Ads budstrategier – från manuell CPC till smart bidding och Target ROAS. Vi reder ut vilken strategi som passar just ditt företag och hur du undviker de vanligaste misstagen.",
+    "excerpt": "Jämför budstrategier i Google Ads, från manuell CPC till smart bidding och Target ROAS. Vi reder ut vilken strategi som passar just ditt företag och hur du undviker de vanligaste misstagen.",
     "coverStyle": "ads",
     "icon": "pulse",
     "featured": false,
@@ -964,54 +964,54 @@ export const blogPosts = [
       {
         "heading": "Vad är en budstrategi egentligen?",
         "body": [
-          "Innan vi dyker ner i de olika alternativen, låt oss sätta fingret på vad en budstrategi faktiskt är – och varför det spelar så stor roll.",
-          "Varje gång någon googlar ett sökord som matchar dina kampanjer sker en auktion i realtid. På bråkdelar av en sekund tävlar du mot konkurrenter om annonsplatsen. Google avgör vem som syns baserat på en kombination av ditt bud, din annonss relevans och en kvalitetsbedömning. Din budstrategi är den regel du ger Google för hur aggressivt – och på vilket sätt – du ska delta i den auktionen.",
+          "Innan vi dyker ner i de olika alternativen, låt oss sätta fingret på vad en budstrategi faktiskt är och varför det spelar så stor roll.",
+          "Varje gång någon googlar ett sökord som matchar dina kampanjer sker en auktion i realtid. På bråkdelar av en sekund tävlar du mot konkurrenter om annonsplatsen. Google avgör vem som syns baserat på en kombination av ditt bud, din annonss relevans och en kvalitetsbedömning. Din budstrategi är den regel du ger Google för hur aggressivt och på vilket sätt du ska delta i den auktionen.",
           "Väljer du fel strategi för din situation riskerar du antingen att slösa bort budget på klick som aldrig konverterar, eller att vara för försiktig och missa kunder som faktiskt letar efter det du säljer.",
-          "Din budstrategi talar om för Google <strong>vad du vill optimera för</strong> – klick, konverteringar, intäkter eller synlighet. Rätt val beror på ditt mål, din budget och hur mycket konverteringsdata du samlat in."
+          "Din budstrategi talar om för Google <strong>vad du vill optimera för</strong>. Klick, konverteringar, intäkter eller synlighet. Rätt val beror på ditt mål, din budget och hur mycket konverteringsdata du samlat in."
         ]
       },
       {
-        "heading": "1. Manuell CPC – den klassiska kontrollen",
+        "heading": "1. När du vill sätta klickbudet själv",
         "body": [
           "Manuell CPC (Cost Per Click) är den ursprungliga budstrategin. Du sätter själv ett maximalt klickpris per sökord och annonsgrupp. Inget mer, inget mindre.",
           "Det låter enkelt, och på pappret är det det. Men i praktiken kräver det att du aktivt håller koll på hur varje sökord presterar och justerar bud baserat på tid på dygnet, enhet, geografi och konkurrensläge. Det är tidskrävande och kräver erfarenhet.",
           "Manuell CPC är ett naturligt startläge för nya konton som ännu inte samlat konverteringsdata. Det är också rätt val om du driver ett konto med väldigt liten budget och vill ha full kontroll över varje krona som spenderas.",
-          "Google har börjat fasa ut manuell CPC i vissa kampanjtyper. För Performance Max och Shopping finns den inte längre som renodlat alternativ. Det är fortfarande aktuellt för sökkampanjer – men trenden går mot automatisering."
+          "Google har börjat fasa ut manuell CPC i vissa kampanjtyper. För Performance Max och Shopping finns den inte längre som renodlat alternativ. Det är fortfarande aktuellt för sökkampanjer, men trenden går mot automatisering."
         ]
       },
       {
-        "heading": "2. Enhanced CPC – lite hjälp utan att ge upp kontrollen",
+        "heading": "2. Så fungerade Enhanced CPC",
         "body": [
-          "Enhanced CPC, eller förbättrad CPC, är ett mellanting. Du sätter grundbuden manuellt men tillåter Google att automatiskt höja budet om systemet bedömer att en sökning är mer sannolikt att leda till en konvertering – och sänka det om sannolikheten är lägre.",
-          "Det är som att ha en erfaren kollega som viskar i örat: \"Den här sökningen ser lovande ut, lägg på lite extra.\" Och ibland stämmer det. Google har tillgång till signaler du inte kan se – enhetstyp, tid, plats, sökhistorik och mycket mer.",
+          "Enhanced CPC, eller förbättrad CPC, är ett mellanting. Du sätter grundbuden manuellt men tillåter Google att automatiskt höja budet om systemet bedömer att en sökning är mer sannolikt att leda till en konvertering och sänka det om sannolikheten är lägre.",
+          "Det är som att ha en erfaren kollega som viskar i örat: \"Den här sökningen ser lovande ut, lägg på lite extra.\" Och ibland stämmer det. Google har tillgång till signaler du inte kan se. Enhetstyp, tid, plats, sökhistorik och mycket mer.",
           "Enhanced CPC förlitar sig på att du har satt vettiga grundbud. Är dina manuella bud för låga eller för höga från start hjälper inte justeringarna. Och utan tillräcklig konverteringsdata har Google svårt att avgöra var det faktiskt är värt att öka budet."
         ]
       },
       {
-        "heading": "3. Maximera klick – mer trafik, lägre friktion",
+        "heading": "3. Så fungerar Maximera klick",
         "body": [
           "Maximera klick gör precis vad namnet antyder: Google försöker få så många klick som möjligt inom din dagsbudget. Inget fokus på konverteringar, inget fokus på vem som klickar. Bara volym.",
           "Det är den enklaste automatiserade strategin och kräver noll konverteringsdata. Det gör den populär för nya konton, produktlanseringar eller situationer där du primärt vill driva trafik till en ny landningssida.",
-          "Maximera klick är som att öppna dörren på vid gavel och hoppas att de som kommer in är rätt personer. Bra för att testa vatten – men inte en långsiktig strategi för den som vill se konverteringar.",
+          "Maximera klick är som att öppna dörren på vid gavel och hoppas att de som kommer in är rätt personer. Bra för att prova sig fram, men inte en långsiktig strategi för den som vill se konverteringar.",
           "<strong>Var försiktig med låg budget</strong>",
-          "Om din dagsbudget är låg kan Google prioritera de billigaste klicken – och de billigaste klicken är inte alltid de mest relevanta. Du kan snabbt sluta upp med trafik från vaga sökningar. Lägg in ett takpris per klick om du kör den här strategin."
+          "Om din dagsbudget är låg kan Google prioritera de billigaste klicken och de billigaste klicken är inte alltid de mest relevanta. Du kan snabbt sluta upp med trafik från vaga sökningar. Lägg in ett takpris per klick om du kör den här strategin."
         ]
       },
       {
-        "heading": "4. Mål-CPA – betala för konverteringar, inte klick",
+        "heading": "4. Så sätter du ett mål för kostnaden per konvertering",
         "body": [
-          "Mål-CPA (Target CPA) innebär att du talar om för Google hur mycket du är villig att betala per konvertering – och sedan låter algoritmerna sköta resten.",
+          "Mål-CPA (Target CPA) innebär att du talar om för Google hur mycket du är villig att betala per konvertering och sedan låter algoritmerna sköta resten.",
           "Google justerar buden i realtid baserat på sannolikheten att en specifik sökning leder till konvertering. Hög sannolikhet = högt bud. Låg sannolikhet = lågt eller inget bud alls. Det låter nästan för bra för att vara sant. Och ibland är det det.",
-          "Mål-CPA fungerar bara bra om du har tillräcklig konverteringsdata. Google rekommenderar minst <strong>30–50 konverteringar per månad</strong> i kampanjen för att algoritmen ska ha underlag att jobba med. Kör du mål-CPA på ett konto med 3 konverteringar i månaden kommer du att bli besviken.",
-          "Starta med ett mål-CPA som är <strong>20–30% högre</strong> än ditt faktiska mål. Det ger algoritmen spelrum att samla data utan att strypas. Justera nedåt successivt när konverteringsvolymen är stabil."
+          "Mål-CPA fungerar bara bra om du har tillräcklig konverteringsdata. Google rekommenderar minst <strong>30 till 50 konverteringar per månad</strong> i kampanjen för att algoritmen ska ha underlag att jobba med. Kör du mål-CPA på ett konto med 3 konverteringar i månaden kommer du att bli besviken.",
+          "Starta med ett mål-CPA som är <strong>20 till 30% högre</strong> än ditt faktiska mål. Det ger algoritmen spelrum att samla data utan att strypas. Justera nedåt successivt när konverteringsvolymen är stabil."
         ]
       },
       {
-        "heading": "5. Mål-ROAS – för dig som räknar på avkastning",
+        "heading": "5. När passar mål-ROAS?",
         "body": [
-          "Mål-ROAS (Target Return on Ad Spend) är e-handlarens bästa vän – om det används rätt. Istället för att optimera för antal konverteringar optimerar den för <em>värdet</em> av konverteringarna relativt annonsspendingen.",
-          "Du anger exempelvis ett mål-ROAS på 500% – vilket innebär att du vill få tillbaka fem kronor för varje krona du lägger på annonser. Google försöker sedan optimera buden för att nå det målet.",
-          "Om du säljer produkter med väldigt olika marginal – kanske strumpor för 99 kr och skor för 1 499 kr – vill du att Google ska satsa mer på att sälja skorna. Mål-ROAS gör just det, förutsatt att du skickar korrekt konverteringsvärde i din spårning."
+          "Mål-ROAS (Target Return on Ad Spend) är e-handlarens bästa vän, om det används rätt. Istället för att optimera för antal konverteringar optimerar den för <em>värdet</em> av konverteringarna relativt annonsspendingen.",
+          "Du anger exempelvis ett mål-ROAS på 500%, vilket innebär att du vill få tillbaka fem kronor för varje krona du lägger på annonser. Google försöker sedan optimera buden för att nå det målet.",
+          "Om du säljer produkter med väldigt olika marginal, kanske strumpor för 99 kr och skor för 1 499 kr, vill du att Google ska satsa mer på att sälja skorna. Mål-ROAS gör just det, förutsatt att du skickar korrekt konverteringsvärde i din spårning."
         ],
         "bullets": [
           "Strategi - Optimerar för - Kräver data? - Passar för - Svårighetsgrad",
@@ -1025,29 +1025,29 @@ export const blogPosts = [
         ]
       },
       {
-        "heading": "6. Maximera konverteringar – volym framför allt",
+        "heading": "6. När du vill maximera antalet konverteringar",
         "body": [
-          "Maximera konverteringar liknar mål-CPA men med en viktig skillnad: du sätter inget specifikt CPA-mål. Du säger i princip: \"Jag vill ha så många konverteringar som möjligt – använd hela budgeten.\"",
+          "Maximera konverteringar liknar mål-CPA men med en viktig skillnad: du sätter inget specifikt CPA-mål. Du säger i princip: \"Jag vill ha så många konverteringar som möjligt. Använd hela budgeten.\"",
           "Det kan vara ett utmärkt val när du precis nått tillräcklig konverteringsvolym för att gå från manuell styrning till smart bidding, men ännu inte har data nog för ett precist mål-CPA. Det är en bra träningsstrategi för algoritmerna.",
           "<strong>Rätt mellansteg i din strategi</strong>",
           "Många framgångsrika Google Ads-konton använder maximera konverteringar som mellansteg. Man startar med maximera klick för att samla trafik, byter sedan till maximera konverteringar för att samla konverteringsdata, och går slutligen över till mål-CPA eller mål-ROAS när siffrorna är tillräckligt stabila."
         ]
       },
       {
-        "heading": "7. Portföljbudstrategier – för den som skalat upp",
+        "heading": "7. Gemensamma budstrategier för flera kampanjer",
         "body": [
-          "En portföljbudstrategi i Google Ads är precis vad det låter som – du samlar flera kampanjer under en och samma budstrategi. Istället för att varje kampanj optimerar för sig själv delar de på data och algoritmerna får ett bredare underlag.",
-          "Det är riktigt kraftfullt när enskilda kampanjer inte genererar tillräckligt med konverteringsdata var för sig. Säg att du har fyra sökkampanjer som var och en ger 10 konverteringar per månad. Separat är det för lite. Samlade i en portfölj ger de 40 konverteringar – och plötsligt har du ett fungerande smart bidding-upplägg.",
-          "Branschexperter har beskrivit portföljbudstrategier som \"den nya manuella budgivningen\" – och det stämmer bra. Det är här du numera styr och justerar din Smart Bidding på ett effektivt sätt när du hanterar flera kampanjer mot liknande mål.",
-          "💡 Portföljstrategier – en underskattad funktion"
+          "En portföljbudstrategi i Google Ads är precis vad det låter som. Du samlar flera kampanjer under en och samma budstrategi. Istället för att varje kampanj optimerar för sig själv delar de på data och algoritmerna får ett bredare underlag.",
+          "Det är riktigt kraftfullt när enskilda kampanjer inte genererar tillräckligt med konverteringsdata var för sig. Säg att du har fyra sökkampanjer som var och en ger 10 konverteringar per månad. Separat är det för lite. Samlade i en portfölj ger de 40 konverteringar och plötsligt har du ett fungerande smart bidding-upplägg.",
+          "Branschexperter har beskrivit portföljbudstrategier som \"den nya manuella budgivningen\" och det stämmer bra. Det är här du numera styr och justerar din Smart Bidding på ett effektivt sätt när du hanterar flera kampanjer mot liknande mål.",
+          "Så fungerar portföljstrategier"
         ]
       },
       {
-        "heading": "8. Mål-impressionsandel – för varumärket, inte direkt för ROI",
+        "heading": "8. När andelen visningar är viktigast",
         "body": [
-          "Mål-impressionsandel (Target Impression Share) är lite annorlunda än de andra. Här optimerar du inte för klick eller konverteringar – du optimerar för hur ofta din annons <em>syns</em>.",
+          "Mål-impressionsandel (Target Impression Share) är lite annorlunda än de andra. Här optimerar du inte för klick eller konverteringar. Du optimerar för hur ofta din annons <em>syns</em>.",
           "Du kan till exempel säga: \"Jag vill synas i 90% av auktionerna för mina sökord, och helst längst upp på sidan.\" Google justerar buden för att nå det målet.",
-          "Det här är en strategi för <strong>varumärkeskampanjer</strong> – när du vill dominera sökresultaten för ditt eget företagsnamn eller ett viktigt brandsökord. Det är däremot sällan rätt val för konverteringsdrivna kampanjer, eftersom du betalar för synlighet snarare än för utfall."
+          "Det här är en strategi för <strong>varumärkeskampanjer</strong>, när du vill dominera sökresultaten för ditt eget företagsnamn eller ett viktigt brandsökord. Det är däremot sällan rätt val för konverteringsdrivna kampanjer, eftersom du betalar för synlighet snarare än för utfall."
         ]
       },
       {
@@ -1055,59 +1055,59 @@ export const blogPosts = [
         "body": [
           "Nu har vi gått igenom alla viktiga strategier. Men hur avgör du vilken som passar just ditt konto? Det handlar om tre saker:",
           "<strong>Hur mogna är dina kampanjer?</strong>",
-          "Nya konton utan konverteringsdata bör starta med manuell CPC eller maximera klick. Smart bidding kräver data för att fungera – kör du mål-CPA från dag ett på ett tomt konto spenderar du pengar utan att få tillbaka något vettigt.",
-          "Trafik? Maximera klick. Leads till ett visst pris? Mål-CPA. E-handel med intäktsfokus? Mål-ROAS. Dominera varumärkessökningar? Impressionsandel. Det finns inget universellt rätt svar – det beror helt på ditt affärsmål.",
+          "Nya konton utan konverteringsdata bör starta med manuell CPC eller maximera klick. Smart bidding kräver data för att fungera. Kör du mål-CPA från dag ett på ett tomt konto spenderar du pengar utan att få tillbaka något vettigt.",
+          "Trafik? Maximera klick. Leads till ett visst pris? Mål-CPA. E-handel med intäktsfokus? Mål-ROAS. Dominera varumärkessökningar? Impressionsandel. Det finns inget universellt rätt svar. Det beror helt på ditt affärsmål.",
           "<strong>Hur stor är din budget och konverteringsvolym?</strong>",
           "Smart bidding fungerar sämre på låg budget och lite data. Har du en dagsbudget på 50 kr och 2 konverteringar i månaden är manuell CPC sannolikt bättre än mål-CPA. Har du en dagsbudget på 2 000 kr och 80 konverteringar per månad är det dags att byta."
         ]
       },
       {
-        "heading": "Vanliga misstag – och hur du undviker dem",
+        "heading": "Så undviker du vanliga misstag",
         "body": [
-          "Under åren har vi sett samma misstag om och om igen. Här är de vanligaste – och hur du slipper göra dem.",
+          "Under åren har vi sett samma misstag om och om igen. Här är de vanligaste och hur du slipper göra dem.",
           "<strong>Sätta ett för lågt mål-CPA</strong>",
           "Ambitionen är förståelig, men ett för aggressivt mål stryper kampanjen. Algoritmen hittar inte tillräckligt med auktioner och du tappar volym. Börja högt och skruva ner gradvis.",
-          "Smart bidding behöver tid – minst 2–4 veckor för att komma ur inlärningsfasen. Byter du strategi varje vecka sabbar du inlärningen och får aldrig ett stabilt resultat.",
+          "Smart bidding behöver tid. Minst 2 till 4 veckor för att komma ur inlärningsfasen. Byter du strategi varje vecka sabbar du inlärningen och får aldrig ett stabilt resultat.",
           "<strong>Bristfällig konverteringsspårning</strong>",
-          "Smart bidding är bara så bra som datan den matar sig på. Om din spårning dubbelräknar, missar konverteringar eller spårar fel händelser – optimerar algoritmen mot fel sak.",
+          "Smart bidding är bara så bra som datan den matar sig på. Om din spårning dubbelräknar, missar konverteringar eller spårar fel händelser optimerar algoritmen mot fel sak.",
           "<strong>För bred geografisk inriktning</strong>",
           "Oavsett budstrategi hjälper det inte om du riktar dig mot hela Sverige när du tar kunder i en stad. Rätt inriktning är grunden för all effektiv annonsering."
         ]
       },
       {
-        "heading": "Smart Bidding 2026 – AI och datakvalitet styr mer",
+        "heading": "Vilka uppgifter behöver Smart Bidding?",
         "body": [
-          "Google har de senaste åren pushat hårt för Smart Bidding – samlingsnamnet för AI-drivna budstrategier som mål-CPA, mål-ROAS, maximera konverteringar och maximera konverteringsvärde.",
-          "Och det finns goda skäl till det. Googles algoritmer har tillgång till hundratals signaler i varje auktion – saker som webbläsarhistorik, tid på dygnet, enhet, sökbeteende och mycket mer. Inget manuellt arbete kan matcha det i skala.",
+          "Google har de senaste åren pushat hårt för Smart Bidding. Samlingsnamnet för AI-drivna budstrategier som mål-CPA, mål-ROAS, maximera konverteringar och maximera konverteringsvärde.",
+          "Och det finns goda skäl till det. Googles algoritmer har tillgång till hundratals signaler i varje auktion. Saker som webbläsarhistorik, tid på dygnet, enhet, sökbeteende och mycket mer. Inget manuellt arbete kan matcha det i skala.",
           "Men Smart Bidding är inte en magisk knapp. Det är ett verktyg som kräver:",
           "Trenden är tydlig: år 2026 är Smart Bidding standard i många konton. Manuell budgivning är främst ett verktyg för särskilda situationer. Automationen fungerar dock bara så bra som konverteringsdatan och affärsmålen den får arbeta med."
         ],
         "bullets": [
-          "<strong>Korrekt konverteringsspårning</strong> – annars optimerar den mot fel sak",
-          "<strong>Tillräcklig konverteringsvolym</strong> – annars är datan för tunn",
-          "<strong>Realistiska mål</strong> – ett för aggressivt mål stryper kampanjen",
-          "<strong>Tålamod under inlärningsfasen</strong> – resultaten varierar de första 2–4 veckorna"
+          "<strong>Korrekt konverteringsspårning</strong>. Annars optimerar den mot fel sak",
+          "<strong>Tillräcklig konverteringsvolym</strong>. Annars är datan för tunn",
+          "<strong>Realistiska mål</strong>. Ett för aggressivt mål stryper kampanjen",
+          "<strong>Tålamod under inlärningsfasen</strong>. Resultaten varierar de första 2 till 4 veckorna"
         ]
       },
       {
         "heading": "Vanliga frågor om Google Ads budstrategier",
         "body": [
           "För ett nytt konto utan konverteringsdata rekommenderar vi att börja med <strong>Maximera klick</strong> med ett maxpris per klick satt. Det hjälper dig driva trafik och samla data utan att låta algoritmen famla i blindo. När du har 30+ konverteringar per månad kan du börja titta på mål-CPA eller maximera konverteringar.",
-          "Google rekommenderar minst <strong>30–50 konverteringar per månad per kampanj</strong> för att Smart Bidding ska fungera stabilt. Har du färre kan du använda portföljbudstrategier för att aggregera data från flera kampanjer.",
-          "Ja, men i färre situationer än tidigare. Manuell CPC passar fortfarande för nystartade konton, konton med liten budget och situationer med full kontroll. Google fasar ut manuell CPC i vissa kampanjtyper – se det som ett startverktyg snarare än en permanent lösning.",
-          "<strong>Mål-CPA</strong> låter dig ange ett specifikt målpris per konvertering. Google håller sig runt det priset och kan minska volymen om målet inte nås. <strong>Maximera konverteringar</strong> har inget specificerat mål – algoritmen försöker bara få så många konverteringar som möjligt inom budgeten, oavsett kostnad per konvertering.",
-          "Ge alltid Smart Bidding minst <strong>2–4 veckor</strong> att komma ur inlärningsfasen. Under inlärningen kan resultaten fluktuera kraftigt – det är normalt. Byter du strategi för snabbt sabbar du inlärningen och kan aldrig avgöra om strategin faktiskt fungerar.",
+          "Google rekommenderar minst <strong>30 till 50 konverteringar per månad per kampanj</strong> för att Smart Bidding ska fungera stabilt. Har du färre kan du använda portföljbudstrategier för att aggregera data från flera kampanjer.",
+          "Ja, men i färre situationer än tidigare. Manuell CPC passar fortfarande för nystartade konton, konton med liten budget och situationer med full kontroll. Google fasar ut manuell CPC i vissa kampanjtyper. Se det som ett startverktyg snarare än en permanent lösning.",
+          "<strong>Mål-CPA</strong> låter dig ange ett specifikt målpris per konvertering. Google håller sig runt det priset och kan minska volymen om målet inte nås. <strong>Maximera konverteringar</strong> har inget specificerat mål. Algoritmen försöker bara få så många konverteringar som möjligt inom budgeten, oavsett kostnad per konvertering.",
+          "Ge alltid Smart Bidding minst <strong>2 till 4 veckor</strong> att komma ur inlärningsfasen. Under inlärningen kan resultaten fluktuera kraftigt. Det är normalt. Byter du strategi för snabbt sabbar du inlärningen och kan aldrig avgöra om strategin faktiskt fungerar.",
           "För ett nytt konto utan konverteringsdata rekommenderar vi att börja med <strong>Maximera klick</strong> med ett maxpris per klick satt. Det hjälper dig driva trafik och samla data utan att låta algoritmen famla i blindo. När du har 30+ konverteringar per månad kan du börja titta på mål-CPA eller maximera konverteringar.",
-          "Google rekommenderar minst <strong>30–50 konverteringar per månad per kampanj</strong> för att Smart Bidding ska fungera stabilt. Har du färre kan du använda portföljbudstrategier för att aggregera data från flera kampanjer.",
-          "Ja, men i färre situationer än tidigare. Manuell CPC passar fortfarande för nystartade konton, konton med liten budget och situationer med full kontroll. Google fasar ut manuell CPC i vissa kampanjtyper – se det som ett startverktyg snarare än en permanent lösning."
+          "Google rekommenderar minst <strong>30 till 50 konverteringar per månad per kampanj</strong> för att Smart Bidding ska fungera stabilt. Har du färre kan du använda portföljbudstrategier för att aggregera data från flera kampanjer.",
+          "Ja, men i färre situationer än tidigare. Manuell CPC passar fortfarande för nystartade konton, konton med liten budget och situationer med full kontroll. Google fasar ut manuell CPC i vissa kampanjtyper. Se det som ett startverktyg snarare än en permanent lösning."
         ]
       },
       {
-        "heading": "Sammanfattning – så väljer du rätt",
+        "heading": "Så väljer du budstrategi",
         "body": [
           "Google Ads budstrategier är inte svårare än det här: <strong>matcha strategin med din situation</strong>. Ny och lite data? Börja enkelt med maximera klick eller manuell CPC. Samlat data och vet dina mål? Byt till Smart Bidding. Driver e-handel med varierande marginal? Mål-ROAS är din bästa kompis.",
           "Det absolut vanligaste misstaget vi ser är att företag hoppar direkt till avancerade strategier utan data att backa upp dem, eller att de byter strategi så ofta att algoritmen aldrig hinner lära sig. Ha tålamod. Samla data. Optimera metodiskt.",
-          "Kom ihåg: budstrategin är en del av pusslet – men den funkar inte i ett vakuum. Annonstexter, sökord, negativa sökord, landningssidor och konverteringsspårning spelar minst lika stor roll. Vill du ha hjälp med att sätta ihop hela bilden?",
+          "Kom ihåg: budstrategin är en del av pusslet, men den funkar inte i ett vakuum. Annonstexter, sökord, negativa sökord, landningssidor och konverteringsspårning spelar minst lika stor roll. Vill du ha hjälp med att sätta ihop hela bilden?",
           "<a href=\"https://www.plasmamedia.se/kontakt/#contact-form\" style=\"display:inline-block;background:var(--gold-mid);color:var(--cream-pure);font-weight:700;font-size:0.95rem;padding:13px 26px;border-radius:8px;text-decoration:none;transition:background 0.18s;\">Boka en gratis genomgång →</a>"
         ]
       },
@@ -1124,7 +1124,7 @@ export const blogPosts = [
   },
   {
     "slug": "nyckelordsanalys-nyborjare",
-    "title": "Nyckelordsanalys för nybörjare – hitta ord som faktiskt rankar",
+    "title": "Så gör du din första nyckelordsanalys",
     "category": "SEO",
     "categoryKey": "seo",
     "date": "8 apr 2026",
@@ -1137,7 +1137,7 @@ export const blogPosts = [
       {
         "heading": "Sammanfattning",
         "body": [
-          "Den här guiden är skriven för dig som aldrig gjort en nyckelordsanalys förut – eller som gjort det lite halvhjärtat och undrar varför det inte gett resultat. Du lär dig vad nyckelord egentligen är, skillnaden mellan kort- och longtail-sökord, hur sökintention fungerar i praktiken och hur du steg för steg genomför din första riktiga sökordsanalys med hjälp av gratis- och betalverktyg.",
+          "Den här guiden är skriven för dig som aldrig gjort en nyckelordsanalys förut eller som gjort det lite halvhjärtat och undrar varför det inte gett resultat. Du lär dig vad nyckelord egentligen är, skillnaden mellan kort- och longtail-sökord, hur sökintention fungerar i praktiken och hur du steg för steg genomför din första riktiga sökordsanalys med hjälp av gratis- och betalverktyg.",
           "av online-upplevelser börjar med en sökning på Google",
           "av alla sökord söks färre än 10 gånger per månad",
           "är typisk tid innan SEO-arbete ger mätbara resultat"
@@ -1145,10 +1145,10 @@ export const blogPosts = [
         "bullets": [
           "<a href=\"#vad-ar-en-nyckelordsanalys\">Vad är en nyckelordsanalys?</a>",
           "<a href=\"#varfor-ar-det-sa-viktigt-att-borja-har\">Varför är det så viktigt att börja här?</a>",
-          "<a href=\"#sokintention-det-viktigaste-begreppet-du-lar-dig-idag\">Sökintention – det viktigaste begreppet du lär dig idag</a>",
+          "<a href=\"#sokintention-det-viktigaste-begreppet-du-lar-dig-idag\">Vad vill kunden hitta?</a>",
           "<a href=\"#short-tail-vs-long-tail-keywords\">Short-tail vs. long-tail keywords</a>",
-          "<a href=\"#sokvolym-och-konkurrens-balansen-du-maste-hitta\">Sökvolym och konkurrens – balansen du måste hitta</a>",
-          "<a href=\"#gor-din-forsta-nyckelordsanalys-steg-for-steg\">Gör din första nyckelordsanalys – steg för steg</a>",
+          "<a href=\"#sokvolym-och-konkurrens-balansen-du-maste-hitta\">Så väger du sökvolym mot konkurrens</a>",
+          "<a href=\"#gor-din-forsta-nyckelordsanalys-steg-for-steg\">Din första nyckelordsanalys i praktiken</a>",
           "<a href=\"#de-basta-verktygen-for-nyckelordsanalys\">De bästa verktygen för nyckelordsanalys</a>",
           "<a href=\"#hur-organiserar-du-dina-nyckelord\">Hur organiserar du dina nyckelord?</a>"
         ]
@@ -1156,26 +1156,26 @@ export const blogPosts = [
       {
         "heading": "Vad är en nyckelordsanalys?",
         "body": [
-          "En nyckelordsanalys – på engelska <em>keyword research</em> – är processen att ta reda på vilka ord och fraser dina potentiella kunder faktiskt skriver in i Google när de söker efter det du erbjuder. Det låter som en trivial sak. Men det är precis den insikten som skiljer företag som syns på Google från dem som inte gör det.",
-          "Problemet är att vi som experter på vår egen verksamhet ofta tänker i branschtermerna och inte i kundspråket. En tandläkare kanske vill rankas för \"kariesprofylax\" när kunderna faktiskt söker på \"förebygga hål i tänderna\". En jurist vill synas på \"legala tjänster\" när folk söker \"hjälp med avtal\". Det är ett klassiskt gap – och en nyckelordsanalys är bryggan som täpper till det.",
-          "<strong>Kort sagt:</strong> En nyckelordsanalys hjälper dig att skapa innehåll och optimera din hemsida för de söktermer som dina kunder faktiskt använder – inte de som du tror att de använder. Skillnaden kan vara enorm.",
-          "Analysen ger dig också en karta över din bransch sett ur Googles perspektiv: vilka ämnen söks på, hur hård är konkurrensen, var finns det outnyttjad potential och hur bör du prioritera dina insatser. Det är med andra ord långt mer än en lista med ord – det är en strategisk grund för hela din digitala närvaro."
+          "En nyckelordsanalys visar vilka ord och fraser dina potentiella kunder faktiskt skriver in i Google när de söker efter det du erbjuder. Det låter som en trivial sak. Men det är precis den insikten som skiljer företag som syns på Google från dem som inte gör det.",
+          "Problemet är att vi som experter på vår egen verksamhet ofta tänker i branschtermerna och inte i kundspråket. En tandläkare kanske vill rankas för \"kariesprofylax\" när kunderna faktiskt söker på \"förebygga hål i tänderna\". En jurist vill synas på \"legala tjänster\" när folk söker \"hjälp med avtal\". Det är ett klassiskt gap och en nyckelordsanalys är bryggan som täpper till det.",
+          "<strong>Kort sagt:</strong> En nyckelordsanalys hjälper dig att skapa innehåll och optimera din hemsida för de söktermer som dina kunder faktiskt använder, inte de som du tror att de använder. Skillnaden kan vara enorm.",
+          "Analysen ger dig också en karta över din bransch sett ur Googles perspektiv: vilka ämnen söks på, hur hård är konkurrensen, var finns det outnyttjad potential och hur bör du prioritera dina insatser. Det är med andra ord långt mer än en lista med ord. Det är en strategisk grund för hela din digitala närvaro."
         ]
       },
       {
         "heading": "Varför är det så viktigt att börja här?",
         "body": [
           "Föreställ dig att du lägger tre månader och ett par tiotusen kronor på att producera välskrivet innehåll om ditt företag. Du är nöjd med resultatet. Texterna är bra. Men trafiken uteblir. Varför?",
-          "Det vanligaste svaret är att ingen söker på de sökord du optimerat för – eller att konkurrensen är så hård att du inte har en chans att ranka utan ett mycket etablerat domännamn i ryggen. Båda scenariorna är fullt undvikbara med en ordentlig nyckelordsanalys gjord i förväg.",
+          "Det vanligaste svaret är att ingen söker på de sökord du optimerat för eller att konkurrensen är så hård att du inte har en chans att ranka utan ett mycket etablerat domännamn i ryggen. Båda scenariorna är fullt undvikbara med en ordentlig nyckelordsanalys gjord i förväg.",
           "SEO är till stor del ett långsiktigt spel. Du vill inte slösa de månader det tar att bygga upp rankingar på sökord som aldrig ger kunder. Nyckelordsanalysen är investeringen som säkerställer att allt efterföljande arbete hamnar rätt.",
           "Nyckelordsanalys är inte ett engångsjobb du gör en gång och glömmer. Sökbeteenden förändras, nya konkurrenter tillkommer och Googles algoritm uppdateras. En bra tumregel: revidera din nyckelordsstrategi åtminstone en gång per år, gärna kvartalsvis."
         ]
       },
       {
-        "heading": "Sökintention – det viktigaste begreppet du lär dig idag",
+        "heading": "Vad vill kunden hitta?",
         "body": [
-          "Om du bara lär dig ett nytt begrepp från den här artikeln, är det <strong>sökintention</strong> (på engelska: search intent). Det handlar om varför en person söker på ett visst ord – vad de egentligen vill ha ut av sökningen. Och Google är extremt bra på att avgöra detta.",
-          "Det spelar stor roll. Du kan optimera en sida till perfektion för sökordet \"proteinpulver\" – men om du säljer proteinpulver och din landningssida är en produktkategori, medan Google anser att sökavsikten är informationell (folk vill veta vad proteinpulver är), kommer du aldrig att rankas bra. Innehållet matchar inte intentionen.",
+          "Om du bara lär dig ett nytt begrepp från den här artikeln, är det <strong>sökintention</strong> (på engelska: search intent). Det handlar om varför en person söker på ett visst ord. Vad de egentligen vill ha ut av sökningen. Och Google är extremt bra på att avgöra detta.",
+          "Det spelar stor roll. Du kan optimera en sida till perfektion för sökordet \"proteinpulver\", men om du säljer proteinpulver och din landningssida är en produktkategori, medan Google anser att sökavsikten är informationell (folk vill veta vad proteinpulver är), kommer du aldrig att rankas bra. Innehållet matchar inte intentionen.",
           "<strong>De fyra typerna av sökintention</strong>",
           "Det praktiska rådet: sök på ditt tilltänkta sökord i Google och titta på vad som redan rankas. Vilken typ av innehåll dominerar förstasidan? Är det bloggar, produktsidor eller videos? Det är Googles facit på vad sökintentionen är för det sökordet."
         ],
@@ -1190,42 +1190,42 @@ export const blogPosts = [
       {
         "heading": "Short-tail vs. long-tail keywords",
         "body": [
-          "Det här är en distinktion som förvirrar många nybörjare, och det är synd – för den är enkel och otroligt användbar när man väl förstår den.",
+          "Det här är en distinktion som förvirrar många nybörjare, och det är synd, för den är enkel och otroligt användbar när man väl förstår den.",
           "<strong>Short-tail keywords</strong> (även kallade \"head keywords\") är korta, breda sökord med ett eller två ord: \"skor\", \"tandläkare\", \"bokföring\". De har hög sökvolym men också extremt hög konkurrens. För ett nytt eller litet företag är det i princip omöjligt att ranka för dessa utan enorma resurser och ett domännamn med hög auktoritet bakom sig.",
-          "<strong>Long-tail keywords</strong> är längre fraser med tre, fyra eller fler ord: \"köpa löparskor online bred läst\", \"tandläkare helsingborg akut helg\", \"bokföring enskild firma nybörjare\". De söks färre gånger var för sig – men de utgör tillsammans majoriteten av all söktrafik. Och de är mycket lättare att rankas för.",
+          "<strong>Long-tail keywords</strong> är längre fraser med tre, fyra eller fler ord: \"köpa löparskor online bred läst\", \"tandläkare helsingborg akut helg\", \"bokföring enskild firma nybörjare\". De söks färre gånger var för sig, men de utgör tillsammans majoriteten av all söktrafik. Och de är mycket lättare att rankas för.",
           "<strong>Guldregeln för nybörjare:</strong> Fokusera på long-tail keywords i början. Det ger snabbare resultat och ger dig chansen att bygga upp domänauktoritet innan du tar dig an de hårdare slagsmålen om de breda sökorden.",
-          "Ett annat sätt att tänka på det: en person som söker \"skor\" vet knappt själv vad de letar efter. En person som söker \"svarta sneakers dam storlek 39 breda\" har en väldigt tydlig bild och är nära ett köpbeslut. Long-tail-trafik konverterar bättre – inte bara rankas den lättare."
+          "Ett annat sätt att tänka på det: en person som söker \"skor\" vet knappt själv vad de letar efter. En person som söker \"svarta sneakers dam storlek 39 breda\" har en väldigt tydlig bild och är nära ett köpbeslut. Long-tail-trafik konverterar bättre och inte bara rankas den lättare."
         ]
       },
       {
-        "heading": "Sökvolym och konkurrens – balansen du måste hitta",
+        "heading": "Så väger du sökvolym mot konkurrens",
         "body": [
-          "Alla nyckelordsverktyg visar två nyckeltal som du kommer att stirra på ofta: <strong>sökvolym</strong> och <strong>konkurrens</strong> (ofta kallat KD, Keyword Difficulty). De behöver förstås i relation till varandra – det ena utan det andra berättar halva historien.",
+          "Alla nyckelordsverktyg visar två nyckeltal som du kommer att stirra på ofta: <strong>sökvolym</strong> och <strong>konkurrens</strong> (ofta kallat KD, Keyword Difficulty). De behöver förstås i relation till varandra. Det ena utan det andra berättar halva historien.",
           "Sökvolym anger hur många gånger ett sökord söks per månad, i genomsnitt. Viktigt att komma ihåg: det är ett genomsnitt och kan variera kraftigt med säsong. \"Julgran\" har skyhög volym i december och nära noll i april. Titta alltid på om du säljer något med tydlig säsongskaraktär.",
           "En vanlig nybörjarfälla är att jaga sökord med hög volym utan att fundera på om det faktiskt är möjligt att ranka för dem, eller om de ens leder till rätt sorts besökare.",
-          "KD är ett index – vanligtvis 0–100 – som visar hur svårt det är att ranka organiskt för ett givet sökord. Högt KD innebär att det redan rankas starka, välestablerade sajter som är svåra att slå utan ett liknande domännamn.",
-          "För ett nytt eller litet företag: leta efter sökord med en sökvolym på 100–1 000 sökningar per månad och ett KD under 30. Där är konkurrensen hanterbar och trafiken tillräcklig för att ge mätbar effekt. Bygg därifrån."
+          "KD är ett index (vanligtvis 0 till 100) som visar hur svårt det är att ranka organiskt för ett givet sökord. Högt KD innebär att det redan rankas starka, välestablerade sajter som är svåra att slå utan ett liknande domännamn.",
+          "För ett nytt eller litet företag: leta efter sökord med en sökvolym på 100 till 1 000 sökningar per månad och ett KD under 30. Där är konkurrensen hanterbar och trafiken tillräcklig för att ge mätbar effekt. Bygg därifrån."
         ]
       },
       {
-        "heading": "Gör din första nyckelordsanalys – steg för steg",
+        "heading": "Din första nyckelordsanalys i praktiken",
         "body": [
-          "Nog med teori. Här är hur du faktiskt gör det – från ett tomt papper till en klar lista med prioriterade sökord.",
-          "<strong>Brainstorma seed keywords.</strong> Skriv ner alla ord och fraser som beskriver vad du gör, säljer eller erbjuder. Tänk inte för mycket – skriv allt. En VVS-firma kanske skriver: rörmokare, vvs, rörläggare, värmepump, varmvattenberedare, badrumsrenovering. Det är dina startpunkter.",
+          "Nog med teori. Här är hur du faktiskt gör det från ett tomt papper till en klar lista med prioriterade sökord.",
+          "<strong>Brainstorma seed keywords.</strong> Skriv ner alla ord och fraser som beskriver vad du gör, säljer eller erbjuder. Tänk inte för mycket. Skriv allt. En VVS-firma kanske skriver: rörmokare, vvs, rörläggare, värmepump, varmvattenberedare, badrumsrenovering. Det är dina startpunkter.",
           "<strong>Kliv in i kundperspektivet.</strong> Hur pratar dina kunder om det du gör? Fråga dina befintliga kunder. Titta på supportmejl och chattloggar. Vad kallar de dina tjänster? Ofta skiljer det sig markant från ditt eget branschspråk.",
           "<strong>Expandera med Google.</strong> Skriv in dina seed keywords i Google och titta på: autocomplete-förslagen (vad föreslås?), sektionen \"Folk söker även på\" längst ner på sidan och \"Andra frågar också\"-rutan. Allt det är gratis data direkt från Googles hjärna om vad folk söker.",
           "<strong>Analysera dina konkurrenter.</strong> Vilka sökord rankar dina konkurrenter på? Det är ett av de enklaste sätten att hitta nya idéer. Verktyg som Ahrefs och SEMrush låter dig kika in i konkurrenters organiska sökord.",
           "<strong>Kör sökorden i ett verktyg.</strong> Lägg in dina kandidatord i Google Keyword Planner, Ahrefs eller Ubersuggest. Ta ut sökvolym, KD och relaterade förslag. Lägg resultaten i ett kalkylblad.",
-          "<strong>Filtrera och prioritera.</strong> Poängsätt sökorden baserat på: relevans för din verksamhet, sökvolym, KD och sökintentionsmatch. Välj ut 10–20 prioriterade sökord som din första insats fokuserar på.",
+          "<strong>Filtrera och prioritera.</strong> Poängsätt sökorden baserat på: relevans för din verksamhet, sökvolym, KD och sökintentionsmatch. Välj ut 10 till 20 prioriterade sökord som din första insats fokuserar på.",
           "<strong>Koppla varje sökord till en sida.</strong> Varje viktigt sökord bör ha en dedikerad sida på din sajt att optimera mot. En sida = ett primärt sökord. Se till att den kopplingen finns i din plan."
         ],
         "bullets": [
-          "<strong>Brainstorma seed keywords.</strong> Skriv ner alla ord och fraser som beskriver vad du gör, säljer eller erbjuder. Tänk inte för mycket – skriv allt. En VVS-firma kanske skriver: rörmokare, vvs, rörläggare, värmepump, varmvattenberedare, badrumsrenovering. Det är dina startpunkter.",
+          "<strong>Brainstorma seed keywords.</strong> Skriv ner alla ord och fraser som beskriver vad du gör, säljer eller erbjuder. Tänk inte för mycket. Skriv allt. En VVS-firma kanske skriver: rörmokare, vvs, rörläggare, värmepump, varmvattenberedare, badrumsrenovering. Det är dina startpunkter.",
           "<strong>Kliv in i kundperspektivet.</strong> Hur pratar dina kunder om det du gör? Fråga dina befintliga kunder. Titta på supportmejl och chattloggar. Vad kallar de dina tjänster? Ofta skiljer det sig markant från ditt eget branschspråk.",
           "<strong>Expandera med Google.</strong> Skriv in dina seed keywords i Google och titta på: autocomplete-förslagen (vad föreslås?), sektionen \"Folk söker även på\" längst ner på sidan och \"Andra frågar också\"-rutan. Allt det är gratis data direkt från Googles hjärna om vad folk söker.",
           "<strong>Analysera dina konkurrenter.</strong> Vilka sökord rankar dina konkurrenter på? Det är ett av de enklaste sätten att hitta nya idéer. Verktyg som Ahrefs och SEMrush låter dig kika in i konkurrenters organiska sökord.",
           "<strong>Kör sökorden i ett verktyg.</strong> Lägg in dina kandidatord i Google Keyword Planner, Ahrefs eller Ubersuggest. Ta ut sökvolym, KD och relaterade förslag. Lägg resultaten i ett kalkylblad.",
-          "<strong>Filtrera och prioritera.</strong> Poängsätt sökorden baserat på: relevans för din verksamhet, sökvolym, KD och sökintentionsmatch. Välj ut 10–20 prioriterade sökord som din första insats fokuserar på.",
+          "<strong>Filtrera och prioritera.</strong> Poängsätt sökorden baserat på: relevans för din verksamhet, sökvolym, KD och sökintentionsmatch. Välj ut 10 till 20 prioriterade sökord som din första insats fokuserar på.",
           "<strong>Koppla varje sökord till en sida.</strong> Varje viktigt sökord bör ha en dedikerad sida på din sajt att optimera mot. En sida = ett primärt sökord. Se till att den kopplingen finns i din plan."
         ]
       },
@@ -1234,9 +1234,9 @@ export const blogPosts = [
         "body": [
           "Det finns ett hav av verktyg där ute och det är lätt att drunkna. Här är de mest användbara, kategoriserade efter om de kostar något eller inte.",
           "<strong>Google Keyword Planner:</strong> Googles eget gratis verktyg. Kräver ett Google Ads-konto men du behöver inte annonsera för att använda det. Ger sökvolymer (ofta i breda intervall), konkurrensdata och relaterade sökord. Bra startpunkt, men volymsiffrorna är inexakta för lägre volymer.",
-          "<strong>Google Search Console:</strong> Om du har ett etablerat konto (och du bör ha det) visar Search Console vilka sökord som redan ger trafik till din sajt. Ovärderlig för att hitta \"low-hanging fruit\" – sökord du rankar på position 5–20 som med lite optimering kan klättra till topp 3.",
+          "<strong>Google Search Console:</strong> Om du har ett etablerat konto (och du bör ha det) visar Search Console vilka sökord som redan ger trafik till din sajt. Ovärderlig för att hitta \"low-hanging fruit\". Sökord du rankar på position 5 till 20 som med lite optimering kan klättra till topp 3.",
           "<strong>Googles autocomplete och \"Folk söker även på\":</strong> Faktiskt ett av de mest undervärdesatta verktygen. Gratis, realtid och direkt från källan. Gör vana av att alltid kolla dessa när du brainstormar.",
-          "<strong>AnswerThePublic:</strong> Visar vanliga frågor kopplat till ett sökord. Perfekt för att hitta long-tail-sökord i frågeformat – \"hur gör man X\", \"vad kostar Y i Z\".",
+          "<strong>AnswerThePublic:</strong> Visar vanliga frågor kopplat till ett sökord. Perfekt för att hitta long-tail-sökord i frågeformat. \"hur gör man X\", \"vad kostar Y i Z\".",
           "<strong>Betalverktyg värda pengarna</strong>",
           "<strong>Ahrefs:</strong> Branschstandarden för seriöst SEO-arbete. Exakta sökvolymer, KD, konkurrentanalys, backlink-data och klicka-igenom-rates. Dyrt (från ca 800 kr/mån) men om du jobbar med SEO på allvar är det svårt att argumentera mot.",
           "<strong>SEMrush:</strong> Liknar Ahrefs i funktionalitet. Lite starkare på PPC-data och konkurrensövervakning, lite svagare på backlinkanalys. Bra alternativ."
@@ -1246,39 +1246,39 @@ export const blogPosts = [
         "heading": "Hur organiserar du dina nyckelord?",
         "body": [
           "En sökordsanalys som lever i ett ostrukturerat kalkylark är svår att agera på. Strukturen är nästan lika viktig som analysen själv. Här är ett enkelt system som fungerar oavsett företagsstorlek.",
-          "Gruppera dina sökord i teman – kallas nyckelordsklustring. Alla sökord som handlar om samma ämne och har liknande sökintention bör samlas i samma kluster och riktas mot samma sida på din sajt. Varför? För att du inte vill att flera sidor konkurrerar med varandra om samma sökord – det kallas kannibalisering och saboterar dina rankingar.",
+          "Gruppera dina sökord i teman. Kallas nyckelordsklustring. Alla sökord som handlar om samma ämne och har liknande sökintention bör samlas i samma kluster och riktas mot samma sida på din sajt. Varför? För att du inte vill att flera sidor konkurrerar med varandra om samma sökord. Det kallas kannibalisering och saboterar dina rankingar.",
           "Exempel: Sökorden \"städfirma helsingborg\", \"städhjälp helsingborg\" och \"städning helsingborg\" bör alla riktas mot samma sida. De har samma intention och tillräckligt liknande sökord för att behandlas som ett kluster.",
           "<strong>En sida per primärt sökord</strong>",
-          "Varje sida på din hemsida bör ha ett klart primärt sökord som den optimeras för. Det är inte att säga att du inte kan ta med relaterade sökord i samma sida – det ska du absolut göra. Men det primära sökordet styr sidans title-tagg, H1-rubrik och kärninriktning."
+          "Varje sida på din hemsida bör ha ett klart primärt sökord som den optimeras för. Det är inte att säga att du inte kan ta med relaterade sökord i samma sida. Det ska du absolut göra. Men det primära sökordet styr sidans title-tagg, H1-rubrik och kärninriktning."
         ],
         "bullets": [
           "Skapa ett kalkylblad med kolumner: Sökord, Sökvolym, KD, Sökintention, Prioritet, Kopplad sida",
           "Färgkoda efter prioritet: grön (satsa nu), gul (planera), röd (för svår/irrelevant)",
           "Markera tydligt vilket sökord som är primärt per sida",
-          "Notera om en sida saknas – det är din innehållsplan"
+          "Notera om en sida saknas. Det är din innehållsplan"
         ]
       },
       {
         "heading": "Hur använder du nyckelorden sen?",
         "body": [
           "Att ha en fin lista med sökord hjälper ingenting om du inte vet vad du ska göra med den. Här är de viktigaste platserna där ditt primära sökord ska förekomma på en sida.",
-          "<strong>Title-taggen:</strong> Det allra viktigaste stället. Inkludera ditt primära sökord tidigt i title-taggen. \"Städfirma i Helsingborg – Hemstädning & Kontorsstädning | Städbolaget AB\" är mycket bättre än \"Välkommen till Städbolaget AB\".",
+          "<strong>Title-taggen:</strong> Det allra viktigaste stället. Inkludera ditt primära sökord tidigt i title-taggen. \"Städfirma i Helsingborg. Hemstädning & Kontorsstädning | Städbolaget AB\" är mycket bättre än \"Välkommen till Städbolaget AB\".",
           "<strong>Meta-beskrivningen:</strong> Syns i sökresultaten under sidtiteln. Tekniskt sett ingen rankingfaktor, men den påverkar klickfrekvensen. Inkludera sökordet naturligt och gör den tillräckligt lockande för att folk ska klicka.",
-          "<strong>H1-rubriken:</strong> Din sidas huvudrubrik. Ska innehålla primärt sökord, men skriv för läsaren – inte bara för Google. Det ska låta naturligt.",
+          "<strong>H1-rubriken:</strong> Din sidas huvudrubrik. Ska innehålla primärt sökord, men skriv för läsaren och inte bara för Google. Det ska låta naturligt.",
           "<strong>De första 100 orden:</strong> Försök att ta med sökordet tidigt i brödtexten. Inte klumpigt, utan naturligt. Det signalerar till Google att sidan faktiskt handlar om det den utger sig för att handla om.",
           "<strong>Alt-texter på bilder:</strong> Beskriv bilderna med relevanta sökord. Det är lättvinniga signaler som många glömmer.",
           "<strong>URL-strukturen:</strong> En URL som plasmamedia.se/seo/nyckelordsanalys är bättre än plasmamedia.se/page?id=4392. Enkelt, läsbart och sökordsrelevant.",
-          "Att tvångsmässigt proppa in ditt sökord på varje möjlig plats i texten – det kallas keyword stuffing och det fungerar inte. Google är smart nog att se igenom det och kan faktiskt straffa din sida för det. Skriv naturlig text för människor och låt sökordet finnas med där det passar organiskt."
+          "Att tvångsmässigt proppa in ditt sökord på varje möjlig plats i texten. Det kallas keyword stuffing och det fungerar inte. Google är smart nog att se igenom det och kan faktiskt straffa din sida för det. Skriv naturlig text för människor och låt sökordet finnas med där det passar organiskt."
         ]
       },
       {
         "heading": "Vanliga nybörjarmisstag",
         "body": [
-          "Vi har hjälpt många svenska småföretag med SEO. De här misstagen dyker upp om och om igen – och alla är lätta att undvika när man vet om dem.",
+          "Vi har hjälpt många svenska småföretag med SEO. De här misstagen dyker upp om och om igen och alla är lätta att undvika när man vet om dem.",
           "<strong>Misstag 1: Jaga breda sökord med hög konkurrens</strong>",
           "Det är frestande att vilja rankas för \"bokföring\" eller \"advokat\". Men de sökorden domineras av de allra starkaste sajterna på nätet. Utan ett domännamn med hög auktoritet är det ett slag i luften. Börja med long-tail, bygg auktoritet och arbeta dig uppåt.",
           "<strong>Misstag 2: Ignorera sökintentionen</strong>",
-          "Du kan ha perfekta nyckelord men fel typ av innehåll. Om folk som söker på \"nyckelordsanalys\" vill ha en guide (informationell intention) och du skickar dem till en tjänstesida (transaktionell), kommer du inte att rankas – och om du mot förmodan hamnar högt klickar ingen.",
+          "Du kan ha perfekta nyckelord men fel typ av innehåll. Om folk som söker på \"nyckelordsanalys\" vill ha en guide (informationell intention) och du skickar dem till en tjänstesida (transaktionell), kommer du inte att rankas och om du mot förmodan hamnar högt klickar ingen.",
           "<strong>Misstag 3: Optimera flera sidor för samma sökord</strong>",
           "Kannibalisering är ett vanligt problem. Om din startsida, din om-sida och din tjänstesida alla optimeras för \"webbyrå helsingborg\" konkurrerar de med varandra och förvirrar Google. Bestäm en vinnande sida per sökord och optimera de andra sidorna för närliggande sökord.",
           "<strong>Misstag 4: Göra analysen en gång och glömma den</strong>"
@@ -1288,10 +1288,10 @@ export const blogPosts = [
         "heading": "Checklista: din första nyckelordsanalys",
         "body": [
           "Häng med härifrån. Här är den kompletta listan att bocka av när du gör din första riktiga sökordsanalys.",
-          "Om det känns överväldigande är det fullt förståeligt. Nyckelordsanalys är en hel disciplin i sig, och vi har täckt det grundläggande i den här artikeln. Det viktiga är att du börjar – och att du börjar med rätt metodik. En halvdan analys gjord idag slår ingen analys om sex månader."
+          "Om det känns överväldigande är det fullt förståeligt. Nyckelordsanalys är en hel disciplin i sig, och vi har täckt det grundläggande i den här artikeln. Det viktiga är att du börjar och att du börjar med rätt metodik. En halvdan analys gjord idag slår ingen analys om sex månader."
         ],
         "bullets": [
-          "Brainstorma 20–30 seed keywords som beskriver vad du gör",
+          "Brainstorma 20 till 30 seed keywords som beskriver vad du gör",
           "Skriv ned hur dina kunder pratar om dina produkter/tjänster",
           "Kolla Googles autocomplete för dina viktigaste seed keywords",
           "Titta på \"Folk söker även på\" för varje seed keyword",
@@ -1314,12 +1314,12 @@ export const blogPosts = [
   },
   {
     "slug": "linkedin-foretag-b2b",
-    "title": "LinkedIn för B2B-företag – allt du behöver veta",
+    "title": "Så når du nya företagskunder på LinkedIn",
     "category": "Innehåll",
     "categoryKey": "sociala-medier",
     "date": "2 apr 2026",
     "readingTime": "14 min l&auml;sning",
-    "excerpt": "Lär dig hur du använder LinkedIn för B2B-marknadsföring. Konkreta tips om företagssida, organiskt innehåll, LinkedIn Ads och hur du genererar leads – utan att kasta pengar i sjön.",
+    "excerpt": "Lär dig hur du använder LinkedIn för B2B-marknadsföring. Konkreta tips om företagssida, organiskt innehåll, LinkedIn Ads och hur du genererar leads.",
     "coverStyle": "local-seo",
     "icon": "chat",
     "featured": false,
@@ -1327,37 +1327,37 @@ export const blogPosts = [
       {
         "heading": "Introduktion",
         "body": [
-          "I den här guiden går vi igenom allt B2B-företag behöver veta om LinkedIn – från att sätta upp en stark företagssida och skapa innehåll som faktiskt når fram, till LinkedIn Ads och hur du mäter om det du gör faktiskt ger resultat. Du behöver inte ha jobbat med innehåll förut för att förstå och använda den här guiden."
+          "I den här guiden går vi igenom allt B2B-företag behöver veta om LinkedIn från att sätta upp en stark företagssida och skapa innehåll som faktiskt når fram, till LinkedIn Ads och hur du mäter om det du gör faktiskt ger resultat. Du behöver inte ha jobbat med innehåll förut för att förstå och använda den här guiden."
         ]
       },
       {
         "heading": "Varför LinkedIn är B2B-plattformen",
         "body": [
-          "Vi vet, vi vet. Det finns hundra ställen du kan marknadsföra ditt företag. Instagram, Facebook, TikTok, X – listan är lång och råden du får är motstridiga. Men för B2B, alltså om du säljer till andra företag, finns det ett självklart svar: <strong>LinkedIn är nummer ett.</strong> Inte för att vi säger det, utan för att siffrorna säger det.",
-          "LinkedIn har över 1 miljard registrerade användare globalt och drygt 4 miljoner i Sverige. Det som gör plattformen unik är att folk faktiskt är i jobbar-läge när de är där. De bläddrar igenom flödet på sin lunchrast och tänker på sin bransch, sina utmaningar och sina kollegor. Du kan nå dem precis i det ögonblicket – med rätt budskap.",
-          "Det är inte slumpen att LinkedIn drar in upp till 80 % av alla B2B-leads som genereras via innehåll. Det är plattformens DNA. Du hittar beslutsfattare, ekonomichefer, inköpschefer, IT-ansvariga och affärsutvecklare – alla med namn, titel och kontaktuppgifter synliga. Det finns helt enkelt ingen annan kanal som matchar den möjligheten om du säljer till företag.",
-          "Men – och det här är viktigt – att bara finnas på LinkedIn räcker inte. Att ha en halvdålig företagssida med tre inlägg från 2022 och ett profilfoto som ser ut att vara taget i ett källarrum hjälper dig inte ett dugg. Det är kanske till och med sämre än att inte finnas alls, för det signalerar att ditt företag inte tar sin digitala närvaro på allvar.",
+          "Vi vet, vi vet. Det finns hundra ställen du kan marknadsföra ditt företag. Instagram, Facebook, TikTok, X. Listan är lång och råden du får är motstridiga. Men för B2B, alltså om du säljer till andra företag, finns det ett självklart svar: <strong>LinkedIn är nummer ett.</strong> Inte för att vi säger det, utan för att siffrorna säger det.",
+          "LinkedIn har över 1 miljard registrerade användare globalt och drygt 4 miljoner i Sverige. Det som gör plattformen unik är att folk faktiskt är i jobbar-läge när de är där. De bläddrar igenom flödet på sin lunchrast och tänker på sin bransch, sina utmaningar och sina kollegor. Du kan nå dem precis i det ögonblicket, med rätt budskap.",
+          "Det är inte slumpen att LinkedIn drar in upp till 80 % av alla B2B-leads som genereras via innehåll. Det är plattformens DNA. Du hittar beslutsfattare, ekonomichefer, inköpschefer, IT-ansvariga och affärsutvecklare. Alla med namn, titel och kontaktuppgifter synliga. Det finns helt enkelt ingen annan kanal som matchar den möjligheten om du säljer till företag.",
+          "Men att bara finnas på LinkedIn räcker inte. Att ha en halvdålig företagssida med tre inlägg från 2022 och ett profilfoto som ser ut att vara taget i ett källarrum hjälper dig inte ett dugg. Det är kanske till och med sämre än att inte finnas alls, för det signalerar att ditt företag inte tar sin digitala närvaro på allvar.",
           "Så låt oss prata om hur du faktiskt gör det rätt."
         ]
       },
       {
         "heading": "Bygg en LinkedIn-företagssida som faktiskt fungerar",
         "body": [
-          "Din LinkedIn-företagssida är ofta det första intrycket en potentiell kund eller samarbetspartner får av dig – efter din hemsida. Den ska vara skarp, tydlig och ge besökaren en omedelbar känsla av vad ni gör, för vem och varför det spelar roll.",
-          "Börja med det grundläggande. Ladda upp en högupplöst logotyp (minst 300×300 px) och en omslagsbild (1128×191 px) som kommunicerar något. Omslagsbilden är den gratis reklamyta de flesta företag slösar bort med en generisk bild av ett öppet kontorslandskap. Använd den till att visa er produkt, ett starkt budskap, en illustration av ert erbjudande – något som faktiskt berättar vad ni gör.",
-          "<strong>Om-texten – förklara utan att krångla till det</strong>",
+          "Din LinkedIn-företagssida är ofta det första intrycket en potentiell kund eller samarbetspartner får av dig, efter din hemsida. Den ska vara skarp, tydlig och ge besökaren en omedelbar känsla av vad ni gör, för vem och varför det spelar roll.",
+          "Börja med det grundläggande. Ladda upp en högupplöst logotyp (minst 300×300 px) och en omslagsbild (1128×191 px) som kommunicerar något. Omslagsbilden är den gratis reklamyta de flesta företag slösar bort med en generisk bild av ett öppet kontorslandskap. Använd den till att visa er produkt, ett starkt budskap, en illustration av ert erbjudande. Något som faktiskt berättar vad ni gör.",
+          "<strong>Så beskriver du företaget</strong>",
           "I \"Om\"-fältet har du 2 000 tecken på dig att berätta vad ni gör. De flesta B2B-företag använder dem till att rada upp adjektiv om sig själva: \"vi är en innovativ, kundfokuserad och passionerad organisation...\". Det funkar inte.",
-          "Skriv istället för din kund. Vad löser ni? För vem? Vad händer efter att de jobbat med er? Avsluta med en tydlig call-to-action – länk till er hemsida, ett formulär eller en möjlighet att ta kontakt. Om du är osäker, tänk på att det ska gå att läsa och förstå på 20 sekunder.",
+          "Skriv istället för din kund. Vad löser ni? För vem? Vad händer efter att de jobbat med er? Avsluta med en tydlig call-to-action. Länk till er hemsida, ett formulär eller en möjlighet att ta kontakt. Om du är osäker, tänk på att det ska gå att läsa och förstå på 20 sekunder.",
           "<strong>Specialisering och hashtags</strong>",
-          "Välj 3 relevanta hashtags till er sida och fyll i Specialiteter-fältet noga. Det påverkar hur LinkedIn kategoriserar och rekommenderar er sida. Ta dig tid att fylla i det ordentligt – det är en enkel åtgärd som de flesta hoppar över.",
-          "<strong>Snabbtips:</strong> Gå till er sida och slå på \"Visa sidan som besökare\". Vad ser du? Om du inte omedelbart förstår vad företaget gör och varför det är relevant för dig – dags att uppdatera."
+          "Välj 3 relevanta hashtags till er sida och fyll i Specialiteter-fältet noga. Det påverkar hur LinkedIn kategoriserar och rekommenderar er sida. Ta dig tid att fylla i det ordentligt. Det är en enkel åtgärd som de flesta hoppar över.",
+          "<strong>Snabbtips:</strong> Gå till er sida och slå på \"Visa sidan som besökare\". Vad ser du? Om du inte omedelbart förstår vad företaget gör och varför det är relevant för dig. Dags att uppdatera."
         ]
       },
       {
-        "heading": "Vad ska du posta – och hur ofta?",
+        "heading": "Vad ska du publicera och hur ofta?",
         "body": [
           "Det här är frågan alla ställer och svaret de flesta inte gillar: <strong>det beror på.</strong> Men vi ger dig en vettig riktlinje ändå.",
-          "Från en företagssida räcker det med 2–3 inlägg per vecka om innehållet är bra. Publicerar du sju gånger i veckan med medelgott innehåll slår det aldrig en som publicerar tre gånger med riktigt bra. LinkedIn belönar engagemang, inte frekvens. Och det är dina följare som avgör vad som är bra – inte du.",
+          "Från en företagssida räcker det med 2 till 3 inlägg per vecka om innehållet är bra. Publicerar du sju gånger i veckan med medelgott innehåll slår det aldrig en som publicerar tre gånger med riktigt bra. LinkedIn belönar engagemang, inte frekvens. Och det är dina följare som avgör vad som är bra, inte du.",
           "<strong>Sex innehållstyper som fungerar för B2B</strong>",
           "Branschstatistik, egna undersökningar eller research. Folk delar fakta som gör dem smarta på jobbet.",
           "Konkret problem → konkret lösning → konkret resultat. Tre meningar räcker. Detaljerat fungerar också.",
@@ -1370,31 +1370,31 @@ export const blogPosts = [
         "heading": "Så fungerar LinkedIns algoritm",
         "body": [
           "Du behöver inte förstå algoritmen in i minsta detalj för att lyckas på LinkedIn. Men det skadar inte att veta grunderna, för de hjälper dig förstå varför vissa inlägg exploderar och andra knappt syns.",
-          "LinkedIn sorterar innehåll i tre kategorier: spam, lågkvalitativt och högkvalitativt. De första minuterna efter att du publicerar avgör vilket fack ditt inlägg hamnar i. Under den perioden testar LinkedIn ditt inlägg på en liten grupp av dina följare. Om de engagerar sig – gillar, kommenterar, delar – rullar LinkedIn ut inlägget till fler. Om de scrollar förbi händer ingenting.",
-          "<strong>Proffstips:</strong> Lägg alltid externa länkar (till er hemsida, ett bloggpost, ett white paper) i <em>första kommentaren</em> under inlägget, inte i brödtexten. Det ökar räckvidden markant – ibland med 30–50 %."
+          "LinkedIn sorterar innehåll i tre kategorier: spam, lågkvalitativt och högkvalitativt. De första minuterna efter att du publicerar avgör vilket fack ditt inlägg hamnar i. Under den perioden testar LinkedIn ditt inlägg på en liten grupp av dina följare. Om de engagerar sig. Gillar, kommenterar, delar rullar LinkedIn ut inlägget till fler. Om de scrollar förbi händer ingenting.",
+          "<strong>Proffstips:</strong> Lägg alltid externa länkar (till er hemsida, ett bloggpost, ett white paper) i <em>första kommentaren</em> under inlägget, inte i brödtexten. Det ökar räckvidden markant, ibland med 30 till 50 %."
         ],
         "bullets": [
           "<strong>Kommentarer</strong> väger tyngst. En kommentar är värd mer än 10 likes i algoritmens ögon.",
-          "<strong>Replikera samtal</strong> – svara alltid på kommentarer du får, helst inom de första 60 minuterna.",
-          "<strong>Relevans för dina följare</strong> – LinkedIn jämför innehållet med vad din målgrupp brukar interagera med.",
-          "<strong>Komplett profil och aktiv sida</strong> – sidor som aktivt publicerar och interagerar gynnas.",
-          "<strong>Direkta relationer</strong> – inlägg visas oftare för dem som redan interagerat med dig.",
+          "<strong>Replikera samtal</strong>. Svara alltid på kommentarer du får, helst inom de första 60 minuterna.",
+          "<strong>Relevans för dina följare</strong>. LinkedIn jämför innehållet med vad din målgrupp brukar interagera med.",
+          "<strong>Komplett profil och aktiv sida</strong>. Sidor som aktivt publicerar och interagerar gynnas.",
+          "<strong>Direkta relationer</strong>. Inlägg visas oftare för dem som redan interagerat med dig.",
           "Externa länkar i brödtexten (lägg länk i kommentaren istället)",
           "Att be om likes eller kommentarer explicit (\"Klicka ❤️ om du håller med\")",
           "Inlägg som delar utan egna reflektioner eller kommentarer"
         ]
       },
       {
-        "heading": "Personlig profil eller företagssida – eller både och?",
+        "heading": "När ska du använda företagssidan på LinkedIn?",
         "body": [
           "Det är en fråga vi hör hela tiden. Och svaret är: <strong>båda, i kombination.</strong> Men de spelar olika roller och du bör förstå vad varje format är bra på.",
-          "<strong>Personlig profil – styrkor</strong>",
-          "Det bästa B2B-resultatet på LinkedIn uppnår du när grundare och nyckelpersoner är aktiva på sina personliga profiler och pratar om sin bransch, sina erfarenheter och sina perspektiv – och sedan refererar till och delar företagssidans officiella innehåll. Det kallas ofta employee advocacy och det multiplicerar er räckvidd utan att det kostar ett öre extra.",
-          "Tänk på det så här: om du som grundare lägger upp ett inlägg om en lärdom från ett kundprojekt och 400 av dina följare ser det – och 10 av dem delar det vidare – har du plötsligt exponering mot deras nätverk också. Det är organisk tillväxt som ingen annons kan replikera fullt ut.",
-          "Sätt upp en gedigen företagssida som fungerar som er officiella röst. Publicera 2–3 gånger per vecka.",
-          "Uppmuntra grundare, säljchefer och produktansvariga att vara aktiva på sina personliga profiler. Inga krav på att de ska skriva reklamtexter – äkta reflektioner, lärdomar och åsikter fungerar bäst.",
-          "Koppla ihop profilerna med företagssidan – det stärker båda kanalerna.",
-          "<strong>Praktisk rekommendation</strong> Sätt upp en gedigen företagssida som fungerar som er officiella röst. Publicera 2–3 gånger per vecka. Uppmuntra grundare, säljchefer och produktansvariga att vara aktiva på sina personliga profiler. Inga krav på att de ska skriva reklamtexter – äkta reflektioner, lärdomar och åsikter fungerar bäst. Koppla ihop profilerna med företagssidan – det stärker båda kanalerna."
+          "<strong>Fördelar med en personlig profil</strong>",
+          "Det bästa B2B-resultatet på LinkedIn uppnår du när grundare och nyckelpersoner är aktiva på sina personliga profiler och pratar om sin bransch, sina erfarenheter och sina perspektiv och sedan refererar till och delar företagssidans officiella innehåll. Det kallas ofta employee advocacy och det multiplicerar er räckvidd utan att det kostar ett öre extra.",
+          "Tänk på det så här: om du som grundare lägger upp ett inlägg om en lärdom från ett kundprojekt och 400 av dina följare ser det och 10 av dem delar det vidare har du plötsligt exponering mot deras nätverk också. Det är organisk tillväxt som ingen annons kan replikera fullt ut.",
+          "Sätt upp en gedigen företagssida som fungerar som er officiella röst. Publicera 2 till 3 gånger per vecka.",
+          "Uppmuntra grundare, säljchefer och produktansvariga att vara aktiva på sina personliga profiler. Inga krav på att de ska skriva reklamtexter. Äkta reflektioner, lärdomar och åsikter fungerar bäst.",
+          "Koppla ihop profilerna med företagssidan. Det stärker båda kanalerna.",
+          "<strong>Praktisk rekommendation</strong> Sätt upp en gedigen företagssida som fungerar som er officiella röst. Publicera 2 till 3 gånger per vecka. Uppmuntra grundare, säljchefer och produktansvariga att vara aktiva på sina personliga profiler. Inga krav på att de ska skriva reklamtexter. Äkta reflektioner, lärdomar och åsikter fungerar bäst. Koppla ihop profilerna med företagssidan. Det stärker båda kanalerna."
         ],
         "bullets": [
           "Når organiskt mycket längre än företagssidor",
@@ -1408,37 +1408,37 @@ export const blogPosts = [
         ]
       },
       {
-        "heading": "LinkedIn Ads – när är det värt pengarna?",
+        "heading": "När lönar det sig att annonsera på LinkedIn?",
         "body": [
-          "Låt oss vara ärliga direkt: LinkedIn Ads är dyrt. Väsentligt dyrare än Google Ads och avsevärt dyrare än Meta (Facebook/Instagram). Förvänta dig att betala 50–200 kr per klick beroende på målgrupp och bransch. Det är siffror som kan ge hjärtklappning om man är van vid Facebook-priser på 5–15 kr per klick.",
-          "Men – och det här är ett viktigt men – du betalar för kvaliteten på målgruppen. Om du kan rikta dig mot \"CFO:er på svenska tillverkningsföretag med 50–500 anställda\" och en sådan person är värd 200 000 kr i livstidsvärde för ditt bolag, ja, då är 150 kr per klick faktiskt inte dyrt. Det är räknetalet du måste göra.",
+          "Låt oss vara ärliga direkt: LinkedIn Ads är dyrt. Väsentligt dyrare än Google Ads och avsevärt dyrare än Meta (Facebook/Instagram). Förvänta dig att betala 50 till 200 kr per klick beroende på målgrupp och bransch. Det är siffror som kan ge hjärtklappning om man är van vid Facebook-priser på 5 till 15 kr per klick.",
+          "Men   du betalar för kvaliteten på målgruppen. Om du kan rikta dig mot \"CFO:er på svenska tillverkningsföretag med 50 till 500 anställda\" och en sådan person är värd 200 000 kr i livstidsvärde för ditt bolag, ja, då är 150 kr per klick faktiskt inte dyrt. Det är räknetalet du måste göra.",
           "<strong>LinkedIns annonsformat för B2B</strong>",
-          "<strong>Lead Gen Forms – det hemliga vapnet</strong>",
+          "<strong>Så fungerar formulären på LinkedIn</strong>",
           "Om vi ska peka ut ett format som är extra kraftfullt för B2B-företag, är det LinkedIn Lead Gen Forms. Istället för att länka till en extern landningssida öppnas ett formulär direkt i LinkedIns app, förfyllt med användarens uppgifter. Det enda personen behöver göra är att bekräfta och trycka skicka.",
-          "Resultatet? Konverteringsgrader på 10–15 %, jämfört med 2–5 % för externa landningssidor. Leaden hamnar direkt i Campaign Manager och kan exporteras till ert CRM. Om ni har en bra leadmagnet – ett white paper, en kostnadsfri analys, ett verktyg – är Lead Gen Forms det mest effektiva sättet att använda den.",
-          "<strong>Budgetrekommendation:</strong> Börja inte med LinkedIn Ads med en budget under 5 000–8 000 kr per månad. Med lägre budgetar hinner du inte samla tillräckligt med data för att optimera och risken är stor att du drar slutsatsen att \"LinkedIn Ads inte funkar\" – när sanningen är att du inte testade tillräckligt länge."
+          "Resultatet? Konverteringsgrader på 10 till 15 %, jämfört med 2 till 5 % för externa landningssidor. Leaden hamnar direkt i Campaign Manager och kan exporteras till ert CRM. Ni kan till exempel använda formuläret för att låta läsaren beställa en rapport eller be om en analys.",
+          "<strong>Budgetrekommendation:</strong> Börja inte med LinkedIn Ads med en budget under 5 000 till 8 000 kr per månad. Med lägre budgetar hinner du inte samla tillräckligt med data för att optimera och risken är stor att du drar slutsatsen att \"LinkedIn Ads inte funkar\", när sanningen är att du inte testade tillräckligt länge."
         ],
         "bullets": [
           "Format - Passar för - Typisk CPM / CPC",
-          "Single Image Ad Vanligast - Varumärkeskännedom, trafik till hemsida, enkel leadgen - 80–150 kr/klick",
-          "Lead Gen Form Bäst för leads - Leadgenerering direkt i LinkedIn – användaren lämnar aldrig plattformen - 100–200 kr/lead-formulär",
-          "Sponsored Messaging (InMail) - Direktmeddelanden till specificerade mottagare – högt engagemang - Betalas per utskick",
-          "Carousel Ad - Utbildande innehåll i flera steg, storytelling, produktgenomgång - 70–140 kr/klick",
+          "Single Image Ad Vanligast - Varumärkeskännedom, trafik till hemsida, enkel leadgen - 80 till 150 kr/klick",
+          "Lead Gen Form Bäst för leads - Leadgenerering direkt i LinkedIn. Användaren lämnar aldrig plattformen - 100 till 200 kr/lead-formulär",
+          "Sponsored Messaging (InMail) - Direktmeddelanden till specificerade mottagare. Högt engagemang - Betalas per utskick",
+          "Carousel Ad - Utbildande innehåll i flera steg, storytelling, produktgenomgång - 70 till 140 kr/klick",
           "Video Ad - Varumärkeskännedom, förklara komplex produkt - Betalas per visning",
-          "Document Ad - White papers, guider, rapporter – utmärkt för B2B-leadmagnet - 80–160 kr/klick"
+          "Document Ad - White papers, guider, rapporter. Utmärkt för B2B-leadmagnet - 80 till 160 kr/klick"
         ]
       },
       {
-        "heading": "Leadgenerering på LinkedIn – konkreta metoder",
+        "heading": "Så får du fler förfrågningar på LinkedIn",
         "body": [
-          "Okej, nu till det alla egentligen vill prata om: hur genererar du faktiska leads – potentiella kunder – via LinkedIn? Här är de metoder som fungerar bäst i praktiken.",
+          "Okej, nu till det alla egentligen vill prata om: hur genererar du faktiska leads (potentiella kunder) via LinkedIn? Här är de metoder som fungerar bäst i praktiken.",
           "<strong>1. Social selling via personlig profil</strong>",
-          "Den mest underskattade metoden. Social selling handlar om att bygga relationer och trovärdighet med potentiella kunder genom att vara aktiv, hjälpsam och synlig på plattformen – <em>innan</em> du försöker sälja något.",
+          "Den mest underskattade metoden. Social selling handlar om att bygga relationer och trovärdighet med potentiella kunder genom att vara aktiv, hjälpsam och synlig på plattformen. <em>innan</em> du försöker sälja något.",
           "I praktiken innebär det: kommentera relevanta inlägg från dina målkunder, dela insikter som de finner värdefulla, koppla upp dig med relevanta beslutsfattare och inled samtal om branschen snarare än om dina produkter. Det tar tid, men det bygger en pipeline av varma relationer som konverterar till kunder över tid.",
           "<strong>2. Sales Navigator + strukturerad outreach</strong>",
           "LinkedIn Sales Navigator är ett betalt verktyg (från ca 800 kr/månad) som ger dig avancerade filter för att hitta exakt rätt beslutsfattare. Du kan söka på bransch, titel, antal anställda, geografisk plats, aktivitet och mycket mer.",
-          "När du identifierat dina drömprospekt gäller det att nå ut på rätt sätt. Undvik den klassiska InMail-mallen som alla känner igen: \"Hej [Förnamn], jag hittade din profil och tyckte det vore intressant att koppla upp oss...\". Skriv istället något specifikt baserat på deras faktiska aktivitet eller innehåll – visa att du verkligen vet vem de är.",
-          "LinkedIn Events är ett grymmt underskattat verktyg. Du kan skapa ett evenemang direkt på plattformen, bjuda in ditt nätverk och marknadsföra det med annonser till precis rätt målgrupp. B2B-köpare älskar webinars – de ger gratis kunskap och ger dig möjligheten att visa ert kunnande utan att det känns som ett säljtillfälle."
+          "När du identifierat dina drömprospekt gäller det att nå ut på rätt sätt. Undvik den klassiska InMail-mallen som alla känner igen: \"Hej [Förnamn], jag hittade din profil och tyckte det vore intressant att koppla upp oss...\". Skriv istället något specifikt baserat på deras faktiska aktivitet eller innehåll. Visa att du verkligen vet vem de är.",
+          "LinkedIn Events är ett grymmt underskattat verktyg. Du kan skapa ett evenemang direkt på plattformen, bjuda in ditt nätverk och marknadsföra det med annonser till precis rätt målgrupp. B2B-köpare älskar webinars. De ger gratis kunskap och ger dig möjligheten att visa ert kunnande utan att det känns som ett säljtillfälle."
         ],
         "bullets": [
           "Installera LinkedIn Insight Tag på er hemsida (ni behöver tillgång till koden)",
@@ -1450,7 +1450,7 @@ export const blogPosts = [
       {
         "heading": "Hur mäter du om det funkar?",
         "body": [
-          "Alla säger att man ska \"finnas på LinkedIn\". Färre pratar om hur man vet om det faktiskt ger något tillbaka. Det är förståeligt – B2B-attributering är genuint komplicerat. En kund kanske sett era inlägg i tre månader, sedan googlat och hittat er hemsida, och sedan ringt och sagt att de \"hört om er\". Hur räknar du det?",
+          "Alla säger att man ska \"finnas på LinkedIn\". Färre pratar om hur man vet om det faktiskt ger något tillbaka. Det är förståeligt. B2B-attributering är genuint komplicerat. En kund kanske sett era inlägg i tre månader, sedan googlat och hittat er hemsida, och sedan ringt och sagt att de \"hört om er\". Hur räknar du det?",
           "Svaret är att du kombinerar hård och mjuk mätning.",
           "Det enklaste sättet att börja mäta är att lägga till LinkedIn-trafik som en kanal i Google Analytics och se hur många besök, hur lång sessionstid och hur många konverteringar (formulär, telefonklick etc.) som kommer från LinkedIn. Det ger dig ett hederligt svar på om er tid och pengar faktiskt betalar sig."
         ],
@@ -1461,33 +1461,33 @@ export const blogPosts = [
           "Följartillväxt - LinkedIn Company Analytics - Långsiktig varumärkesuppbyggnad",
           "Trafik från LinkedIn - Google Analytics / GA4 - Hur många klickar sig vidare till hemsidan",
           "Leads via LinkedIn-annonser - LinkedIn Campaign Manager - Direkt ROI på annonsinvestering",
-          "\"Hur hittade ni oss?\" i CRM - Ert CRM eller säljsystem - Mjuk attribution – underskattat och extremt värdefullt"
+          "\"Hur hittade ni oss?\" i CRM - Ert CRM eller säljsystem - Mjuk attribution. Underskattat och extremt värdefullt"
         ]
       },
       {
         "heading": "Vanliga misstag B2B-företag gör på LinkedIn",
         "body": [
-          "Vi avslutar den substantiella delen med de misstag vi ser oftast – och som är enklast att undvika nu när du vet om dem.",
+          "Vi avslutar den substantiella delen med de misstag vi ser oftast och som är enklast att undvika nu när du vet om dem.",
           "<strong>Misstag 1: Sida utan strategi</strong>",
           "Att finnas på LinkedIn utan att ha bestämt vad sidan ska åstadkomma är ungefär som att köra bil utan destination. Bestäm er: är målet varumärkeskännedom, rekrytering, leadgenerering eller en kombination? Det avgör vilken typ av innehåll ni ska prioritera.",
           "<strong>Misstag 2: Bara prata om sig själva</strong>",
-          "Flödet är fullt av företag som berättar hur bra de är, vilka utmärkelser de fått och vilka kunder de vunnit. Det är inte ointressant – men det ska balanseras av innehåll som är värdefullt för läsaren oavsett om de köper av er eller inte. Tumregel: 70 % värde, 30 % om er verksamhet.",
+          "Flödet är fullt av företag som berättar hur bra de är, vilka utmärkelser de fått och vilka kunder de vunnit. Det är inte ointressant, men det ska balanseras av innehåll som är värdefullt för läsaren oavsett om de köper av er eller inte. Tumregel: 70 % värde, 30 % om er verksamhet.",
           "<strong>Misstag 3: Publicera utan att engagera sig</strong>",
-          "LinkedIn är socialt media. Om du publicerar och sedan loggar ut och inte svarar på kommentarer, inte interagerar med andra och aldrig syns i andras flöden – är du inte social. Du är ett oneway-medium. Det funkar inte.",
+          "LinkedIn är socialt media. Om du publicerar och sedan loggar ut och inte svarar på kommentarer, inte interagerar med andra och aldrig syns i andras flöden är du inte social. Du är ett oneway-medium. Det funkar inte.",
           "<strong>Misstag 4: Ge upp för tidigt</strong>"
         ]
       },
       {
         "heading": "Vanliga frågor om LinkedIn för B2B",
         "body": [
-          "<strong>Innehåll för företag – vår tjänst och vad som ingår</strong>",
+          "<strong>Vad ingår när vi tar fram innehåll?</strong>",
           "<strong>Vad är SEO och varför rankar du inte på Google?</strong>",
-          "<strong>Google Ads för B2B – hur du sätter upp din första kampanj</strong>",
+          "<strong>Starta din första B2B-kampanj i Google Ads</strong>",
           "<strong>Fler guider om digital marknadsföring för svenska företag</strong>",
-          "Ja – LinkedIn är den överlägset starkaste kanalen för B2B. Plattformen har 1 miljard användare globalt och är designad för professionella relationer. Studier visar att LinkedIn genererar upp till 3 gånger fler B2B-leads än Facebook och Twitter kombinerat, och 80 % av alla B2B-leads från innehåll kommer från LinkedIn.",
-          "Fokusera på innehåll som ger värde: branschinsikter, konkreta tips, bakom-kulisserna-innehåll, kundcase och data. Undvik rent säljande innehåll – LinkedIn-algoritmen och dina följare belönar äkta kunskap och personlighet. En bra tumregel: 70 % värde för läsaren, 30 % om er verksamhet.",
-          "LinkedIn Ads är dyrare än Facebook – typiskt 50–200 kr per klick (CPC) beroende på målgrupp och budgivning. Minimumbudgeten är ungefär 110 kr per dag. Trots det höga priset är ofta ROAS bättre för B2B eftersom målgruppen är mer kvalificerad. Vi rekommenderar en annonsbudget på 5 000–8 000 kr i månaden för att få tillräckligt med data för att utvärdera kampanjen.",
-          "De snabbaste sätten: be alla anställda följa och interagera med sidan, publicera värdefullt innehåll regelbundet (2–3 gånger per vecka), tagga relevanta personer och företag i inläggen, delta i kommentarsfält hos branschrelevanta inlägg, och kör LinkedIn Follower-annonser om du vill accelerera tillväxten med betalt."
+          "Ja, LinkedIn är den överlägset starkaste kanalen för B2B. Plattformen har 1 miljard användare globalt och är designad för professionella relationer. Studier visar att LinkedIn genererar upp till 3 gånger fler B2B-leads än Facebook och Twitter kombinerat, och 80 % av alla B2B-leads från innehåll kommer från LinkedIn.",
+          "Fokusera på innehåll som ger värde: branschinsikter, konkreta tips, bakom-kulisserna-innehåll, kundcase och data. Undvik rent säljande innehåll. LinkedIn-algoritmen och dina följare belönar äkta kunskap och personlighet. En bra tumregel: 70 % värde för läsaren, 30 % om er verksamhet.",
+          "LinkedIn Ads är dyrare än Facebook, typiskt 50 till 200 kr per klick (CPC) beroende på målgrupp och budgivning. Minimumbudgeten är ungefär 110 kr per dag. Trots det höga priset är ofta ROAS bättre för B2B eftersom målgruppen är mer kvalificerad. Vi rekommenderar en annonsbudget på 5 000 till 8 000 kr i månaden för att få tillräckligt med data för att utvärdera kampanjen.",
+          "De snabbaste sätten: be alla anställda följa och interagera med sidan, publicera värdefullt innehåll regelbundet (2 till 3 gånger per vecka), tagga relevanta personer och företag i inläggen, delta i kommentarsfält hos branschrelevanta inlägg, och kör LinkedIn Follower-annonser om du vill accelerera tillväxten med betalt."
         ]
       },
       {
@@ -1962,7 +1962,7 @@ export const blogPosts = [
         "body": [
           "<strong>Lokal SEO från 3 995 kr per månad.</strong> För den som tar uppdrag på en lokal marknad arbetar vi med företagets profil på Google och de tjänster kunder söker efter där. Tolv månader till startpriset kostar 47 940 kr.",
           "<strong>Bredare SEO från 5 995 kr per månad.</strong> När flera marknader eller tjänsteområden behöver bearbetas blir årskostnaden från 71 940 kr. Se <a href=\"/seo-pris/\">vad som påverkar priset på SEO</a>. Välj den nivå som passar uppdraget, de två priserna ska inte läggas ihop.",
-          "<strong>Hemsida från 1 250 kr per månad.</strong> En <a href=\"/hemsida/\">företagshemsida på abonnemang</a> kostar normalt 15 000–25 000 kr per år, fördelat på tolv månader. Design, utveckling, drift och löpande underhåll ingår. Stäm av vad som gäller för till exempel ytterligare språk eller en webbutik.",
+          "<strong>Hemsida från 1 250 kr per månad.</strong> En <a href=\"/hemsida/\">företagshemsida på abonnemang</a> kostar normalt 15 000 till 25 000 kr per år, fördelat på tolv månader. Design, utveckling, drift och löpande underhåll ingår. Stäm av vad som gäller för till exempel ytterligare språk eller en webbutik.",
           "<strong>Annonser och innehåll enligt offert.</strong> För <a href=\"/google-ads/\">Google Ads och Meta Ads</a> skiljer vi arbetet med kampanjerna från pengarna som går till visningar och klick. För sociala medier beror kostnaden bland annat på vem som tar bilderna och hur ofta nytt material ska produceras."
         ]
       },
@@ -2036,7 +2036,7 @@ export const blogPosts = [
   },
   {
     "slug": "ai-seo-ai-overviews",
-    "title": "AI SEO 2026 – synlighet i AI Overviews och AI-sök",
+    "title": "Hur kan ditt företag synas i AI Overviews och andra AI-svar?",
     "category": "SEO",
     "categoryKey": "seo",
     "date": "14 feb 2026",
@@ -2049,26 +2049,26 @@ export const blogPosts = [
       {
         "heading": "Introduktion",
         "body": [
-          "Den här guiden förklarar vad AI SEO är, hur Google AI Overviews fungerar och vad du behöver göra för att ditt företag ska synas när Google svarar med AI. Vi går igenom skillnaden mellan traditionell SEO och GEO/AEO, konkreta optimeringstips och vanliga misstag – allt du behöver för att hänga med i det nya söklaridskapet.",
-          "Sammanfattning Den här guiden förklarar vad AI SEO är, hur Google AI Overviews fungerar och vad du behöver göra för att ditt företag ska synas när Google svarar med AI. Vi går igenom skillnaden mellan traditionell SEO och GEO/AEO, konkreta optimeringstips och vanliga misstag – allt du behöver för att hänga med i det nya söklaridskapet."
+          "Den här guiden förklarar vad AI SEO är, hur Google AI Overviews fungerar och vad du behöver göra för att ditt företag ska synas när Google svarar med AI. Vi går igenom skillnaden mellan traditionell SEO och GEO/AEO, konkreta optimeringstips och vanliga misstag. Allt du behöver för att hänga med i det nya söklaridskapet.",
+          "Sammanfattning Den här guiden förklarar vad AI SEO är, hur Google AI Overviews fungerar och vad du behöver göra för att ditt företag ska synas när Google svarar med AI. Vi går igenom skillnaden mellan traditionell SEO och GEO/AEO, konkreta optimeringstips och vanliga misstag. Allt du behöver för att hänga med i det nya söklaridskapet."
         ]
       },
       {
-        "heading": "Söklandskapet har förändrats – och det händer nu",
+        "heading": "Hur har sökresultaten förändrats?",
         "body": [
-          "Minns du när det räckte med att ranka på plats ett? De gyllene tiderna. Du jobbade hårt med ditt innehåll, tjänade ihop lite länkar och voilà – trafiken strömmade in. Sedan kom featured snippets och ryckte undan en del av uppmärksamheten. Och nu har Google tagit ytterligare ett rejält kliv.",
-          "I dag kan en sökning på Google ge ett fullständigt, AI-genererat svar – direkt på sidan, utan att användaren behöver klicka sig vidare. Det kallas AI Overviews, och det förändrar spelreglerna för alla som jobbar med SEO.",
+          "Minns du när det räckte med att ranka på plats ett? De gyllene tiderna. Du jobbade hårt med ditt innehåll, tjänade ihop lite länkar och voilà. Trafiken strömmade in. Sedan kom featured snippets och ryckte undan en del av uppmärksamheten. Och nu har Google tagit ytterligare ett rejält kliv.",
+          "I dag kan en sökning på Google ge ett fullständigt, AI-genererat svar. Direkt på sidan, utan att användaren behöver klicka sig vidare. Det kallas AI Overviews, och det förändrar spelreglerna för alla som jobbar med SEO.",
           "Det handlar inte om att SEO är dött. Tvärtom. Men SEO har fått ett nytt lager, ett nytt spelplan och ett nytt sätt att vinna. Den goda nyheten: den som förstår det här tidigt har en rejäl konkurrensfördel. Och du håller precis på att lära dig det."
         ]
       },
       {
         "heading": "Vad är AI Overviews?",
         "body": [
-          "AI Overviews är Googles AI-genererade sammanfattningar som kan dyka upp direkt i sökresultaten – ovanför de organiska länkarna. Du ställer en fråga, och Google svarar med ett sammansatt textsvar som plockar ihop information från flera källor.",
+          "AI Overviews är Googles AI-genererade sammanfattningar som kan dyka upp direkt i sökresultaten. Ovanför de organiska länkarna. Du ställer en fråga, och Google svarar med ett sammansatt textsvar som plockar ihop information från flera källor.",
           "Funktionen introducerades under namnet SGE (Search Generative Experience) vid Google I/O 2023, döptes om till AI Overviews och lanserades brett i USA i maj 2024. Sedan dess har den expanderat globalt och finns nu tillgänglig i Sverige.",
-          "Vad gör AI Overviews speciellt intressant – och lite läskigt – ur ett SEO-perspektiv? Jo, Google väljer ut ett litet antal källor att citera och länka till i sitt AI-svar. Det innebär att om du är en av de valda källorna kan du få exponering som överstiger vad position ett i organiska resultat ger. Men om du inte är med syns du knappt alls vid vissa typer av sökningar.",
-          "AI Overviews visas framför allt vid informationssökningar – det vill säga när användaren vill förstå, lära sig eller jämföra något. Vid transaktionella sökningar (köp, boka) dominerar fortfarande de vanliga sökresultaten och annonserna.",
-          "<strong>Kom ihåg:</strong> Att bli citerad i ett AI Overview kan ge mer exponering än att ha position ett i organisk sökning. Det är inte antingen/eller – det är ett komplement. Men det kräver en annan strategi."
+          "Hur väljer Google vilka sidor som får en länk i AI Overviews? Google väljer ut ett litet antal källor att citera och länka till i sitt AI-svar. Det innebär att om du är en av de valda källorna kan du få exponering som överstiger vad position ett i organiska resultat ger. Men om du inte är med syns du knappt alls vid vissa typer av sökningar.",
+          "AI Overviews visas framför allt vid informationssökningar, det vill säga när användaren vill förstå, lära sig eller jämföra något. Vid transaktionella sökningar (köp, boka) dominerar fortfarande de vanliga sökresultaten och annonserna.",
+          "<strong>Kom ihåg:</strong> Att bli citerad i ett AI Overview kan ge mer exponering än att ha position ett i organisk sökning. Det är inte antingen/eller. Det är ett komplement. Men det kräver en annan strategi."
         ]
       },
       {
@@ -2078,16 +2078,16 @@ export const blogPosts = [
           "I praktiken överlappar de tre begreppen varandra rejält. Tänk på det så här: traditionell SEO är fortfarande grunden. AI SEO/GEO/AEO är det nya lagret ovanpå, som kräver extra arbete med struktur, tydlighet och auktoritet."
         ],
         "bullets": [
-          "<strong>AI SEO</strong> – ett samlingsbegrepp för sökmotoroptimering anpassad till en värld där AI-system spelar en central roll, både som rankingfaktor och som sökgränssnitt.",
-          "<strong>GEO – Generative Engine Optimization</strong> – optimering för att bli vald och citerad i generativa AI-svar, som Google AI Overviews, ChatGPT och Perplexity.",
-          "<strong>AEO – Answer Engine Optimization</strong> – att optimera innehåll för att bli det bästa svaret på en specifik fråga, oavsett om det visas i ett AI-gränssnitt eller i klassiska featured snippets."
+          "<strong>AI SEO</strong>. Ett samlingsbegrepp för sökmotoroptimering anpassad till en värld där AI-system spelar en central roll, både som rankingfaktor och som sökgränssnitt.",
+          "<strong>GEO (Generative Engine Optimization)</strong>. Optimering för att bli vald och citerad i generativa AI-svar, som Google AI Overviews, ChatGPT och Perplexity.",
+          "<strong>AEO (Answer Engine Optimization)</strong>. Att optimera innehåll för att bli det bästa svaret på en specifik fråga, oavsett om det visas i ett AI-gränssnitt eller i klassiska featured snippets."
         ]
       },
       {
         "heading": "Skillnaden mellan traditionell SEO och AI SEO",
         "body": [
           "Vad är egentligen nytt, och vad är gammalt i ny förpackning? Tabellen nedan ger en snabb överblick:",
-          "Det viktiga att ta med sig: grunden är densamma. Snabb webbplats, relevant innehåll, bra teknisk struktur och starka bakåtlänkar är fortfarande avgörande. AI SEO lägger extra vikt på några specifika saker – framför allt hur tydligt och strukturerat ditt innehåll är."
+          "Det viktiga att ta med sig: grunden är densamma. Snabb webbplats, relevant innehåll, bra teknisk struktur och starka bakåtlänkar är fortfarande avgörande. AI SEO lägger extra vikt på några specifika saker, framför allt hur tydligt och strukturerat ditt innehåll är."
         ],
         "bullets": [
           "Mål - Ranka högt i organiska resultat - Bli vald som källa i AI-genererade svar",
@@ -2110,20 +2110,20 @@ export const blogPosts = [
           "Sidan rankar redan relativt väl organiskt för relevanta sökord",
           "Webbplatsen har hög trovärdighet och auktoritet inom sitt ämnesområde (topical authority)",
           "Innehållet uppfyller Googles E-E-A-T-krav: Erfarenhet, Expertis, Auktoritet och Trovärdighet",
-          "Sidan har tydliga, direkta svar på vanliga frågor – gärna i FAQ-format",
+          "Sidan har tydliga, direkta svar på vanliga frågor, gärna i FAQ-format",
           "Schema markup är implementerat och hjälper Google förstå sidans innehåll"
         ]
       },
       {
-        "heading": "Så optimerar du för AI Overviews – steg för steg",
+        "heading": "Så förbereder du en sida för AI Overviews",
         "body": [
           "Nu till det du egentligen vill veta: vad ska du faktiskt göra? Här är en praktisk plan.",
           "<strong>Kartlägg dina viktigaste frågor</strong>",
-          "Lista de vanligaste frågorna dina kunder ställer. Använd Google Search Console för att se vilka sökfrågor som driver trafik – och leta efter sidor med högt antal impressioner men lågt CTR. Det är ofta ett tecken på att AI Overviews tar trafiken.",
+          "Lista de vanligaste frågorna dina kunder ställer. Använd Google Search Console för att se vilka sökfrågor som driver trafik och leta efter sidor med högt antal impressioner men lågt CTR. Det är ofta ett tecken på att AI Overviews tar trafiken.",
           "<strong>Skriv tydliga svarsstycken</strong>",
           "För varje viktig fråga, se till att du har ett stycke tidigt i texten som svarar direkt och koncist. Tänk: om någon frågade mig det här på en minut, vad skulle jag svara? Skriv det. Utan omsvep, utan krumbukter.",
-          "FAQ-innehåll är guld för AI Overviews. Strukturera det med tydliga frågor som rubriker och direkta svar som brödtext. Varje svar bör vara 2–5 meningar och täcka det viktigaste utan att sväva ut.",
-          "En enstaka sida räcker sällan. Bygg kluster av innehåll – en navsida per ämne, med stödsidor som täcker detaljfrågorna. Det signalerar till Google att du verkligen kan ditt ämne på djupet.",
+          "FAQ-innehåll är guld för AI Overviews. Strukturera det med tydliga frågor som rubriker och direkta svar som brödtext. Varje svar bör vara 2 till 5 meningar och täcka det viktigaste utan att sväva ut.",
+          "En enstaka sida räcker sällan. Bygg kluster av innehåll. En navsida per ämne, med stödsidor som täcker detaljfrågorna. Det signalerar till Google att du verkligen kan ditt ämne på djupet.",
           "Visa att du har verklig erfarenhet och expertis. Länka till relevanta certifieringar, lyft fram kundcase och visa tydligt vem som skriver och vilka meriter de har. AI-modeller värderar trovärdiga källor."
         ]
       },
@@ -2132,42 +2132,42 @@ export const blogPosts = [
         "body": [
           "Det finns ett sätt att tänka på innehåll som är extra användbart i AI-eran: föreställ dig att du skriver för en nyfiken, intelligent person som precis ställt en fråga och har exakt en minut att läsa ditt svar. Vad är det viktigaste du vill förmedla? Det är det du ska ha i ditt svarsstycke.",
           "<strong>Vad fungerar bra för AI-citeringar?</strong>",
-          "<strong>Direkta definitioner.</strong> \"X är Y\" – enkla, tydliga definitioner i början av ett stycke är något AI-system är förtjusta i. Om du förklarar vad AI Overviews är, börja med: \"AI Overviews är Googles AI-genererade sammanfattningar som…\"",
-          "<strong>Steg-för-steg-listor.</strong> HowTo-innehåll – konkreta steg i numrerad ordning – är ett format som AI-modeller hanterar och reproducerar bra. Tydlig, sekventiell logik är nästan alltid vinnande.",
+          "<strong>Direkta definitioner.</strong> \"X är Y\". Enkla, tydliga definitioner i början av ett stycke är något AI-system är förtjusta i. Om du förklarar vad AI Overviews är, börja med: \"AI Overviews är Googles AI-genererade sammanfattningar som…\"",
+          "<strong>Steg-för-steg-listor.</strong> En numrerad instruktion är ett format som AI-modeller hanterar och reproducerar bra. Tydlig, sekventiell logik är nästan alltid vinnande.",
           "<strong>Jämförelser och tabeller.</strong> \"X vs Y\" och tabeller med faktauppgifter citeras flitigt. De ger snabb överblick och besvarar en underliggande jämförelsefråga direkt.",
-          "<strong>Statistik och aktuella data.</strong> Om du har branschspecifik statistik, relevant forskning eller egna mätdata – lyft fram det. AI-system citerar gärna källor med konkreta siffror som stöder ett påstående.",
-          "<strong>Svar på \"varför\" och \"hur\".</strong> Informationssökningar dominerar AI Overviews. Innehåll som förklarar mekanismer och sammanhang – inte bara vad, utan varför och hur – presterar starkt.",
-          "Omnämnanden och bakåtlänkar spelar fortfarande en stor roll – men det handlar inte bara om klassiska SEO-länkar längre. AI-modellerna samlar information från hela webben och skapar en helhetsbild av vilka varumärken och webbplatser som är pålitliga inom ett område. Det innebär att digital PR, recensioner, omnämnanden i branschtidningar och samarbeten med trovärdiga aktörer blivit ännu viktigare."
+          "<strong>Statistik och aktuella data.</strong> Om du har branschspecifik statistik, relevant forskning eller egna mätdata. Lyft fram det. AI-system citerar gärna källor med konkreta siffror som stöder ett påstående.",
+          "<strong>Svar på \"varför\" och \"hur\".</strong> Informationssökningar dominerar AI Overviews. Innehåll som förklarar hur något fungerar gör det lättare för läsaren att förstå varför det spelar roll.",
+          "Omnämnanden och bakåtlänkar spelar fortfarande en stor roll, men det handlar inte bara om klassiska SEO-länkar längre. AI-modellerna samlar information från hela webben och skapar en helhetsbild av vilka varumärken och webbplatser som är pålitliga inom ett område. Det innebär att digital PR, recensioner, omnämnanden i branschtidningar och samarbeten med trovärdiga aktörer blivit ännu viktigare."
         ]
       },
       {
-        "heading": "Schema markup – den tekniska genvägen",
+        "heading": "Så fungerar strukturerad data",
         "body": [
           "Schema markup är ett sätt att \"förklara\" ditt innehåll för sökmotorer med hjälp av strukturerade data i JSON-LD-format. Det är inte synligt för besökare, men det är väldigt synligt för Google.",
           "För AI SEO är dessa schema-typer extra värdefulla:",
-          "Implementerar du FAQ-schema på en sida som redan svarar bra på vanliga frågor, minskar du tröskeln markant för att Google ska välja just din sida som källa i ett AI Overview. Det tar sällan mer än en timme att sätta upp – och avkastningen kan vara påtaglig."
+          "Implementerar du FAQ-schema på en sida som redan svarar bra på vanliga frågor, minskar du tröskeln markant för att Google ska välja just din sida som källa i ett AI Overview. Det tar sällan mer än en timme att sätta upp och avkastningen kan vara påtaglig."
         ],
         "bullets": [
-          "<strong>FAQPage</strong> – markerar upp frågor och svar på din sida. Låg insats, hög potentiell effekt för AI Overviews.",
-          "<strong>HowTo</strong> – markerar upp steg-för-steg-instruktioner. Passar guider och handledningar perfekt.",
-          "<strong>Article</strong> – förklarar att sidan är en artikel med tydlig författare och publiceringsdatum.",
-          "<strong>Organization</strong> – signalerar vem du är som företag, kontaktuppgifter och verksamhetsområde.",
-          "<strong>BreadcrumbList</strong> – hjälper Google förstå din sajts hierarki och navigationsstruktur."
+          "<strong>FAQPage</strong> markerar upp frågor och svar på din sida. Låg insats, hög potentiell effekt för AI Overviews.",
+          "<strong>HowTo</strong> markerar upp steg-för-steg-instruktioner. Passar guider och handledningar perfekt.",
+          "<strong>Article</strong> förklarar att sidan är en artikel med tydlig författare och publiceringsdatum.",
+          "<strong>Organization</strong> signalerar vem du är som företag, kontaktuppgifter och verksamhetsområde.",
+          "<strong>BreadcrumbList</strong> hjälper Google förstå din sajts hierarki och navigationsstruktur."
         ]
       },
       {
         "heading": "Hur mäter du dina AI SEO-insatser?",
         "body": [
-          "Det här är en av de trickigaste delarna med AI SEO. Traditionella mätvärden – klick, trafik, ranking – berättar inte hela historien längre. Du kan citeras i ett AI Overview utan att det syns tydligt i dina trafikkurvor.",
+          "Det här är en av de trickigaste delarna med AI SEO. Traditionella mätvärden som klick, trafik och positioner berättar inte hela historien längre. Du kan citeras i ett AI Overview utan att det syns tydligt i dina trafikkurvor.",
           "Här är de mätvärden och metoder som ger dig bäst bild av hur det går:",
-          "Skapa en enkel rutin: en gång i månaden, testa ett tiotal centrala frågor i Google och relevanta AI-verktyg. Dokumentera resultaten. Analysera mönster. Det är så du bygger ett kunskapsunderlag för att optimera vidare – och det behöver inte ta mer än 30 minuter."
+          "Skapa en enkel rutin: en gång i månaden, testa ett tiotal centrala frågor i Google och relevanta AI-verktyg. Dokumentera resultaten. Analysera mönster. Det är så du bygger ett kunskapsunderlag för att optimera vidare och det behöver inte ta mer än 30 minuter."
         ],
         "bullets": [
-          "<strong>Google Search Console</strong> – titta specifikt på impressioner vs CTR. Om impressionerna ökar men klick inte följer med kan det indikera att AI Overviews tar en del av trafiken. Titta också på featured snippet-visningar.",
-          "<strong>Manuell testning</strong> – ställ regelbundet frågor till Google, ChatGPT och Perplexity som är relevanta för din verksamhet. Citeras du? Nämns du? Det är ditt primära KPI för AI-synlighet.",
-          "<strong>Varumärkestrafik</strong> – ökning i direkttrafik och branded sökningar kan indikera ökad varumärkeskännedom via AI-svar, även utan direkta klick.",
-          "<strong>Verktyg som Ahrefs och Semrush</strong> – dessa verktyg bygger aktivt på funktioner för att övervaka AI-omnämnanden och varumärkesexponering i AI-sökmotorer.",
-          "<strong>Leads och konverteringar</strong> – till syvende och sist handlar det om affär. Följ upp om AI-synlighet korrelerar med ökade förfrågningar."
+          "<strong>Google Search Console</strong>. Titta specifikt på impressioner vs CTR. Om impressionerna ökar men klick inte följer med kan det indikera att AI Overviews tar en del av trafiken. Titta också på featured snippet-visningar.",
+          "<strong>Manuell testning</strong>. Ställ regelbundet frågor till Google, ChatGPT och Perplexity som är relevanta för din verksamhet. Citeras du? Nämns du? Det är ditt primära KPI för AI-synlighet.",
+          "<strong>Varumärkestrafik</strong>. Ökning i direkttrafik och branded sökningar kan indikera ökad varumärkeskännedom via AI-svar, även utan direkta klick.",
+          "<strong>Verktyg som Ahrefs och Semrush</strong>. Dessa verktyg bygger aktivt på funktioner för att övervaka AI-omnämnanden och varumärkesexponering i AI-sökmotorer.",
+          "<strong>Leads och konverteringar</strong>. Till syvende och sist handlar det om affär. Följ upp om AI-synlighet korrelerar med ökade förfrågningar."
         ]
       },
       {
@@ -2175,9 +2175,9 @@ export const blogPosts = [
         "body": [
           "Nu när vi har gått igenom vad du bör göra, låt oss prata om de fällor som är extra lockande att trilla i.",
           "<strong>Misstag 1: Tro att AI SEO ersätter traditionell SEO</strong>",
-          "AI SEO är ett komplement, inte en ersättare. Klassiska principer – teknisk SEO, hastighet, bra intern länkning, relevanta bakåtlänkar – är fortfarande grunden. Skippar du den och försöker genväga med bara AI-optimering, bygger du på lera.",
+          "AI SEO är ett komplement, inte en ersättare. Grunden är fortfarande en snabb webbplats med relevanta länkar och en struktur som är lätt att följa. Skippar du den och försöker genväga med bara AI-optimering, bygger du på lera.",
           "<strong>Misstag 2: Tunnt innehåll med AI-genererad text</strong>",
-          "Det finns en lockelse att producera massor av innehåll med hjälp av AI-verktyg. Problemet är att AI-genererat innehåll utan mänsklig redaktion, faktakoll och unik vinkel sällan uppfyller E-E-A-T-kraven. Google och AI-modellerna premierar genuint expertinnehåll. Välj kvalitet framför kvantitet – varje gång.",
+          "Det finns en lockelse att producera massor av innehåll med hjälp av AI-verktyg. Problemet är att AI-genererat innehåll utan mänsklig redaktion, faktakoll och unik vinkel sällan uppfyller E-E-A-T-kraven. Google och AI-modellerna premierar genuint expertinnehåll. Välj kvalitet framför kvantitet.",
           "<strong>Misstag 3: Optimera bara för Google</strong>",
           "I dag söker användare på ChatGPT, Perplexity, Gemini och flera andra AI-verktyg. En SEO-strategi som bara fokuserar på Google missar en växande del av söktrafiken. Tänk bredare och testa hur du syns i fler kanaler.",
           "<strong>Misstag 4: Glömma bort konverteringsoptimering</strong>"
@@ -2188,10 +2188,10 @@ export const blogPosts = [
         "body": [
           "AI Overviews är Googles AI-genererade sammanfattningar som kan visas högst upp i sökresultaten. De skapar ett direkt svar på din sökning och väljer ut ett antal webbplatser att citera och länka till. Funktionen lanserades brett i USA i maj 2024 och finns nu tillgänglig i Sverige. Den visas framför allt vid informationssökningar.",
           "AI SEO är sökmotoroptimering anpassad för AI-drivna sökmotorer och svarsverktyg som Google AI Overviews, ChatGPT och Perplexity. Det handlar om att optimera innehåll så att AI-modeller väljer att citera och lyfta fram din webbplats när de skapar svar åt användare. Kallas också för GEO (Generative Engine Optimization) eller AEO (Answer Engine Optimization).",
-          "Traditionell SEO optimerar för att ranka högt i organiska resultat. AI SEO handlar om att bli vald som källa i AI-genererade svar. Grunden är densamma – teknisk SEO, relevant innehåll och bakåtlänkar – men AI SEO kräver dessutom tydligare svarsstycken, FAQ-innehåll, schema markup och ett starkare E-E-A-T.",
+          "Traditionell SEO optimerar för att ranka högt i organiska resultat. AI SEO handlar om att bli vald som källa i AI-genererade svar. I båda fallen spelar teknik, innehåll och länkar en roll. För AI-sök kan det dessutom vara bra med tydligare svarsstycken, FAQ-innehåll, schema markup och ett starkare E-E-A-T.",
           "Skriv tydliga direktsvar på vanliga frågor tidigt i din text, använd FAQ-sektioner med konkreta svar, implementera FAQ-schema och Article-schema, bygg topical authority genom innehållskluster och stärk ditt E-E-A-T med verklig expertis och trovärdiga källor. Löpande manuell testning i Google och AI-verktyg hjälper dig följa upp resultaten.",
-          "Vid informationssökningar kan AI Overviews minska klicktrafiken eftersom användaren ibland får sitt svar direkt utan att behöva klicka. Samtidigt kan du som citerad källa få exponering som väger upp en del av det förlorade klickflödet. Transaktionella sökningar – där kunden är redo att köpa eller boka – påverkas generellt sett mycket mindre.",
-          "Topical authority innebär att din webbplats ses som en pålitlig och djupgående källa inom ett specifikt ämnesområde. Det byggs upp genom att täcka ett ämne brett och djupt – navsidor, stödsidor, FAQ och guides som sammantaget visar att du verkligen kan ditt ämne. Både Google och AI-modeller premierar webbplatser med hög topical authority när de väljer vilka källor att citera.",
+          "Vid informationssökningar kan AI Overviews minska klicktrafiken eftersom användaren ibland får sitt svar direkt utan att behöva klicka. Samtidigt kan du som citerad källa få exponering som väger upp en del av det förlorade klickflödet. Transaktionella sökningar, där kunden är redo att köpa eller boka, påverkas generellt sett mycket mindre.",
+          "Topical authority innebär att din webbplats ses som en pålitlig och djupgående källa inom ett specifikt ämnesområde. Det byggs upp genom att täcka ett ämne brett och djupt. Navsidor, stödsidor, FAQ och guides som sammantaget visar att du verkligen kan ditt ämne. Både Google och AI-modeller premierar webbplatser med hög topical authority när de väljer vilka källor att citera.",
           "Vi hjälper svenska företag att växa digitalt med SEO, AI SEO och digital marknadsföring som faktiskt ger resultat. <a href=\"/kontakt/\">Hör av dig</a> om du vill veta mer om hur vi kan hjälpa just ditt företag.",
           "AI Overviews är Googles AI-genererade sammanfattningar som kan visas högst upp i sökresultaten. De skapar ett direkt svar på din sökning och väljer ut ett antal webbplatser att citera och länka till. Funktionen lanserades brett i USA i maj 2024 och finns nu tillgänglig i Sverige. Den visas framför allt vid informationssökningar."
         ]
@@ -2618,12 +2618,12 @@ export const blogPosts = [
   },
   {
     "slug": "meta-ads-vs-google-ads",
-    "title": "Google Ads vs Meta Ads 2026 – vilket passar ditt företag?",
+    "title": "Passar Google Ads eller Meta Ads bäst för ditt företag?",
     "category": "Google Ads",
     "categoryKey": "google-ads",
     "date": "12 dec 2025",
     "readingTime": "12 min l&auml;sning",
-    "excerpt": "Vad är skillnaden mellan Meta Ads och Google Ads – och vilket passar ditt företag? Vi förklarar sinnesstämningen bakom varje plattform, annonspsykologin och ger dig en klar strategi.",
+    "excerpt": "Vad är skillnaden mellan Meta Ads och Google Ads och vilket passar ditt företag? Vi förklarar sinnesstämningen bakom varje plattform, annonspsykologin och ger dig en klar strategi.",
     "coverStyle": "ads",
     "icon": "pulse",
     "featured": false,
@@ -2631,42 +2631,42 @@ export const blogPosts = [
       {
         "heading": "Introduktion",
         "body": [
-          "Det är förmodligen en av de vanligaste frågorna vi möter: <strong>Ska vi satsa på Meta Ads eller Google Ads?</strong> Och det är en bra fråga – men svaret handlar inte bara om budget och klick. Det handlar om vad som pågår i huvudet på din kund i det ögonblick annonsen dyker upp.",
-          "Kort svar: Google Ads fångar folk som aktivt söker efter det du erbjuder, medan Meta Ads når folk som inte söker – men som kan bli intresserade. Båda kan ge utmärkta resultat. Men de fungerar på fundamentalt olika sätt, och att förstå den skillnaden är nyckeln till att fatta rätt beslut för just ditt företag.",
-          "I den här guiden går vi igenom allt – från annonspsykologi och sinnesstämning till konkreta siffror och en strategi som fungerar i praktiken."
+          "Det är förmodligen en av de vanligaste frågorna vi möter: <strong>Ska vi satsa på Meta Ads eller Google Ads?</strong> Och det är en bra fråga, men svaret handlar inte bara om budget och klick. Det handlar om vad som pågår i huvudet på din kund i det ögonblick annonsen dyker upp.",
+          "Kort svar: Google Ads fångar folk som aktivt söker efter det du erbjuder, medan Meta Ads når folk som inte söker, men som kan bli intresserade. Båda kan ge utmärkta resultat. Men de fungerar på fundamentalt olika sätt, och att förstå den skillnaden är nyckeln till att fatta rätt beslut för just ditt företag.",
+          "I den här guiden går vi igenom allt från annonspsykologi och sinnesstämning till konkreta siffror och en strategi som fungerar i praktiken."
         ]
       },
       {
         "heading": "Vad handlar det egentligen om?",
         "body": [
-          "Tänk dig din morgon. Du rullar igenom Instagram med kaffe i hand, halvvaken, utan ett specifikt mål. Algoritmen kastar bilder och videos mot dig – en vän som renoverat badrum, en resa till Lissabon, en annons för löpskor. Du befinner dig i ett tillstånd av passivt mottagande. Din hjärna är i scrollningsläge, inte köpsläge.",
-          "Sedan, tre timmar senare, sitter du vid datorn och skriver \"takläggare Stockholm\" i Google. Nu är du i ett helt annat mentalt tillstånd. Du har ett problem, ett behov – och du letar aktivt efter lösningen. Du är redo att jämföra, klicka och ringa.",
-          "Det är kärnskillnaden. Meta Ads möter passiva användare och skapar ett intresse som inte var där. Google Ads möter aktiva sökare och svarar på en fråga som redan ställts. Båda kanaler kan driva kunder – men på helt olika villkor och via helt olika psykologiska mekanismer.",
+          "Tänk dig din morgon. Du rullar igenom Instagram med kaffe i hand, halvvaken, utan ett specifikt mål. Algoritmen kastar bilder och videos mot dig. En vän som renoverat badrum, en resa till Lissabon, en annons för löpskor. Du befinner dig i ett tillstånd av passivt mottagande. Din hjärna är i scrollningsläge, inte köpsläge.",
+          "Sedan, tre timmar senare, sitter du vid datorn och skriver \"takläggare Stockholm\" i Google. Nu är du i ett helt annat mentalt tillstånd. Du har ett problem, ett behov och du letar aktivt efter lösningen. Du är redo att jämföra, klicka och ringa.",
+          "Det är kärnskillnaden. Meta Ads möter passiva användare och skapar ett intresse som inte var där. Google Ads möter aktiva sökare och svarar på en fråga som redan ställts. Båda kanaler kan driva kunder, men på helt olika villkor och via helt olika psykologiska mekanismer.",
           "<strong>Kom ihåg:</strong> Det handlar inte om vilken plattform som är \"bäst\" i absoluta termer. Det handlar om vilken som passar bäst för din produkt, din målgrupp och var i kundresan du vill träffa dem."
         ]
       },
       {
-        "heading": "Sinnesstämningen på Meta – Facebook &amp; Instagram",
+        "heading": "Hur använder kunderna Facebook och Instagram?",
         "body": [
-          "Låt oss vara ärliga om vad folk faktiskt gör på Facebook och Instagram. De letar inte efter din produkt. De kollar vad kompisar gör, tittar på reels, följer konton som inspirerar dem – och slösar bort lite tid. Det är plattformens grundidé: att hålla användaren kvar så länge som möjligt.",
-          "Det innebär att din annons visas för ögon som inte bad om att se den. Det låter som ett problem – men det är faktiskt Meta Ads styrka, om du förstår hur du använder det rätt.",
-          "Genomsnittliga Instagram-användare scrollar förbi tusentals innehållsenheter per dag. Blicken fastnar under en bråkdel av en sekund. Din annons har ungefär 1–2 sekunder på sig att väcka tillräcklig nyfikenhet för att stoppa tummen. Det ställer helt andra krav på ditt kreativa material än vad Google gör.",
-          "Men när det väl händer – när bilden, videon eller texten verkligen fångar uppmärksamheten – uppstår något intressant. Användaren hade inte tänkt tanken att de behöver din produkt. Du sätter den tanken i deras huvud. Det kallas <em>demand creation</em>, och det är en av de kraftfullaste mekanismerna inom modern marknadsföring.",
+          "Låt oss vara ärliga om vad folk faktiskt gör på Facebook och Instagram. De letar inte efter din produkt. De kollar vad kompisar gör, tittar på reels, följer konton som inspirerar dem och slösar bort lite tid. Det är plattformens grundidé: att hålla användaren kvar så länge som möjligt.",
+          "Det innebär att din annons visas för ögon som inte bad om att se den. Det låter som ett problem, men det är faktiskt Meta Ads styrka, om du förstår hur du använder det rätt.",
+          "Genomsnittliga Instagram-användare scrollar förbi tusentals innehållsenheter per dag. Blicken fastnar under en bråkdel av en sekund. Din annons har ungefär 1 till 2 sekunder på sig att väcka tillräcklig nyfikenhet för att stoppa tummen. Det ställer helt andra krav på ditt kreativa material än vad Google gör.",
+          "En bild eller film kan få kunden att stanna upp mitt i flödet. Användaren hade inte tänkt tanken att de behöver din produkt. Du sätter den tanken i deras huvud. Det kallas <em>demand creation</em>, och det är en av de kraftfullaste mekanismerna inom modern marknadsföring.",
           "Meta Ads handlar inte om att sälja till folk som vill köpa. Det handlar om att plantera idén i huvudet på folk som inte visste att de ville köpa.",
           "<strong>Tre mentala tillstånd på Meta</strong>",
           "Användare på Meta befinner sig typiskt i ett av tre tillstånd när de ser din annons:",
-          "<strong>Passivt scrollande – \"tomgångsmodus\"</strong>"
+          "<strong>När kunden bläddrar i flödet</strong>"
         ]
       },
       {
-        "heading": "Sinnesstämningen på Google – aktiv sökning och köpintention",
+        "heading": "Vad letar kunden efter på Google?",
         "body": [
-          "Google är helt annorlunda. Ingen sätter sig vid tangentbordet för att \"hänga\" på Google. Varje sökning är ett aktivt handlande – ett uttryck för ett behov, en fråga eller ett problem som kräver lösning.",
-          "Det är en fundamental skillnad i hur hjärnan fungerar. När du aktivt söker befinner du dig i ett målorienterat, analytiskt tillstånd. Du jämförar, värderar och fattar beslut. Du är redo att klicka vidare, ringa upp eller fylla i ett kontaktformulär.",
+          "Google är helt annorlunda. Ingen sätter sig vid tangentbordet för att \"hänga\" på Google. Varje sökning är ett aktivt handlande. Ett uttryck för ett behov, en fråga eller ett problem som kräver lösning.",
+          "Det är en fundamental skillnad i hur hjärnan fungerar. När du aktivt söker befinner du dig i ett målorienterat, analytiskt tillstånd. Du jämför, värderar och fattar beslut. Du är redo att klicka vidare, ringa upp eller fylla i ett kontaktformulär.",
           "<strong>Tre nivåer av sökintention</strong>",
           "Alla sökningar skapas inte likvärdigt. Det finns tre nivåer som avgör hur nära ett köp användaren faktiskt är:",
-          "Det gyllene läget för Google Ads är transaktionella sökningar – när någon skriver \"köpa\", \"anlita\", \"pris\", \"i Stockholm/Göteborg/Malmö\" eller liknande. Dessa sökord avslöjar att användaren är nära ett beslut och konverterar i genomsnitt 3–5 gånger bättre än informationssökningar.",
-          "<strong>Viktigt:</strong> Att din annons syns vid rätt sökterm är bara halva jobbet. Landningssidan den leder till måste omedelbart bekräfta att du är rätt val. En missmatch där annonstexten lovar en sak och landningssidan visar en annan tappar 60–70 % av konverteringarna."
+          "Det gyllene läget för Google Ads är transaktionella sökningar, när någon skriver \"köpa\", \"anlita\", \"pris\", \"i Stockholm/Göteborg/Malmö\" eller liknande. Dessa sökord avslöjar att användaren är nära ett beslut och konverterar i genomsnitt 3 till 5 gånger bättre än informationssökningar.",
+          "<strong>Viktigt:</strong> Att din annons syns vid rätt sökterm är bara halva jobbet. Landningssidan den leder till måste omedelbart bekräfta att du är rätt val. En missmatch där annonstexten lovar en sak och landningssidan visar en annan tappar 60 till 70 % av konverteringarna."
         ],
         "bullets": [
           "\"vad är Meta Ads\"",
@@ -2682,9 +2682,9 @@ export const blogPosts = [
       {
         "heading": "Plattformarnas grundlogik",
         "body": [
-          "Nu när vi förstår sinnesstämningen kan vi titta på hur plattformarna faktiskt är byggda – och vad det innebär för din annonsering.",
+          "Nu när vi förstår sinnesstämningen kan vi titta på hur plattformarna faktiskt är byggda och vad det innebär för din annonsering.",
           "<strong>Sök, Display &amp; Shopping</strong>",
-          "Metas algoritm optimerar för engagemang och klick baserat på målgrupp. Den är exceptionellt bra på att hitta rätt människor – men den kan inte kontrollera om de är redo att köpa.",
+          "Metas algoritm optimerar för engagemang och klick baserat på målgrupp. Den är exceptionellt bra på att hitta rätt människor, men den kan inte kontrollera om de är redo att köpa.",
           "Googles algoritm optimerar för relevans gentemot sökavsikten. Den matchar dina annonser mot faktiska söktermer, vilket innebär att du betalar för att nå folk som precis uttryckt ett behov som matchar det du säljer."
         ],
         "bullets": [
@@ -2699,50 +2699,50 @@ export const blogPosts = [
         ]
       },
       {
-        "heading": "Annonspsykologi – vad som egentligen händer i hjärnan",
+        "heading": "Vad får kunden att klicka på en annons?",
         "body": [
-          "Att förstå de underliggande psykologiska mekanismerna hjälper dig att skapa bättre annonser – och att förstå varför samma budskap aldrig fungerar lika bra på båda plattformarna.",
+          "Att förstå de underliggande psykologiska mekanismerna hjälper dig att skapa bättre annonser och att förstå varför samma budskap aldrig fungerar lika bra på båda plattformarna.",
           "Du avbryter något personen redan gör. Det kräver omedelbar emotionell relevans. Smärta, aspiration, nyfikenhet eller igenkänning är de starkaste triggarna. Annonser som börjar med \"känner du igen det här?\" eller \"du som driver ett företag i [stad]...\" har dramatiskt bättre stoppkraft.",
-          "Du svarar på en fråga användaren redan ställt. Ditt jobb är att matcha sökintentionen exakt och omedelbart kommunicera att du är den bästa lösningen. Tydlighet vinner framför kreativitet. \"Webbyrå Helsingborg – 4,9★ på Google\" slår alla smarta rubriker.",
-          "Scrollande aktiverar hjärnans snabba, intuitiva system. Beslut tas på bråkdelar av sekunder baserat på känsla, inte logik. Dina Meta-annonser måste appellera till magkänsla och emotion – inte specs och argument.",
+          "Du svarar på en fråga användaren redan ställt. Ditt jobb är att matcha sökintentionen exakt och omedelbart kommunicera att du är den bästa lösningen. Tydlighet vinner framför kreativitet. \"Webbyrå Helsingborg. 4,9★ på Google\" slår alla smarta rubriker.",
+          "Scrollande aktiverar hjärnans snabba, intuitiva system. Beslut tas på bråkdelar av sekunder baserat på känsla, inte logik. Dina Meta-annonser måste appellera till magkänsla och emotion, inte specs och argument.",
           "Aktiv sökning aktiverar det analytiska systemet. Användaren vill jämföra och fatta ett välgrundat beslut. Konkreta bevis, priser, omdömen och tydliga USP:er fungerar bra. Rationella argument vinner här.",
-          "<strong>Nyckeln:</strong> Det vanligaste misstaget är att använda samma budskap och kreativitet på båda plattformarna. Din Google-annons och din Meta-annons behöver fundamentalt olika kommunikationsstrategier – även om du säljer exakt samma sak."
+          "<strong>Nyckeln:</strong> Det vanligaste misstaget är att använda samma budskap och kreativitet på båda plattformarna. Din Google-annons och din Meta-annons behöver fundamentalt olika kommunikationsstrategier, även om du säljer exakt samma sak."
         ]
       },
       {
         "heading": "Siffror, kostnader och vad du faktiskt betalar för",
         "body": [
-          "Nu till det många vill ha direkt – vad kostar det, och vad får man? Här är typiska nyckeltal för svenska småföretag. Observera att dessa varierar kraftigt beroende på bransch, geografi och konkurrens.",
-          "En viktig insikt som tabellen visar: <strong>trots lägre CPC på Meta kan kostnaden per lead bli likvärdig med Google</strong>. Varför? Eftersom konverteringsgraden är lägre – du behöver fler klick för att generera ett lead. Det billigare klicket kompenseras av att färre av dem leder till en faktisk förfrågan."
+          "Nu till det många vill ha direkt. Vad kostar det, och vad får man? Här är typiska nyckeltal för svenska småföretag. Observera att dessa varierar kraftigt beroende på bransch, geografi och konkurrens.",
+          "En viktig insikt som tabellen visar: <strong>trots lägre CPC på Meta kan kostnaden per lead bli likvärdig med Google</strong>. Varför? Eftersom konverteringsgraden är lägre. Du behöver fler klick för att generera ett lead. Det billigare klicket kompenseras av att färre av dem leder till en faktisk förfrågan."
         ],
         "bullets": [
           "<strong>CPC-jämförelsen är missvisande:</strong> Mät alltid kostnad per lead, inte per klick",
           "<strong>Budgettröskel:</strong> Under 2 000 kr/mån har algoritmen för lite data att lära sig av",
           "<strong>Google-premie motiverad:</strong> Högt CPC + hög konvertering = ofta bättre ROI per satsad krona",
           "<strong>Meta-budgeten:</strong> Minst 30 dagar och 50+ konverteringar krävs för rättvis utvärdering",
-          "<strong>Branschvariation:</strong> Advokat/finans kan kosta 100+ kr per klick på Google. Lokal hantverkare 15–30 kr.",
+          "<strong>Branschvariation:</strong> Advokat/finans kan kosta 100+ kr per klick på Google. Lokal hantverkare 15 till 30 kr.",
           "Mätvärde - Meta Ads - Google Ads (Sök)",
-          "Kostnad per klick (CPC) - 3–10 kr Lägre - 15–50 kr",
-          "Klickfrekvens (CTR) - 0,8–2 % - 3–8 % Högre"
+          "Kostnad per klick (CPC) - 3 till 10 kr Lägre - 15 till 50 kr",
+          "Klickfrekvens (CTR) - 0,8 till 2 % - 3 till 8 % Högre"
         ]
       },
       {
         "heading": "Plats i kundresan",
         "body": [
           "Kundresan beskriver vägen från \"vet inte om att du existerar\" till \"köper och rekommenderar\". Att förstå var i den resan Meta respektive Google passar in förändrar hur du tänker på annonsering.",
-          "<strong>Medvetenhet – kunden vet inte om dig</strong>",
-          "<strong>Meta Ads dominerar.</strong> Genom träffsäker målgruppsegmentering når du precis rätt människor med ett väl utformat budskap – och skapar medvetenhet om att du och din lösning existerar.",
-          "<strong>Övervägande – kunden vet om problemet</strong>",
+          "<strong>När kunden upptäcker företaget</strong>",
+          "<strong>Meta Ads dominerar.</strong> Genom träffsäker målgruppsegmentering når du precis rätt människor med ett väl utformat budskap och skapar medvetenhet om att du och din lösning existerar.",
+          "<strong>När kunden jämför lösningar</strong>",
           "<strong>Båda plattformarna är relevanta.</strong> Meta Ads bygger förtroende med case-studier och utbildande innehåll. Google Ads fångar informationssökningar som \"hur fungerar X\" eller \"bäst X för Y\".",
-          "<strong>Beslut – kunden är redo att köpa</strong>",
+          "<strong>När kunden är redo att köpa</strong>",
           "<strong>Google Ads dominerar.</strong> Transaktionella söktermer med lokal relevans fångar köpklara kunder exakt i beslutsögonblicket. Det är den kortaste vägen till ett lead.",
-          "<strong>Lojalitet – kunden ska komma tillbaka</strong>"
+          "<strong>När kunden kommer tillbaka</strong>"
         ]
       },
       {
         "heading": "Vilket passar ditt företag? En ärlig guide",
         "body": [
-          "Det finns inget universellt svar – men det finns tydliga signaler som pekar åt ett håll. Här är den guide vi använder när vi rådger våra kunder.",
+          "Det finns inget universellt svar, men det finns tydliga signaler som pekar åt ett håll. Här är den guide vi använder när vi rådger våra kunder.",
           "Dina kunder söker aktivt. Du erbjuder akuta tjänster (rörmokare, elektriker, låssmed). Du vill ha snabba resultat och tydlig ROI-spårning. Din produkt eller tjänst är lätt att formulera som ett sökord.",
           "Din produkt är visuell och inspirationsdriven. Du vill bygga varumärke i ett nytt geografiskt område. Du har bra foto- eller videomaterial. Din tjänst söks sällan aktivt men väcker intresse när folk ser den.",
           "Du har budget på 6 000+ kr per månad. Du vill dominera hela kundresan. Du förstår att de två plattformarna förstärker varandra och är beredd att mäta dem separat.",
@@ -2750,24 +2750,24 @@ export const blogPosts = [
         ],
         "bullets": [
           "Bransch - Rekommendation - Motivering",
-          "Hantverkare &amp; lokala tjänster - Google Ads - Folk söker aktivt \"elektriker Stockholm\" – köpintentionen är hög och omedelbar",
+          "Hantverkare &amp; lokala tjänster - Google Ads - Folk söker aktivt \"elektriker Stockholm\". Köpintentionen är hög och omedelbar",
           "E-handel &amp; produkter - Meta + Google Shopping - Meta för impulsköp och varumärke, Google Shopping för aktiva produktsökningar",
           "Restaurang &amp; upplevelser - Meta + Google Maps - Visuellt innehåll på Meta, lokal synlighet via Google Maps-annonser",
-          "Skönhet &amp; wellness - Meta primärt - Starkt visuell kategori – Instagram och Facebook driver inspiration och bokningar",
+          "Skönhet &amp; wellness - Meta primärt - Starkt visuell kategori. Instagram och Facebook driver inspiration och bokningar",
           "B2B &amp; konsulttjänster - Google + LinkedIn - Google fångar aktiva sökare, LinkedIn ger träffsäkrare B2B-målgrupp än Meta"
         ]
       },
       {
-        "heading": "Kombinationsstrategin – när 1+1 = 3",
+        "heading": "Så kan Google Ads och Meta Ads samverka",
         "body": [
           "De mest effektiva annonsörerna vi jobbar med gör varken \"bara Meta\" eller \"bara Google\". De bygger strategier där de två plattformarna förstärker varandra längs hela kundresan.",
           "<strong>En beprövad modell i fyra steg</strong>",
           "<strong>Skapa medvetenhet med Meta Ads</strong>",
-          "Visa en inspirerande video eller ett case-study för en noggrant definierad målgrupp som matchar din idealkund. De har aldrig hört talas om dig – men nu vet de om att du finns.",
+          "Visa en inspirerande video eller ett case-study för en noggrant definierad målgrupp som matchar din idealkund. De har aldrig hört talas om dig, men nu vet de om att du finns.",
           "<strong>Spåra och segmentera med Facebook Pixel</strong>",
-          "Identifiera vem som klickat på din Meta-annons eller besökt din webbplats. Nu vet du att de har ett visst intresse – och du kan behandla dem annorlunda än kalla kontakter.",
+          "Identifiera vem som klickat på din Meta-annons eller besökt din webbplats. Nu vet du att de har ett visst intresse och du kan behandla dem annorlunda än kalla kontakter.",
           "<strong>Påminn med Google Display retargeting</strong>",
-          "Visa displayannonser för de som exponerades på Meta, via Google Display Network. Du ser ut som ett välkänt varumärke när de surfar – inte en okänd annonsör."
+          "Visa displayannonser för de som exponerades på Meta, via Google Display Network. Du ser ut som ett välkänt varumärke när de surfar, inte en okänd annonsör."
         ]
       },
       {
@@ -2775,21 +2775,21 @@ export const blogPosts = [
         "body": [
           "Vi ser samma mönster om och om igen när vi börjar jobba med nya kunder. Här är de misstagen som kostar mest.",
           "<strong>Att jämföra CPC istället för kostnad per lead</strong>",
-          "Ett Meta-klick för 5 kr låter bättre än ett Google-klick för 30 kr. Men om Meta-klicket aldrig leder till en förfrågan och Google-klicket gör det varannan gång, är kalkylen omvänd. Mät alltid i affärsmått – kostnad per lead, kostnad per bokad kund.",
+          "Ett Meta-klick för 5 kr låter bättre än ett Google-klick för 30 kr. Men om Meta-klicket aldrig leder till en förfrågan och Google-klicket gör det varannan gång, är kalkylen omvänd. Mät alltid i affärsmått. Kostnad per lead, kostnad per bokad kund.",
           "<strong>Att använda samma annonstext på båda plattformarna</strong>",
-          "Meta-annonser behöver emotionella stopp-ord och visuell kraft. Google-annonser behöver matcha sökintentionen exakt. De kräver fundamentalt olika copywriting – kopiera aldrig bara över från den ena till den andra.",
+          "Meta-annonser behöver emotionella stopp-ord och visuell kraft. Google-annonser behöver matcha sökintentionen exakt. De kräver fundamentalt olika copywriting. Kopiera aldrig bara över från den ena till den andra.",
           "<strong>Att skicka all trafik till startsidan</strong>",
-          "Varje annons ska leda till en dedikerad landningssida som matchar annonsens löfte. En Google-annons för \"takläggare Stockholm\" som landar på din generiska startsida tappar 60–70 % av sina konverteringar.",
+          "Varje annons ska leda till en dedikerad landningssida som matchar annonsens löfte. En Google-annons för \"takläggare Stockholm\" som landar på din generiska startsida tappar 60 till 70 % av sina konverteringar.",
           "<strong>Att ge upp för tidigt på Meta</strong>"
         ]
       },
       {
         "heading": "Vanliga frågor om Meta Ads vs Google Ads",
         "body": [
-          "Den grundläggande skillnaden är intentionen hos användaren. Google Ads fångar befintlig efterfrågan – folk som aktivt söker efter din produkt eller tjänst. Meta Ads skapar ny efterfrågan – du visar annonser för rätt målgrupp baserat på intressen och beteende, även om de inte söker just nu. Det är skillnaden mellan att svara på en fråga och att väcka ett behov.",
-          "Meta Ads har generellt lägre kostnad per klick (3–10 kr) jämfört med Google Ads (15–50 kr). Men konverteringsgraden är vanligtvis högre på Google, vilket gör att kostnaden per lead ofta blir likvärdig. Billigare klick är inte detsamma som bättre ROI – mät alltid i kostnad per faktiskt lead eller försäljning.",
-          "Absolut – och det är ofta den bästa strategin. Meta Ads bygger medvetenhet och värmer upp målgruppen. Google Ads fångar de som sedan söker aktivt. Kombinationen skapar en full-funnel-strategi som fungerar på alla delar av kundresan. Rekommenderad minimibudget för en kombinationsstrategi är 6 000–8 000 kr per månad totalt.",
-          "Google Ads kan generera leads redan inom de första dagarna. Meta Ads tar vanligtvis 2–4 veckor för algoritmen att lämna inlärningsfasen. För en rättvis bedömning av Meta-kampanjer, ge dem minst 30 dagar och minst 50 konverteringar. Google-kampanjer kan utvärderas efter 2 veckor med tillräcklig budget.",
+          "Den grundläggande skillnaden är intentionen hos användaren. Google Ads fångar befintlig efterfrågan. Folk som aktivt söker efter din produkt eller tjänst. Meta Ads skapar ny efterfrågan. Du visar annonser för rätt målgrupp baserat på intressen och beteende, även om de inte söker just nu. Det är skillnaden mellan att svara på en fråga och att väcka ett behov.",
+          "Meta Ads har generellt lägre kostnad per klick (3 till 10 kr) jämfört med Google Ads (15 till 50 kr). Men konverteringsgraden är vanligtvis högre på Google, vilket gör att kostnaden per lead ofta blir likvärdig. Billigare klick är inte detsamma som bättre ROI. Mät alltid i kostnad per faktiskt lead eller försäljning.",
+          "Ja, och det är ofta den bästa strategin. Meta Ads bygger medvetenhet och värmer upp målgruppen. Google Ads fångar de som sedan söker aktivt. Kombinationen skapar en full-funnel-strategi som fungerar på alla delar av kundresan. Rekommenderad minimibudget för en kombinationsstrategi är 6 000 till 8 000 kr per månad totalt.",
+          "Google Ads kan generera leads redan inom de första dagarna. Meta Ads tar vanligtvis 2 till 4 veckor för algoritmen att lämna inlärningsfasen. För en rättvis bedömning av Meta-kampanjer, ge dem minst 30 dagar och minst 50 konverteringar. Google-kampanjer kan utvärderas efter 2 veckor med tillräcklig budget.",
           "Tekniskt sett kan du sätta upp kampanjer själv. Men utan erfarenhet är det lätt att bränna budget på felaktiga inställningar, dåliga sökordsmatchningar eller annonser som inte konverterar. En seriös byrå ska kunna visa tydlig ROI på sin avgift. Vi på Plasma MEDIA AB erbjuder alltid en kostnadsfri genomgång utan förpliktelse där vi tittar på din specifika situation."
         ]
       },

@@ -30,7 +30,7 @@ const services = new Map([
   ['/varumarkesstrategi/', 'Varumärkesstrategi och positionering'],
   ['/e-postmarknadsforing/', 'E-postmarknadsföring och nyhetsbrev'],
   ['/ai-automation/', 'AI-assistenter, AI-agenter och automatisering för företag'],
-  ['/helhetslosningar/', 'Plasma Partner – extern marknadsavdelning'],
+  ['/helhetslosningar/', 'Plasma Partner som extern marknadsavdelning'],
 ]);
 const pageTypes = new Map([
   ['/om-oss/', 'AboutPage'],

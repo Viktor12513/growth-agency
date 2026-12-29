@@ -317,7 +317,7 @@ export function advise(question, previous = {}, input, articles) {
     return result('Två personer i Helsingborg','Vi arbetar digitalt med kunder i hela Sverige. Ni har direktkontakt med dem som utför arbetet.',[],['Lär känna oss','/om-oss/']);
   }
   if (/plasma partner|marknadspartner|extern marknadsavdelning|helhetslosning/.test(q)) {
-    return result('Plasma Partner från 9 900 kr/mån exkl. moms','Ofta börjar vi med hemsida och SEO. Ni får en egen plan för 12–48 månader. Annonshantering ingår inte i frånpriset och mediebudget tillkommer.',[],['Bygg ert upplägg','/helhetslosningar/#behov']);
+    return result('Plasma Partner från 9 900 kr/mån exkl. moms','Ofta börjar vi med hemsida och SEO. Ni får en egen plan för 12 till 48 månader. Annonshantering ingår inte i frånpriset och mediebudget tillkommer.',[],['Bygg ert upplägg','/helhetslosningar/#behov']);
   }
   if (/exklusiv|hur manga (?:lopande )?kunder (?:tar|har|arbetar)|konkurrenter i|helhetslosning|vilka tjanster|vad erbjuder/.test(q)) {
     return result('Nära samarbete med varje kund','Vi arbetar endast med ett begränsat antal kunder åt gången. Vi kan samla webb, SEO, annonser, innehåll, varumärkesstrategi, e-post och automation i ett avtal. Geografisk branschexklusivitet kan avtalas separat.',[],['Våra helhetslösningar','/helhetslosningar/']);
@@ -328,7 +328,7 @@ export function advise(question, previous = {}, input, articles) {
       spend?.media ? room : 'Bestäm hur mycket ni vill lägga på själva annonsvisningarna per månad.',
       'Ange arvode och annonsbudget var för sig i kalkylatorn. Grundvärdet är vårt frånpris för lokal SEO.',
     ],['Räkna på kampanjen','#kalkyl'],['Skriv en annons','Ge mig sökord','Tolka min kalkyl']);
-    if (ctx.service === 'Hemsida') return result('Hemsida från 1 250 kr/mån','En företagshemsida kostar normalt 15 000–25 000 kr per år exklusive moms, fördelat på tolv månader. Design, utveckling, drift och underhåll ingår. Omfattning och avtalsperiod anges i offerten.',[],['Se webbupplägget','/hemsida/']);
+    if (ctx.service === 'Hemsida') return result('Hemsida från 1 250 kr/mån','En företagshemsida kostar normalt 15 000 till 25 000 kr per år exklusive moms, fördelat på tolv månader. Design, utveckling, drift och underhåll ingår. Omfattning och avtalsperiod anges i offerten.',[],['Se webbupplägget','/hemsida/']);
     if (['Innehåll','Automation'].includes(ctx.service)) return result('Vi lämnar offert',ctx.service === 'Innehåll' ? 'Pris beror på kanaler, antal publiceringar och vem som producerar foto, film och text.' : 'Pris beror på vilka system vi kopplar ihop, volym och vilka steg en person ska godkänna.',[],['Be om en offert','/kontakt/']);
     return result('Priser för marknadsföring',spend ? room : start,[
       ctx.national ? 'För en avgränsad ort börjar lokal SEO på ' + money(localPrice) + '/mån.' : 'För flera marknader kostar bredare SEO från ' + money(widePrice) + '/mån.',
@@ -351,10 +351,10 @@ export function advise(question, previous = {}, input, articles) {
       'Publicera en tydlig tjänstesida och kontrollera att den kan hittas i sökningen.';
     return result('30 dagar för ' + service, season ? 'Räkna bakåt från första lediga arbetsveckan och använd planen före säsongsstart.' :
       ads && !spend?.media ? 'Sätt ett tak för annonskostnaden och håll arvodet separat. Anpassa taket efter antalet lediga tider.' : room,[
-      'Dag 1–7. Gå igenom de tio senaste förfrågningarna. Vilka ville ni vinna och hur hittade de er?',
-      'Dag 8–14. ' + evidence + ' ' + capture,
-      'Dag 15–21. ' + channel + ' ' + audience,
-      'Dag 22–30. Stäm av nya kontakter, skickade offerter och vunna jobb per kanal. Följ öppna offerter separat innan ni drar slutsatser.',
+      'Dag 1 till 7. Gå igenom de tio senaste förfrågningarna. Vilka ville ni vinna och hur hittade de er?',
+      'Dag 8 till 14. ' + evidence + ' ' + capture,
+      'Dag 15 till 21. ' + channel + ' ' + audience,
+      'Dag 22 till 30. Stäm av nya kontakter, skickade offerter och vunna jobb per kanal. Följ öppna offerter separat innan ni drar slutsatser.',
     ],city ? localLink : ['Räkna på planen','#kalkyl'],['Ge mig sökord','Skriv en annons','Hur mäter vi resultatet?']);
   }
   if (keywords) {

@@ -179,7 +179,7 @@ export const blogPostsQuestionGuides2026 = [
   },
   {
     slug: "seo-eller-google-ads-vad-ska-man-valja",
-    title: "SEO eller Google Ads – vad ska företag välja först 2026?",
+    title: "Ska ni börja med SEO eller Google Ads?",
     category: "SEO",
     categoryKey: "seo",
     date: "19 jun 2026",
@@ -220,7 +220,7 @@ export const blogPostsQuestionGuides2026 = [
           "Ni vill skapa stabil synlighet över tid.",
           "Ni har flera tjänster som kunder googlar efter.",
           "Ni vill minska beroendet av annonsbudget.",
-          "Ni har råd att arbeta i minst 6–12 månader.",
+          "Ni har råd att arbeta i minst 6 till 12 månader.",
           "Ni vill stärka hela hemsidans innehåll och struktur."
         ]
       },
@@ -544,7 +544,7 @@ export const blogPostsQuestionGuides2026 = [
   },
   {
     slug: "landningssida-eller-hemsida",
-    title: "Landningssida eller hemsida – vad behöver ditt företag för att få fler kunder?",
+    title: "Behöver ditt företag en landningssida eller en hel hemsida?",
     category: "Hemsidor",
     categoryKey: "hemsida",
     date: "4 apr 2026",
@@ -724,7 +724,7 @@ export const blogPostsQuestionGuides2026 = [
   },
   {
     slug: "konverteringssparning-google-ads",
-    title: "Konverteringsspårning i Google Ads – testa själv",
+    title: "Så testar du konverteringsspårning i Google Ads",
     category: "Google Ads",
     categoryKey: "google-ads",
     date: "18 feb 2026",

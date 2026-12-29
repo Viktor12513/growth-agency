@@ -57,7 +57,7 @@
     const path = window.location.pathname.replace(/\/+$/, '') || '/';
     const labels = {
       '/hemsida': 'Hemsidor',
-      '/seo': 'SEO – Sökmotoroptimering',
+      '/seo': 'Sökmotoroptimering (SEO)',
       '/google-ads': 'Google Ads',
       '/priser': 'Priser',
       '/blogg': 'Blogg',
@@ -137,7 +137,7 @@
         title: 'Strategi & marknad',
         text: 'SEO-upplägg för olika affärer, marknader och tillväxtmål.',
         links: [
-          { href: '/seo/', title: 'SEO – sökmotoroptimering', text: 'Översikt, arbetssätt och vägen till fler relevanta besök.' },
+          { href: '/seo/', title: 'Sökmotoroptimering (SEO)', text: 'Översikt, arbetssätt och vägen till fler relevanta besök.' },
           { href: '/seo-pris/', title: 'SEO-priser', text: 'Prisfaktorer, omfattning och vad som bör ingå.' },
           { href: '/seo-byra-smaforetag/', title: 'SEO-byrå för småföretag', text: 'Praktisk SEO för företag som vill växa stegvis.' },
           { href: '/casino-seo/', title: 'Casino SEO', text: 'Teknik, innehåll och förtroende i en reglerad bransch.' },
@@ -154,7 +154,7 @@
           { href: '/on-page-seo/', title: 'On-page SEO', text: 'Sökintention, innehåll, rubriker och internlänkar.' },
           { href: '/innehallsanalys-seo/', title: 'Innehållsanalys SEO', text: 'Innehållsgap, kannibalisering och uppdateringsbehov.' },
           { href: '/seo-anpassade-texter/', title: 'SEO-anpassade texter', text: 'Texter som svarar på sökintention och leder vidare.' },
-          { href: '/sitemigrering-seo/', title: 'Byt hemsida – sitemigrering', text: 'Behåll synlighet vid byte av CMS, domän eller struktur.' },
+          { href: '/sitemigrering-seo/', title: 'Så byter du hemsida', text: 'Behåll synlighet vid byte av CMS, domän eller struktur.' },
           { href: '/lokal-seo/', title: 'Lokal SEO', text: 'Google Maps och synlighet där kunderna söker.' },
           { href: '/blogg/hur-lang-tid-tar-seo/', title: 'Guide: Hur lång tid tar SEO?', text: 'Realistisk tidslinje från första åtgärd till resultat.' }
         ]

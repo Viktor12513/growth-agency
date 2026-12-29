@@ -21,14 +21,14 @@
 
   // ---- Wire up buttons ----
   function wireButtons() {
-    // Cards – match by text content of .c-btn
+    // Cards. Match by text content of .c-btn
     const btnMap = {
       'Välj Start':'web-start', 'Välj Tillväxt':'web-tillvaxt', 'Begär Premium-offert':'web-premium',
       'Välj Bas':'ads-bas', 'Begär offert':'ads-dominant',
       'Välj Grundläggande':'seo-lite', 'Välj Lokal':'seo-lokal',
       'Välj Regional':'seo-regional', 'Välj Nationell':'seo-nationell',
     };
-    // Special: multiple "Välj Tillväxt" buttons – distinguish by section
+    // Special: multiple "Välj Tillväxt" buttons. Distinguish by section
     document.querySelectorAll('.c-btn').forEach(btn => {
       const txt = btn.textContent.trim();
       let prodId = btn.dataset.prodId || null;
@@ -141,7 +141,7 @@
           : fmtKr(item.price);
         const termText = item.termMonths
           ? `${item.termMonths} mån avbetalning${item.contractValue ? ' · totalt ' + fmtKr(item.contractValue) : ''}`
-          : 'Löpande abonnemang – avtal krävs';
+          : 'Löpande abonnemang med avtal';
         div.innerHTML = `
           <div class="ci-info">
             <div class="ci-category">${item.category}</div>
@@ -207,7 +207,7 @@
   /*
   function goCheckout() {
     const lines = cart.map(i => `• ${i.name} (×${i.qty})`).join('%0A');
-    const subject = encodeURIComponent('Intresseanmälan – Plasma MEDIA AB');
+    const subject = encodeURIComponent('Intresseanmälan till Plasma Media');
     const body = encodeURIComponent('Hej!\n\nJag är intresserad av följande paket:\n\n' + cart.map(i => `• ${i.name} ×${i.qty}`).join('\n') + '\n\nKontakta mig gärna.\n\nMed vänliga hälsningar,');
     window.location.href = '/kontakt/#contact-form';
   }
@@ -237,7 +237,7 @@
       if (item.monthly > 0) priceParts.push(`${fmtKr(item.monthly)}/mån`);
       if (item.termMonths) priceParts.push(`${item.termMonths} mån`);
       if (item.contractValue) priceParts.push(`totalt ${fmtKr(item.contractValue)}`);
-      const priceText = priceParts.length ? ` – ${priceParts.join(' + ')}` : '';
+      const priceText = priceParts.length ? `. ${priceParts.join(' + ')}` : '';
       return `• ${item.category}: ${item.name} ×${item.qty}${priceText}`;
     }).join('\n');
 
