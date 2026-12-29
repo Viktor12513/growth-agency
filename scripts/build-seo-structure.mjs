@@ -75,13 +75,13 @@ function header() {
 <a href="#main-content" class="skip-link">Hoppa till innehållet</a>
 <header role="banner">
 <nav aria-label="Huvudnavigation">
-  <a href="/" class="nav-logo" aria-label="Plasma MEDIA AB – startsida">Plasma<span> MEDIA</span><span class="logo-domain"> AB</span></a>
+  <a href="/" class="nav-logo" aria-label="Plasma Media, startsida">Plasma<span> MEDIA</span><span class="logo-domain"> AB</span></a>
   <ul class="nav-links">
     <li><a href="/hemsida/">Hemsidor</a></li>
     <li class="nav-dropdown">
       <a href="/seo/" class="nav-dropdown-trigger" aria-haspopup="true">SEO</a>
       <div class="nav-dropdown-menu" aria-label="SEO undermeny">
-        <a href="/seo/"><strong>SEO – sökmotoroptimering</strong><span>Huvudsida för organisk synlighet.</span></a>
+        <a href="/seo/"><strong>Sökmotoroptimering (SEO)</strong><span>Huvudsida för organisk synlighet.</span></a>
         <a href="/teknisk-seo/"><strong>Teknisk SEO</strong><span>Indexering, hastighet, crawl och struktur.</span></a>
         <a href="/on-page-seo/"><strong>On-page SEO</strong><span>Rubriker, innehåll, sökintention och internlänkar.</span></a>
         <a href="/off-page-seo/"><strong>Off-page SEO</strong><span>Länkar, auktoritet och digitalt förtroende.</span></a>
@@ -386,13 +386,13 @@ const commercialPages = [
   {
     route: 'google-ads-pris',
     title: 'Vad kostar Google Ads? Pris, budget och byråarvode 2026',
-    h1: 'Google Ads pris 2026 – budget, klick och kostnad per lead',
+    h1: 'Vad kostar Google Ads per klick och förfrågan?',
     kicker: 'Google Ads',
     description: 'Guide till Google Ads-priser 2026: annonsbudget, CPC, byråarvode, konverteringsspårning och vad företag bör räkna med.',
     lead: 'Google Ads har inget fast pris. Kostnaden styrs av konkurrens, sökord, geografiskt område, landningssida, budstrategi och hur väl konverteringar mäts.',
     sections: [
       ['Vad betalar man för?', 'Du betalar dels annonsbudget till Google, dels eventuellt byråarvode för strategi, uppsättning, optimering och rapportering. Det viktiga är att mäta kostnad per kvalificerat lead, inte bara kostnad per klick.'],
-      ['Rimlig startbudget', 'För många lokala företag kan en annonsbudget på 5 000–15 000 kr i månaden vara en bra start. Mer konkurrensutsatta branscher eller större områden kräver ofta mer data och högre budget.'],
+      ['Rimlig startbudget', 'För många lokala företag kan en annonsbudget på 5 000 till 15 000 kr i månaden vara en bra start. Mer konkurrensutsatta branscher eller större områden kräver ofta mer data och högre budget.'],
       ['Vad ingår i ett seriöst upplägg?', 'Sökordsanalys, kampanjstruktur, annonser, negativa sökord, konverteringsspårning, landningssiderekommendationer och löpande optimering bör ingå.'],
     ],
     links: [['/google-ads/', 'Google Ads'], ['/google-ads-byra/', 'Google Ads-byrå'], ['/priser/', 'Priser']],

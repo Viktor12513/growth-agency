@@ -60,12 +60,12 @@ function update() {
   const valid = current !== null;
   const link = document.getElementById('discuss-return');
   const live = form.querySelector('.return-live strong');
-  live.textContent = '–';
+  live.textContent = 'Saknas';
   link.hidden = mail.hidden = !valid;
   document.querySelector('.return-summary').classList.toggle('incomplete', !valid);
   if (!valid) {
     mail.removeAttribute('href');
-    set('net', '–');
+    set('net', 'Saknas');
     set('roi', 'Kontrollera det markerade värdet.');
     set('margin-example','');
     set('website-monthly', websitePrice.validity.valid ? '' : 'Välj ett årspris mellan 15 000 och 25 000 kr.');

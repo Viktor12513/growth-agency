@@ -115,7 +115,7 @@ export const blogPostsSeoCluster2026 = [
       {
         heading: "Title, H1 och meta description",
         body: [
-          "Title-taggen är ofta den viktigaste enskilda texten för on-page SEO. Den ska beskriva sidans ämne och gärna innehålla huvudfrasen nära början. En bra title kan vara “SEO för småföretag 2026 – strategi, pris och resultat”. Den är tydlig, sökbar och visar vad läsaren får.",
+          "Title-taggen är ofta den viktigaste enskilda texten för on-page SEO. Den ska beskriva sidans ämne och gärna innehålla huvudfrasen nära början. En bra title kan vara “SEO för småföretag 2026. Strategi, pris och resultat”. Den är tydlig, sökbar och visar vad läsaren får.",
           "H1-rubriken ska sedan bekräfta samma ämne på sidan, men den behöver inte vara identisk. Meta description påverkar inte ranking på samma direkta sätt, men den påverkar klick. Skriv den som ett löfte: vad handlar sidan om, vem är den för och varför ska personen klicka? Undvik vaga texter som “välkommen till oss”. Besökaren jämför dig med flera andra resultat på några sekunder."
         ],
         bullets: [

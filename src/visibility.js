@@ -109,7 +109,7 @@ async function inspect(url, phrase, label) {
   } catch {
     throw Error(label + ' kunde inte läsas. Kontrollera anslutningen och försök igen.');
   }
-  if (!response.ok || !report.offer) throw Error(label + ' – ' + (report.error || 'Analysen kunde inte slutföras.'));
+  if (!response.ok || !report.offer) throw Error(label + '. ' + (report.error || 'Analysen kunde inte slutföras.'));
   return report;
 }
 

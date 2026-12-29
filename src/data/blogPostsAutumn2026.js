@@ -18,7 +18,7 @@ export const blogPostsAutumn2026 = [
   },
   {
     "slug": "sokannonser-juristbyra",
-    "title": "Google Ads för juristbyråer – från sökning till första samtal",
+    "title": "Så kan juristbyråer få fler bokade samtal med Google Ads",
     "excerpt": "Hur skiljer ni en sökning efter en avtalsmall från en bokningsförfrågan? Följ en kampanj för avtalsgranskning och räkna på genomförda samtal.",
     "categoryKey": "google-ads",
     "category": "Google Ads",
@@ -50,7 +50,7 @@ export const blogPostsAutumn2026 = [
   },
   {
     "slug": "marknadsforing-arborister",
-    "title": "Marknadsföring för arborister – visa mer än trädkronan",
+    "title": "Så kan arborister visa vad som ingår i jobbet",
     "excerpt": "Vad vill villaägaren och förvaltaren veta innan de ringer? Välj projektbilder, skriv om bedömningen och planera synligheten efter era arbetsveckor.",
     "categoryKey": "sociala-medier",
     "category": "Innehåll",
@@ -66,7 +66,7 @@ export const blogPostsAutumn2026 = [
   },
   {
     "slug": "fran-forfragan-till-offert",
-    "title": "Från förfrågan till offert – så följer ni upp varje kund",
+    "title": "Så följer ni upp kunder från första kontakt till offert",
     "excerpt": "Vad händer med ett mejl som kommer när alla är ute på jobb? Följ en målerifirma genom första svar, offert, påminnelse och bokning.",
     "categoryKey": "hemsida",
     "category": "Hemsidor",
@@ -82,7 +82,7 @@ export const blogPostsAutumn2026 = [
   },
   {
     "slug": "seo-shopify-kollektioner",
-    "title": "SEO för Shopify – vilka kollektioner behöver en egen sida?",
+    "title": "Vilka kollektioner i Shopify behöver en egen sida för SEO?",
     "excerpt": "Följ en keramikbutik som ser över sina kollektioner. Vi går igenom rubriker, produktbilder, filter och länkar från menyn till en enskild vas.",
     "categoryKey": "seo",
     "category": "SEO",

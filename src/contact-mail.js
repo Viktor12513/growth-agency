@@ -8,7 +8,7 @@ export function draft(subject, lines) {
 // Keep the report in the browser until the visitor chooses to open a draft.
 export function resultDraft(subject, summary) {
   const topic = document.querySelector('.pm-tool-dialog')?.dataset.subject;
-  return draft(topic ? topic + ' – ' + subject : subject, [
+  return draft(topic ? topic + ' (' + subject + ')' : subject, [
     'Jag har använt ert verktyg. Vad skulle du prioritera utifrån det här resultatet?', '',
     ...summary, '', 'Min fråga är …',
   ]);
