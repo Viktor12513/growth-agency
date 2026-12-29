@@ -20,7 +20,7 @@ export const cities = [
   {
     "slug": "goteborg",
     "name": "Göteborg",
-    "county": "Västra Götaland",
+    "county": "Västra Götalands län",
     "subject": "Industriservice och inköp"
   },
   {
@@ -32,7 +32,7 @@ export const cities = [
   {
     "slug": "helsingborg",
     "name": "Helsingborg",
-    "county": "Skåne",
+    "county": "Skåne län",
     "subject": "Tak, plåt och större entreprenader"
   },
   {
@@ -62,7 +62,7 @@ export const cities = [
   {
     "slug": "linkoping",
     "name": "Linköping",
-    "county": "Östergötland",
+    "county": "Östergötlands län",
     "subject": "Teknikkonsulter och projektförsäljning"
   },
   {
@@ -74,19 +74,19 @@ export const cities = [
   {
     "slug": "lund",
     "name": "Lund",
-    "county": "Skåne",
+    "county": "Skåne län",
     "subject": "Konsulter och internationella beställare"
   },
   {
     "slug": "malmo",
     "name": "Malmö",
-    "county": "Skåne",
+    "county": "Skåne län",
     "subject": "Flytt, hemservice och bokningar"
   },
   {
     "slug": "norrkoping",
     "name": "Norrköping",
-    "county": "Östergötland",
+    "county": "Östergötlands län",
     "subject": "Låsservice och passersystem"
   },
   {
@@ -122,7 +122,7 @@ export const cities = [
   {
     "slug": "vasteras",
     "name": "Västerås",
-    "county": "Västmanland",
+    "county": "Västmanlands län",
     "subject": "Underhåll och återkommande service"
   },
   {

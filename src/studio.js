@@ -128,6 +128,8 @@ const inquiry = document.querySelector('.studio #contact-form');
 if (inquiry) {
   const { day, time, service, message } = inquiry.elements;
   const params = new URLSearchParams(location.search);
+  const city = params.get('kommun');
+  if (city && !inquiry.elements.city.value && /^[\p{L} -]{1,60}$/u.test(city)) inquiry.elements.city.value = city;
   const type = params.get('service');
   if (type && !params.has('cart') && [...service.options].some(option => option.value === type)) {
     service.value = type;

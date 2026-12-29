@@ -1,5 +1,13 @@
 // Each entry has a short email subject, a question and a concrete first step.
 export const topics = {
+  'blogg/seo-nystartat-foretag': ["SEO för en ny verksamhet","Ska vi gå igenom er första tjänstesida?","Berätta om ett uppdrag ni vill få igen och hur kunderna beskriver det. Vi kan börja där även om ni saknar sökhistorik."],
+  'blogg/offert-hemsida-seo-google-ads': ["Samlad offert för webb, SEO och annonsering","Vilken del av er offert är svårast att bedöma?","Ring och beskriv vad som ingår i månadspriset. Jag hjälper er skilja arbetet vid lansering från det löpande arvodet och medieköpen."],
+  'blogg/extern-marknadsavdelning-pris': ["Pris för extern marknadsavdelning","Vill ni räkna på vad ett partnerskap skulle kosta?","Skicka en sammanställning av era nuvarande kostnader och vad ni själva gör. Jag hjälper er se vilka utgifter som skulle finnas kvar."],
+  'blogg/rikstackande-seo': ["Nationell sökstrategi","Vilken tjänst vill ni sälja i hela Sverige?","Skicka adressen till tjänstesidan och berätta var ni kan leverera. Vi går igenom vad en kund längre bort behöver veta."],
+  'blogg/outsourca-marknadsforing': ["Ansvar vid outsourcing av marknadsföring","Vad vill ni slippa samordna nästa måndag?","Beskriv en vanlig vecka. Vi kan föreslå vad en extern partner kan sköta självständigt och var ni behöver vara med."],
+  'blogg/google-ads-flera-orter': ["Annonskostnad per arbetsområde","Var vill ni fylla nästa lucka i körschemat?","Ta med två orter, ett ungefärligt ordervärde och vad restiden kostar. Vi räknar på nästa bokade jobb tillsammans."],
+  'blogg/utvardera-marknadsforingsbyra': ["Genomgång av byrårapport","Vad behöver ni veta före nästa byråmöte?","Beskriv ett beslut ni behöver fatta. Vi går igenom vilka uppgifter ni kan be om utan att dela kundernas uppgifter."],
+  'blogg/fordela-kundforfragningar': ["Fördelning av nya webbärenden","Hamnar förfrågningarna hos rätt team?","Beskriv hur ett ärende tar sig från hemsidan till en säljare. Vi kan tillsammans hitta det första steget som går att förenkla."],
 'blogg/marknadsplan-tjansteforetag': [
     'Er marknadsplan', 'Vilka uppdrag vill ni fylla nästa kvartal med?',
     'Berätta när ni har ledig kapacitet och vilka jobb ni helst tar. Vi räknar på hur många förfrågningar ni behöver och när ni behöver börja synas.',

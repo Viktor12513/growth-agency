@@ -1,5 +1,5 @@
 import { aiReport, comparePages, mapsReport, mapsUrl, question, website } from './visibility-reports.js';
-import { resultMail } from './contact-mail.js';
+import { resultMail, partnerLink } from './contact-mail.js';
 
 const form = document.getElementById('visibility-form');
 const mode = form.dataset.analysis;
@@ -67,6 +67,7 @@ function render(report, demo = false) {
     print.addEventListener('click', () => window.print());
     links.append(print);
   }
+  if (!demo) links.append(partnerLink());
   links.prepend(link);
   if (!demo) links.prepend(resultMail(labels[mode], [report.title, report.intro, ...report.actions.slice(0, 2)]));
   const columns = node('div','','visibility-columns');

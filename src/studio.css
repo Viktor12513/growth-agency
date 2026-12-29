@@ -872,3 +872,5 @@ body:has(.pm-head) .breadcrumb .sep + li::before { content: none !important; }
     color: #35594b; font: 600 .82rem/1.4 var(--sans);
   }
 }
+
+.studio .mast .split :is(h1,h2), #branschguider strong { overflow-wrap:anywhere; hyphens:auto; }

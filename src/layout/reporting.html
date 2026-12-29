@@ -8,9 +8,10 @@
     <form class="tool" id="create-report">
       <label>Företag<input name="company" required maxlength="120"></label>
       <label>Månad<input name="period" type="month" required></label>
-      <label>Besök på hemsidan<input name="visits" type="number" min="0"></label>
-      <label>Förfrågningar<input name="leads" type="number" min="0"></label>
-      <label>Annonskostnad (kr)<input name="cost" type="number" min="0" step="0.01"></label>
+      <details id="manual-metrics">
+        <summary>Månadens mätvärden</summary>
+        <p>Fyll bara i kända värden för samma månad. Lämna övriga tomma. Räkna varje förfrågan en gång även om den syns i flera system.</p>
+      </details>
       <label>Aktiva tjänster<input name="services" maxlength="250"></label>
       <label>Arbete och resultat<textarea name="work" required maxlength="2500"></textarea></label>
       <label>Nästa steg och mötestid<textarea name="plan" maxlength="1500"></textarea></label>

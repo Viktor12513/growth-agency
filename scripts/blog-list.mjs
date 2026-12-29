@@ -30,7 +30,7 @@ function renderHero() {
     <div class="page-hero-inner">
       <span class="section-tag">Insikter</span>
       <h1 class="page-title">Guider för <em>tjänsteföretag.</em></h1>
-      <p class="page-lead">Så kan ni planera er marknadsföring, jämföra kostnader och följa upp vilka insatser som leder till nya uppdrag.</p>
+      <p class="page-lead">Från den första lokala bokningen till försäljning i hela Sverige. Jämför kostnader, välj kanaler och följ upp vilka insatser som ger nya uppdrag.</p>
     </div>
   </div>`;
 }

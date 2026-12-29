@@ -316,6 +316,9 @@ export function advise(question, previous = {}, input, articles) {
   if (/vilka ar ni|var (?:sitter|ligger|finns) ni|vilka jobbar (?:hos|pa)|ert team/.test(q)) {
     return result('Två personer i Helsingborg','Vi arbetar digitalt med kunder i hela Sverige. Ni har direktkontakt med dem som utför arbetet.',[],['Lär känna oss','/om-oss/']);
   }
+  if (/plasma partner|marknadspartner|extern marknadsavdelning|helhetslosning/.test(q)) {
+    return result('Plasma Partner från 9 900 kr/mån exkl. moms','Ofta börjar vi med hemsida och SEO. Ni får en egen plan för 12–48 månader. Annonshantering ingår inte i frånpriset och mediebudget tillkommer.',[],['Bygg ert upplägg','/helhetslosningar/#behov']);
+  }
   if (/exklusiv|hur manga (?:lopande )?kunder (?:tar|har|arbetar)|konkurrenter i|helhetslosning|vilka tjanster|vad erbjuder/.test(q)) {
     return result('Nära samarbete med varje kund','Vi arbetar endast med ett begränsat antal kunder åt gången. Vi kan samla webb, SEO, annonser, innehåll, varumärkesstrategi, e-post och automation i ett avtal. Geografisk branschexklusivitet kan avtalas separat.',[],['Våra helhetslösningar','/helhetslosningar/']);
   }

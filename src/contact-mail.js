@@ -21,3 +21,11 @@ export function resultMail(subject, summary) {
   link.href = resultDraft(subject, summary);
   return link;
 }
+
+export function partnerLink() {
+  const link = document.createElement('a');
+  link.href = '/helhetslosningar/#behov';
+  link.textContent = 'Utforska Plasma Partner';
+  link.className = 'inline';
+  return link;
+}
