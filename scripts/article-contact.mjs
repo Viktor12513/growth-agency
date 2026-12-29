@@ -51,7 +51,7 @@ export function articleContact(html, article, links, invitation, subject) {
   </aside>`;
   const ending = `<section class="pm-inquiry pm-finish" aria-labelledby="pm-inquiry-heading">
     <div class="pm-finish-intro">
-      <div>${invitation}</div>
+      <div>${invitation}<a class="pp-link" href="/helhetslosningar/#behov">Jämför er marknadsföring med Plasma Partner</a></div>
       <div class="studio pm-article-glass" data-shape="orbit">
         <div class="sculpture" aria-hidden="true">
           <img src="/images/shape-orbit.webp" width="840" height="840" loading="lazy" alt="">

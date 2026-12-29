@@ -14,12 +14,13 @@
   <meta property="og:description" content="Öppna din månadsrapport från Plasma Media.">
   <meta property="og:url" content="https://www.plasmamedia.se/kundportal/">
   <meta property="og:image" content="https://www.plasmamedia.se/images/plasma-glass.webp">
+  <link rel="stylesheet" href="/src/report.css">
   <meta name="robots" content="noindex,nofollow">
 </head>
 <body class="studio">
 <main id="main-content">
 <section class="block">
-    <div class="pm-wrap split">
+    <div class="pm-wrap split" id="report-intro">
       <div>
         <p class="label">Kundportal</p>
         <h1>Er <em>månadsrapport.</em></h1>
@@ -32,10 +33,10 @@
         <button class="action">Öppna rapport</button>
         <div role="status"></div>
       </form>
-      <div id="client-report" class="report-data" hidden>
-        <div aria-live="polite"></div>
-        <button class="inline">Stäng rapport</button>
-      </div>
+    </div>
+    <div id="client-report" class="pm-wrap report-data" hidden>
+      <div aria-live="polite"></div>
+      <div class="actions"><button class="inline">Stäng rapport</button><a class="action" href="tel:+46735365788">Ring Albin om rapporten</a></div>
     </div>
   </section>
   <!-- reporting -->

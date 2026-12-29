@@ -1,6 +1,7 @@
 import { toIsoDate } from './article-date.mjs';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { parse } from 'parse5';
+import { counties } from '../src/data/municipalities.js';
 import { cities } from '../src/data/areas.js';
 import { topics } from '../src/data/contact-topics.js';
 import { blogPosts } from '../src/data/blogPosts.js';
@@ -15,6 +16,11 @@ const pages = new Map();
 const titles = new Map();
 const descriptions = new Map();
 const routes = new Map(cities.map(city => ['/webbyra-' + city.slug + '/', city]));
+const municipalities = Object.values(counties).flat();
+if (municipalities.length !== 290 || new Set(municipalities).size !== 290 ||
+    Object.keys(counties).length !== 21 || Object.keys(counties).some(name => !cities.some(city => city.county === name))) {
+  errors.push('Municipal directory must cover all 290 municipalities and have a guide in every county');
+}
 const localCopy = new Map();
 const localPhrases = new Map();
 const articlePrompts = new Map();
@@ -215,7 +221,7 @@ for (const file of readdirSync('dist', { recursive: true }).filter(file => /(^|[
       errors.push('Inconsistent article byline ' + path);
     }
     const image = coverPath(post);
-    const small = image.replace('.webp','-640.webp');
+    const small = image.replace('.webp',post.studioCover ? '-720.webp' : '-640.webp');
     const cover = tags('img').filter(isCover);
     const og = tags('meta').find(n => read(n, 'property') === 'og:image');
     if (cover.length !== 1 || !post.imageAlt || read(cover[0], 'alt') !== post.imageAlt ||

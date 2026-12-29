@@ -183,7 +183,7 @@
         <p class="label">Våra orter</p>
         <h1>En webbyrå för <em>hela Sverige.</em></h1>
         <p>Vi utgår från Helsingborg och arbetar med tjänsteföretag i hela landet. Här kan ni se hur vi anpassar webbdesign, SEO och annonsering efter er lokala marknad.</p>
-        <div class="actions"><a class="action" href="/kontakt/?service=paket">Boka ett möte</a><a class="inline" href="#orter">Hitta er ort</a></div>
+        <div class="actions"><a class="action" href="/kontakt/?service=paket">Boka ett möte</a><a class="inline" href="#orter">Hitta er kommun</a></div>
       </div>
       <!-- sculpture -->
     </div>
@@ -192,35 +192,37 @@
     <div class="pm-wrap city-directory">
       <div class="city-intro">
         <h2>Var finns <em>era kunder?</em></h2>
-        <p>Se exempel från 24 orter i Sveriges 21 län. Vi arbetar digitalt från Helsingborg och hjälper er även om just er ort saknas.</p>
+        <p>Vi arbetar digitalt från Helsingborg med företag i alla 290 kommuner. Sök på er kommun för att se vilka av våra 24 ortsguider som finns i ert län.</p>
         <div class="city-filter" hidden>
-          <label for="find-city">Sök ort, län eller bransch</label>
-          <input type="search" id="find-city" placeholder="Till exempel Malmö, Dalarna eller el">
+          <label for="find-city">Sök kommun, ort, län eller bransch</label>
+          <input type="search" id="find-city" list="municipalities" placeholder="Till exempel Malmö, Dalarna eller el">
+          <datalist id="municipalities"></datalist>
           <small role="status" id="city-status"></small>
+          <a class="inline" hidden id="city-contact" href="/kontakt/#contact-form">Prata om er ort</a>
         </div>
       </div>
       <nav class="city-index" aria-label="Orter">
         <a href="/webbyra-eskilstuna/" data-county="Södermanlands län"><strong>Eskilstuna</strong><span>Metallbearbetning och offertunderlag</span></a>
         <a href="/webbyra-falun/" data-county="Dalarnas län"><strong>Falun</strong><span>Renovering och snickeri</span></a>
         <a href="/webbyra-gavle/" data-county="Gävleborgs län"><strong>Gävle</strong><span>Kontorsstädning och lokalvård</span></a>
-        <a href="/webbyra-goteborg/" data-county="Västra Götaland"><strong>Göteborg</strong><span>Industriservice och inköp</span></a>
+        <a href="/webbyra-goteborg/" data-county="Västra Götalands län"><strong>Göteborg</strong><span>Industriservice och inköp</span></a>
         <a href="/webbyra-halmstad/" data-county="Hallands län"><strong>Halmstad</strong><span>Solskydd och måttbeställning</span></a>
-        <a href="/webbyra-helsingborg/" data-county="Skåne"><strong>Helsingborg</strong><span>Tak, plåt och större entreprenader</span></a>
+        <a href="/webbyra-helsingborg/" data-county="Skåne län"><strong>Helsingborg</strong><span>Tak, plåt och större entreprenader</span></a>
         <a href="/webbyra-jonkoping/" data-county="Jönköpings län"><strong>Jönköping</strong><span>Transport och företagsflytt</span></a>
         <a href="/webbyra-kalmar/" data-county="Kalmar län"><strong>Kalmar</strong><span>Takbesiktning och kustnära fastigheter</span></a>
         <a href="/webbyra-karlskrona/" data-county="Blekinge län"><strong>Karlskrona</strong><span>Båtservice och vinterförvaring</span></a>
         <a href="/webbyra-karlstad/" data-county="Värmlands län"><strong>Karlstad</strong><span>Dränering och markentreprenad</span></a>
-        <a href="/webbyra-linkoping/" data-county="Östergötland"><strong>Linköping</strong><span>Teknikkonsulter och projektförsäljning</span></a>
+        <a href="/webbyra-linkoping/" data-county="Östergötlands län"><strong>Linköping</strong><span>Teknikkonsulter och projektförsäljning</span></a>
         <a href="/webbyra-lulea/" data-county="Norrbottens län"><strong>Luleå</strong><span>Värme och installation</span></a>
-        <a href="/webbyra-lund/" data-county="Skåne"><strong>Lund</strong><span>Konsulter och internationella beställare</span></a>
-        <a href="/webbyra-malmo/" data-county="Skåne"><strong>Malmö</strong><span>Flytt, hemservice och bokningar</span></a>
-        <a href="/webbyra-norrkoping/" data-county="Östergötland"><strong>Norrköping</strong><span>Låsservice och passersystem</span></a>
+        <a href="/webbyra-lund/" data-county="Skåne län"><strong>Lund</strong><span>Konsulter och internationella beställare</span></a>
+        <a href="/webbyra-malmo/" data-county="Skåne län"><strong>Malmö</strong><span>Flytt, hemservice och bokningar</span></a>
+        <a href="/webbyra-norrkoping/" data-county="Östergötlands län"><strong>Norrköping</strong><span>Låsservice och passersystem</span></a>
         <a href="/webbyra-stockholm/" data-county="Stockholms län"><strong>Stockholm</strong><span>Juridik och rådgivning</span></a>
         <a href="/webbyra-sundsvall/" data-county="Västernorrlands län"><strong>Sundsvall</strong><span>Fasad och fastighetsunderhåll</span></a>
         <a href="/webbyra-umea/" data-county="Västerbottens län"><strong>Umeå</strong><span>Markarbete och vintertjänster</span></a>
         <a href="/webbyra-uppsala/" data-county="Uppsala län"><strong>Uppsala</strong><span>Trädvård och bostadsrättsföreningar</span></a>
         <a href="/webbyra-visby/" data-county="Gotlands län"><strong>Visby</strong><span>Uthyrning och gästbyten</span></a>
-        <a href="/webbyra-vasteras/" data-county="Västmanland"><strong>Västerås</strong><span>Underhåll och återkommande service</span></a>
+        <a href="/webbyra-vasteras/" data-county="Västmanlands län"><strong>Västerås</strong><span>Underhåll och återkommande service</span></a>
         <a href="/webbyra-vaxjo/" data-county="Kronobergs län"><strong>Växjö</strong><span>Redovisning och rådgivning</span></a>
         <a href="/webbyra-orebro/" data-county="Örebro län"><strong>Örebro</strong><span>Elinstallation och arbetsområden</span></a>
         <a href="/webbyra-ostersund/" data-county="Jämtlands län"><strong>Östersund</strong><span>Stugservice och tillsyn</span></a>
@@ -241,6 +243,20 @@
       <h2>Var går gränsen <em>för ett jobb?</em></h2>
       <p>En akut reparation och ett treårigt serviceavtal motiverar olika resvägar. Vi går igenom var era team utgår från och vilka uppdrag ni vill ta längre bort.</p>
       <a class="inline" href="/branscher/">Se exempel för er bransch</a>
+    </div>
+  </section>
+  <section class="block">
+    <div class="pm-wrap split">
+      <div><p class="label">Hela Sverige</p><h2>När kunden finns <em>på en annan ort.</em></h2>
+      <p>Från Helsingborg arbetar vi digitalt i alla län. Vi börjar med var ni kan leverera. För en webbutik kan fraktvillkoren avgöra. För ett serviceföretag behöver vi ofta räkna på både restid och ordervärde.</p>
+      <a class="inline" href="/helhetslosningar/industri/">Så når industriföretag inköpare nationellt</a></div>
+      <div class="lines">
+        <a href="/hemsida/"><strong>Webb och e-handel</strong><span>Visa leveranstid, support och hur ett distansmöte fungerar.</span></a>
+        <a href="/seo/"><strong>Rikstäckande SEO och AI-synlighet</strong><span>Samla frågor som är gemensamma för hela landet på tjänstesidan. Fördjupa där utbudet faktiskt skiljer sig.</span></a>
+        <a href="/google-ads/"><strong>Google Ads och Meta Ads</strong><span>Jämför kostnad per vunnen kund i olika delar av landet.</span></a>
+        <a href="/sociala-medier/"><strong>Sociala medier</strong><span>Låt lokala team bidra med material till en gemensam publiceringsplan.</span></a>
+        <a href="/ai-automation/"><strong>AI och automatisering</strong><span>Fördela förfrågningar efter postnummer, tjänst och ledig kapacitet.</span></a>
+      </div>
     </div>
   </section>
   <!-- inquiry -->

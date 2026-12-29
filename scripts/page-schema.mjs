@@ -6,6 +6,21 @@ const organization = {
   url: base + '/', logo: base + '/icons/plasma-512.png',
 };
 const services = new Map([
+  ['/branscher/vvs/', 'SEO för VVS-företag och rörmokare'],
+  ['/branscher/byggforetag/', 'Hemsida för byggföretag'],
+  ['/branscher/elektriker/', 'Marknadsföring för elektriker'],
+  ['/branscher/las/', 'Digital marknadsföring för låssmeder'],
+  ['/branscher/arborister/', 'SEO och hemsidor för arborister'],
+  ['/branscher/tradgard/', 'Marknadsföring för trädgårdsföretag'],
+  ['/branscher/flyttfirmor/', 'SEO och annonsering för flyttfirmor'],
+  ['/branscher/stadforetag/', 'Marknadsföring för städföretag'],
+  ['/branscher/markentreprenad/', 'Hemsidor för markentreprenörer'],
+  ['/branscher/redovisning/', 'Marknadsföring för redovisningsbyråer'],
+  ['/branscher/fastighetsservice/', 'Marknadsföring för fastighetsservice'],
+  ['/branscher/e-handel/', 'SEO och marknadsföring för e-handel'],
+  ['/branscher/konsulter/', 'Digital marknadsföring för konsultföretag'],
+  ['/branscher/solskydd/', 'Marknadsföring för solskyddsföretag'],
+  ['/branscher/rekrytering/', 'SEO för rekryteringsföretag'],
   ['/hemsida/', 'Webbdesign och hemsida på abonnemang'],
   ['/hemsida-smaforetag/', 'Hemsida för småföretag'],
   ['/seo/', 'Sökmotoroptimering och AI-synlighet'],
@@ -15,7 +30,7 @@ const services = new Map([
   ['/varumarkesstrategi/', 'Varumärkesstrategi och positionering'],
   ['/e-postmarknadsforing/', 'E-postmarknadsföring och nyhetsbrev'],
   ['/ai-automation/', 'AI-assistenter, AI-agenter och automatisering för företag'],
-  ['/helhetslosningar/', 'Extern marknadsavdelning'],
+  ['/helhetslosningar/', 'Plasma Partner – extern marknadsavdelning'],
 ]);
 const pageTypes = new Map([
   ['/om-oss/', 'AboutPage'],

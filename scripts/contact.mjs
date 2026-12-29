@@ -62,6 +62,18 @@ export function contactFor(route) {
   }
 
   function insert(html,template) {
+    const partner = {
+      'hemsida': 'Kombinera hemsida och SEO med Plasma Partner',
+      'seo': 'Samla sökarbetet och webbplatsen hos Plasma Partner',
+      'sociala-medier': 'Samordna era kanaler med Plasma Partner',
+      'google-ads': 'Från annons till uppföljning med Plasma Partner',
+      'e-postmarknadsforing': 'Planera kundresan med Plasma Partner',
+      'varumarkesstrategi': 'Omsätt strategin i en årsplan med Plasma Partner',
+      'ai-automation': 'Se hur automation ryms i Plasma Partner',
+      'branscher': 'Utforska årsplaner för er bransch med Plasma Partner',
+      'verktyg': 'Gör Plasma Partners kostnadsjämförelse',
+    }[route] || (city ? 'Plasma Partner i ' + city.name + ' · ' + city.subject : route.startsWith('webbyra') ? 'Utforska Plasma Partner i hela Sverige' : '');
+
     if (!heading) {
       if (route.startsWith('blogg/') || html.includes('<!-- inquiry -->') || html.includes('class="cluster-cta"')) {
         throw Error('Missing contact copy for ' + route);
@@ -72,7 +84,7 @@ export function contactFor(route) {
       const invitation = '<h2 id="pm-inquiry-heading">' + escape(heading) + '</h2><p>' + escape(prompt) + '</p>';
       return articleContact(html, article, links, invitation, escape(subject));
     }
-    const block = template.replace('<!-- heading -->',escape(heading)).replace('<!-- prompt -->',escape(prompt))
+    const block = template.replace('<!-- heading -->',escape(heading)).replace('<!-- prompt -->',escape(prompt)).replace('<!-- partner -->',partner ? '<a class="pp-link" href="/helhetslosningar/' + (route === 'branscher' ? '#arsplan' : route === 'verktyg' ? '#behov' : '') + '">' + escape(partner) + '</a>' : '')
       .replace('<!-- direct -->',links('body'));
     if (html.includes('<!-- inquiry -->')) return html.replace('<!-- inquiry -->',block);
     if (route==='faq') return html.replace('</main>',block + '</main>');

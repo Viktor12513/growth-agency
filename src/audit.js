@@ -1,5 +1,5 @@
 import './audit.css';
-import { resultMail } from './contact-mail.js';
+import { resultMail, partnerLink } from './contact-mail.js';
 
 const form = document.getElementById('audit');
 const address = document.getElementById('url');
@@ -123,7 +123,7 @@ function render(data) {
     try { sessionStorage.setItem('pm-recommendation', parts.join('\n')); }
     catch { link.href = '/kontakt/?service=seo'; }
   });
-  foot.append(resultMail('Hemsidesanalys', parts),link,print);
+  foot.append(resultMail('Hemsidesanalys', parts),link,print,partnerLink());
   const note = el('p','Rapporten gäller den hämtade sidans HTML och svarshuvuden. Den mäter inte faktisk indexering, sökplaceringar, mobilprestanda eller innehåll som laddas med JavaScript.', 'audit-note');
   report.replaceChildren(overview,content,printable,foot,note);
   report.hidden = false;

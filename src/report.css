@@ -1,0 +1,12 @@
+#client-report dl {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));
+  gap:1.75rem;
+  margin:3rem 0;
+}
+#client-report dl div { border-top:1px solid var(--rule); padding-top:1rem; }
+#client-report dt, #client-report .report-note { font:1rem/1.5 var(--sans); color:var(--muted); }
+#client-report dd { margin:.6rem 0; color:var(--champagne); font:italic clamp(2rem,4vw,4rem)/1.1 var(--display); }
+#client-report p { max-width:65ch; }
+#manual-metrics { margin:1.5rem 0; border-block:1px solid var(--rule); padding:1rem 0; }
+#manual-metrics p { margin:1rem 0; }

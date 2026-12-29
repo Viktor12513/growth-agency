@@ -48,6 +48,10 @@ needs.addEventListener('submit', event => {
   const text = [task, territory[market.value], schedules[timing.value]].join(' ');
   const link = showAnswer(advice, title, text, '/kontakt/?source=analys&service=' + service, 'Ta med svaren till ett möte');
   const choices = [goal, market, timing].map(field => field.selectedOptions[0].textContent);
+  const partner = element('a', 'Jämför tid och kostnader med Plasma Partner');
+  partner.className = 'inline';
+  partner.href = '/helhetslosningar/#behov';
+  link.after(document.createElement('br'), partner);
   link.before(resultMail('Behovsanalys', [...choices, '', title, text]));
   link.addEventListener('click', () => {
     try {

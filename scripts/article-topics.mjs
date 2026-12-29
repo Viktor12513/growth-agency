@@ -1,5 +1,13 @@
 // Position after a useful section, relevant tool, on-page question and the reader's opening line.
 export const articleTopics = {
+  'seo-nystartat-foretag': [3,"analys","Vilken tjänst ska ni börja synas för?","Vårt företag är nytt. Hur väljer vi den första sidan att satsa på?"],
+  'offert-hemsida-seo-google-ads': [3,"kalkyl","Vad finns kvar till själva annonserna?","Vi vill reda ut kostnaderna för en ny webbplats, SEO och Google Ads. Kan vi gå igenom fördelningen?"],
+  'extern-marknadsavdelning-pris': [3,"kalkyl","Vilka kostnader ligger utanför ert månadsarvode?","Vi vill jämföra två upplägg för extern marknadsföring. Kan du hjälpa oss att skilja arvodet från övriga utgifter?"],
+  'rikstackande-seo': [3,"analys","Behöver er tjänst en nationell sida eller flera lokala?","Vi säljer på flera orter. Kan du se vilka sidor vi borde samla och vilka som behöver eget innehåll?"],
+  'outsourca-marknadsforing': [3,"behov","Vilket beslut fastnar oftast på ert skrivbord?","Vi vill lämna över produktionen men behålla vissa beslut. Hur kan vi fördela ansvaret?"],
+  'google-ads-flera-orter': [3,"kalkyl","Vilken körsträcka klarar er annonsbudget?","Vi annonserar i flera områden och vill väga in montörernas restid. Kan vi jämföra två orter?"],
+  'utvardera-marknadsforingsbyra': [3,"jamfor","Vilket besked saknar ni i månadsrapporten?","Vi vill gå igenom vad vår nuvarande rapport säger om affärerna. Vilka frågor bör vi ställa?"],
+  'fordela-kundforfragningar': [3,"behov","Vem tar över när rätt säljare är upptagen?","Vi behöver fördela webbärenden mellan flera team. Kan du hjälpa oss utforma en reservrutin?"],
   'marknadsplan-tjansteforetag': [3, 'behov', 'Vilken del av planen ska ni börja med?', 'Kan du hjälpa oss att välja en första insats för nästa kvartal?'],
   'marknadsforing-taklaggare': [4, 'kalkyl', 'Hur långt lönar det sig att köra för ett takbyte?', 'Vi vill nå fler takägare inom ett lönsamt avstånd. Kan vi räkna på det tillsammans?'],
   'flyttfirma-bokningar': [4, 'kalkyl', 'Vad är en extra bokning värd en lugn tisdag?', 'Vi har luckor i körschemat och vill räkna på vad en extra flyttbokning får kosta.'],
