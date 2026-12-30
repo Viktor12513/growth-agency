@@ -8,6 +8,40 @@ import { estimate, localPrice, widePrice } from '../src/marketing-math.js';
 import { feeOptions, feeLevels } from '../src/agency-fees.js';
 import { guideIndex } from './guide-index.mjs';
 
+test('SEO assessment uses observed competition and technical needs, not a sector surcharge', () => {
+  const legal = advise('Vad kostar SEO för en jurist i Lund?');
+  assert.match(legal.intro,/faktagranskning/);
+  assert.match(legal.title,/Lund/);
+  const high = advise('Hård konkurrens',legal.context);
+  const technical = advise('Tekniska problem',high.context);
+  assert.match(technical.steps.join(' '),/teknisk genomgång/);
+  assert.match(technical.steps.join(' '),/mer än frånpriset/);
+  const light = advise('Fungerar bra',advise('Få konkurrenter',legal.context).context);
+  assert.match(light.title,/mindre upplägg/);
+  assert.equal(advise('Vad kostar Google Ads?',high.context).context.review,undefined);
+});
+
+test('SEO assessment keeps national and ecommerce pricing separate', () => {
+  const shop = advise('Vad kostar SEO för e-handel i hela Sverige?');
+  const answer = advise('Ingen hemsida',advise('Vet inte',shop.context).context);
+  assert.match(answer.intro.replace(/\s/g,''),/5995kr/);
+  assert.match(answer.steps.join(' '),/separat offert/);
+  assert.doesNotMatch(answer.steps.join(' '),/1 250/);
+});
+
+test('Partner uses a monthly total, never an ads-only allowance', () => {
+  const ask = 'Hur ryms hemsida och SEO i vår budget?';
+  const first = advise('Vi är takläggare i Lund');
+  const quote = value => advise(ask, advise(value,first.context).context);
+  const plan = quote('20 000 kr');
+  assert.match(plan.intro.replace(/\s/g,''), /10100kr/);
+  assert.match(plan.title, /Lund/);
+  assert.match(quote('9900 kr').steps.join(' '), /Vänta med betalda/);
+  for (const budget of ['8000 kr','Annonsbudget 20000 kr']) {
+    assert.doesNotMatch(quote(budget).intro, /Med Plasma Partner/);
+  }
+});
+
 const guides = guideIndex();
 const calc = {value:15000,margin:40,rate:20,leads:10,budget:3995,ads:0};
 const ask = (q,ctx)=>advise(q,ctx,calc,guides);
