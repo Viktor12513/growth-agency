@@ -1,4 +1,5 @@
 import './cookies.js';
+import './ask.js';
 
 const menu = document.getElementById('pm-menu');
 const toggle = document.querySelector('.pm-menu-toggle');
@@ -134,10 +135,11 @@ if (inquiry) {
   if (type && !params.has('cart') && [...service.options].some(option => option.value === type)) {
     service.value = type;
   }
-  if (params.get('source') === 'analys' && !message.value) {
+  if (['analys','plasma-ai'].includes(params.get('source')) && !message.value) {
+    const key = params.get('source') === 'plasma-ai' ? 'pm-chat-brief' : 'pm-recommendation';
     try {
-      message.value = sessionStorage.getItem('pm-recommendation') || '';
-      sessionStorage.removeItem('pm-recommendation');
+      message.value = sessionStorage.getItem(key) || '';
+      sessionStorage.removeItem(key);
     } catch {
       // Private browsing can disable storage. The form still works without prefilling.
     }

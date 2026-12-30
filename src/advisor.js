@@ -1,4 +1,5 @@
 import { cities } from './data/areas.js';
+import { seoConsult } from './seo-consult.js';
 import { general, trades } from './data/trades.js';
 import { examples } from './data/ai-examples.js';
 import { estimate, localPrice, widePrice, money, format } from './marketing-math.js';
@@ -62,6 +63,7 @@ function namedPlace(question) {
 function updateContext(question, previous) {
   const q = fold(question);
   const ctx = {...previous};
+  delete ctx.review;
   const match = trades.find(t=>t.match.test(q));
   if (match) ctx.trade = match.label;
   const city = cityNames.find(([re])=>re.test(q))?.[1];
@@ -187,6 +189,8 @@ export function advise(question, previous = {}, input, articles) {
   const keywords = /sokord|sokfras|nyckelord|keywords|soktermer/.test(q);
   const capture = 'Be om ' + trade.ask + '.';
   const evidence = 'Visa ' + trade.proof + '.';
+  const assessment = seoConsult(q, ctx, previous, pricing);
+  if (assessment) return assessment;
 
   if (/konkurrentanalys|jamfor.*konkurrent|analysera.*konkurrent/.test(q)) {
     return result('Jämför två sidor för samma tjänst','Utgå från vad en kund behöver veta om ' + service + ' innan det är dags att ringa.',[
@@ -279,6 +283,16 @@ export function advise(question, previous = {}, input, articles) {
     ], tryIt, ['Hur följer vi upp en offert?', 'Kan AI skriva inlägg?', 'Hur mycket tid kan vi spara?']);
   }
 
+  if (spend && !spend.media && spend.sum >= 9900 && /ryms hemsida och seo i var budget/.test(q)) {
+    const remainder = spend.sum - 9900;
+    return result('Förslag för ' + service, 'Med Plasma Partner från 9 900 kr/mån för hemsida och SEO återstår vid frånpriset ' +
+      money(remainder) + ' av ' + money(spend.sum) + ' per månad exklusive moms.', [
+      'Vi börjar med en sida om ' + service + '. ' + evidence,
+      remainder ? 'Reservera resten tills ni vet vad annonshanteringen kostar. Både arvodet och annonsbudgeten ska rymmas där.' :
+        'Hela budgeten går då till hemsida och SEO. Vänta med betalda annonser.',
+      'Samarbetet löper i 12 till 48 månader. Albin bekräftar omfattning och slutpris i en offert.',
+    ], ['Se Plasma Partner','/helhetslosningar/'], ['Gör en 30-dagarsplan','Hur mäter vi resultatet?']);
+  }
   if (spend && !spend.media && spend.sum > seoPrice && /fordela.*budget/.test(q)) {
     return result('Så kan ni fördela marknadsföringsbudgeten', room, [
       'Börja med en sida om ' + service + '. ' + evidence,
